@@ -1,0 +1,2297 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <!-- SEO & Metadata -->
+    <!-- [PLACEHOLDER: Update page title with your name and specialty] -->
+    <title>Shreyas | Undergraduate Engineer (AIML) Portfolio</title>
+    <meta name="description"
+        content="Portfolio of Shreyas, 2nd-year AIML undergraduate engineering student at Adichunchanagiri Institute of Technology. Exploring AI/ML, Python, and modern software development.">
+    <meta name="keywords"
+        content="Shreyas, Adichunchanagiri Institute of Technology, AIML, Undergraduate Engineer, Python, C++, Java, Web Development, Student Portfolio">
+    <meta name="author" content="Shreyas">
+
+    <!-- Open Graph / Social Sharing Metadata -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Shreyas | Undergraduate Engineer (AIML) Portfolio">
+    <meta property="og:description"
+        content="Explore academic milestones, technical skills, projects, and contact information of Shreyas (AIML Undergraduate).">
+    <meta property="og:image" content="Profile.jpeg">
+
+    <!-- Google Fonts: Modern Typography (Outfit & JetBrains Mono) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- [PLACEHOLDER: Add your custom favicon here if available] -->
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💻</text></svg>">
+</head>
+
+<body>
+    <!-- Skip link for keyboard accessibility (WCAG AA requirement) -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- ======================================================== -->
+    <!-- VERTICAL NAVIGATION BAR (LEFT SCREEN CONSOLE)             -->
+    <!-- Pixel Art Aesthetic, Fully Accessible & Responsive Drawer-->
+    <!-- ======================================================== -->
+    <aside class="pixel-sidebar" id="sidebar-nav" aria-label="Main Navigation">
+        <!-- Retro CRT Scanline Overlay inside Sidebar -->
+        <div class="sidebar-scanlines" aria-hidden="true"></div>
+
+        <!-- Sidebar Top: Player HUD & Brand Card -->
+        <div class="sidebar-header">
+            <a href="#hero" class="sidebar-brand" aria-label="Return to Home">
+                <div class="sidebar-avatar-frame">
+                    <img src="avatar-pixel.png" alt="Shreyas Pixel Avatar" class="sidebar-avatar-img" width="44"
+                        height="44" onerror="this.onerror=null; this.src='Profile.jpeg';">
+                    <span class="sidebar-lvl-badge" aria-label="Level 99">99</span>
+                </div>
+                <div class="sidebar-brand-text">
+                    <span class="sidebar-player-tag">PLAYER 1 // DEV</span>
+                    <span class="sidebar-player-name">SHREYAS A<span class="pixel-accent-dot">.</span>DEV</span>
+                </div>
+            </a>
+
+            <!-- Mobile Drawer Close Button -->
+            <button type="button" class="sidebar-close-btn" id="sidebar-close-btn"
+                aria-label="Close navigation sidebar">
+                <span aria-hidden="true">✕</span>
+            </button>
+        </div>
+
+        <!-- Live Status Bar -->
+        <div class="sidebar-status-banner">
+            <div class="status-indicator">
+                <span class="status-pulse-dot" aria-hidden="true"></span>
+                <span class="status-text">QUEST_READY // ONLINE</span>
+            </div>
+            <span class="status-fps-tag" aria-hidden="true">60FPS</span>
+        </div>
+
+        <!-- Main Navigation Menu (All 8 Required Links) -->
+        <nav class="sidebar-nav-container" aria-label="Primary Vertical Navigation">
+            <ul class="sidebar-nav-list" role="menu">
+                <li class="sidebar-nav-item" role="none">
+                    <a href="#hero" class="sidebar-nav-link active" role="menuitem" aria-current="page"
+                        data-section="hero">
+                        <span class="nav-pixel-arrow" aria-hidden="true">►</span>
+                        <span class="nav-pixel-icon" aria-hidden="true">🏠</span>
+                        <span class="nav-link-text">Home</span>
+                        <span class="nav-step-badge" aria-hidden="true">01</span>
+                    </a>
+                </li>
+                <li class="sidebar-nav-item" role="none">
+                    <a href="#about" class="sidebar-nav-link" role="menuitem" data-section="about">
+                        <span class="nav-pixel-arrow" aria-hidden="true">►</span>
+                        <span class="nav-pixel-icon" aria-hidden="true">👤</span>
+                        <span class="nav-link-text">About Me</span>
+                        <span class="nav-step-badge" aria-hidden="true">02</span>
+                    </a>
+                </li>
+                <li class="sidebar-nav-item" role="none">
+                    <a href="#skills" class="sidebar-nav-link" role="menuitem" data-section="skills">
+                        <span class="nav-pixel-arrow" aria-hidden="true">►</span>
+                        <span class="nav-pixel-icon" aria-hidden="true">⚡</span>
+                        <span class="nav-link-text">Skills</span>
+                        <span class="nav-step-badge" aria-hidden="true">03</span>
+                    </a>
+                </li>
+                <li class="sidebar-nav-item" role="none">
+                    <a href="#timeline" class="sidebar-nav-link" role="menuitem" data-section="timeline">
+                        <span class="nav-pixel-arrow" aria-hidden="true">►</span>
+                        <span class="nav-pixel-icon" aria-hidden="true">📜</span>
+                        <span class="nav-link-text">Timeline</span>
+                        <span class="nav-step-badge" aria-hidden="true">04</span>
+                    </a>
+                </li>
+                <li class="sidebar-nav-item" role="none">
+                    <a href="#projects" class="sidebar-nav-link" role="menuitem" data-section="projects">
+                        <span class="nav-pixel-arrow" aria-hidden="true">►</span>
+                        <span class="nav-pixel-icon" aria-hidden="true">⚔️</span>
+                        <span class="nav-link-text">Projects</span>
+                        <span class="nav-step-badge" aria-hidden="true">05</span>
+                    </a>
+                </li>
+                <li class="sidebar-nav-item" role="none">
+                    <a href="#video-highlight" class="sidebar-nav-link" role="menuitem" data-section="video-highlight">
+                        <span class="nav-pixel-arrow" aria-hidden="true">►</span>
+                        <span class="nav-pixel-icon" aria-hidden="true">📺</span>
+                        <span class="nav-link-text">Demo Video</span>
+                        <span class="nav-step-badge" aria-hidden="true">06</span>
+                    </a>
+                </li>
+                <li class="sidebar-nav-item" role="none">
+                    <a href="#testimonials" class="sidebar-nav-link" role="menuitem" data-section="testimonials">
+                        <span class="nav-pixel-arrow" aria-hidden="true">►</span>
+                        <span class="nav-pixel-icon" aria-hidden="true">⭐</span>
+                        <span class="nav-link-text">Testimonials</span>
+                        <span class="nav-step-badge" aria-hidden="true">07</span>
+                    </a>
+                </li>
+                <li class="sidebar-nav-item" role="none">
+                    <a href="#chat" class="sidebar-nav-link" role="menuitem" data-section="chat">
+                        <span class="nav-pixel-arrow" aria-hidden="true">►</span>
+                        <span class="nav-pixel-icon" aria-hidden="true">📟</span>
+                        <span class="nav-link-text">Chat</span>
+                        <span class="nav-step-badge badge-live" aria-hidden="true">LIVE</span>
+                    </a>
+                </li>
+                <li class="sidebar-nav-item" role="none">
+                    <a href="#contact" class="sidebar-nav-link" role="menuitem" data-section="contact">
+                        <span class="nav-pixel-arrow" aria-hidden="true">►</span>
+                        <span class="nav-pixel-icon" aria-hidden="true">✉️</span>
+                        <span class="nav-link-text">Contact</span>
+                        <span class="nav-step-badge" aria-hidden="true">08</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- Sidebar Footer Console: Theme, SFX & Resume -->
+        <div class="sidebar-footer">
+            <!-- Theme Toggle inside Sidebar -->
+            <button type="button" class="pixel-theme-toggle sidebar-theme-btn" id="sidebar-theme-toggle"
+                aria-label="Toggle Night or Day Mode" title="Toggle Night/Day Mode">
+                <span class="pixel-toggle-screen">
+                    <span class="toggle-mode-icon" id="sidebar-toggle-icon" aria-hidden="true">🌙</span>
+                    <span class="toggle-mode-text" id="sidebar-toggle-text">NIGHT</span>
+                </span>
+            </button>
+
+            <!-- Retro 8-Bit Audio SFX Toggle -->
+            <button type="button" class="sidebar-sfx-btn" id="sfx-toggle" aria-label="Toggle 8-bit Sound Effects"
+                title="Toggle 8-Bit Audio Bleeps">
+                <span id="sfx-icon" aria-hidden="true">🔊</span>
+                <span class="sfx-text" id="sfx-text">SFX: ON</span>
+            </button>
+
+            <!-- Resume Download Link -->
+            <a href="Shreyas's Resume.pdf" class="sidebar-resume-btn" download="Shreyas_Resume.pdf" target="_blank"
+                rel="noopener noreferrer" aria-label="Download Shreyas Resume PDF">
+                <span aria-hidden="true">📜</span>
+                <span>DOWNLOAD CV</span>
+            </a>
+
+            <!-- System Specs Micro Tag -->
+            <div class="sidebar-sys-info" aria-hidden="true">
+                <span>SYS v2.6 // BITMAP ENGINE</span>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Mobile Drawer Dimming Overlay -->
+    <div class="sidebar-backdrop" id="sidebar-backdrop" aria-hidden="true"></div>
+
+    <!-- ======================================================== -->
+    <!-- HEADER & MOBILE TOP BAR                                  -->
+    <!-- ======================================================== -->
+    <header class="site-header" id="site-header">
+        <div class="header-container">
+            <!-- Brand / Logo -->
+            <a href="#hero" class="brand-logo" aria-label="Home">
+                <span class="logo-symbol">&lt;/&gt;</span>
+                <span class="logo-text">Shreyas<span class="accent-dot">.</span>dev</span>
+            </a>
+
+            <!-- Header Actions: Night Mode Toggle, Resume CTA & Mobile Sidebar Trigger -->
+            <div class="header-actions">
+                <!-- Pixel Art Night Mode Toggle -->
+                <button type="button" class="pixel-theme-toggle" id="theme-toggle" aria-label="Toggle Night or Day Mode"
+                    title="Toggle Night/Day Mode (Defaults to your browser theme)">
+                    <span class="pixel-toggle-screen">
+                        <span class="toggle-mode-icon" id="toggle-icon" aria-hidden="true">🌙</span>
+                        <span class="toggle-mode-text" id="toggle-text">NIGHT</span>
+                    </span>
+                </button>
+
+                <!-- Resume Download CTA -->
+                <a href="Shreyas's Resume.pdf" class="btn btn-sm btn-outline pixel-btn-sm" download="Shreyas_Resume.pdf"
+                    id="header-resume-btn" target="_blank" rel="noopener noreferrer">
+                    <svg class="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                        <polyline points="7 10 12 15 17 10" />
+                        <line x1="12" y1="15" x2="12" y2="3" />
+                    </svg>
+                    <span>Resume</span>
+                </a>
+
+                <!-- Mobile Menu Hamburger Button (Controls Left Sidebar) -->
+                <button type="button" class="mobile-toggle pixel-mobile-toggle" id="mobile-toggle"
+                    aria-controls="sidebar-nav" aria-expanded="false" aria-label="Open navigation sidebar">
+                    <span class="hamburger-bar"></span>
+                    <span class="hamburger-bar"></span>
+                    <span class="hamburger-bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ======================================================== -->
+    <!-- MAIN CONTENT CONTAINER                                   -->
+    <!-- ======================================================== -->
+    <main id="main-content">
+
+        <!-- ==================================================== -->
+        <!-- SECTION 1: HERO SECTION (Pixel Art Style)            -->
+        <!-- ==================================================== -->
+        <!-- [PLACEHOLDER: Hero Section - Pixel Art Cyberpunk Background, Marquee, Welcome Title, Tagline & 8-Bit HUD] -->
+        <section id="hero" class="section hero-section pixel-hero" aria-labelledby="hero-title">
+            <!-- Retro CRT Scanline & Vignette Effect Overlays -->
+            <div class="pixel-crt-scanlines" aria-hidden="true"></div>
+
+            <div class="container hero-container">
+                <!-- Hero Content Column -->
+                <div class="hero-content pixel-content-panel">
+                    <!-- Retro Pixel Arcade Marquee -->
+                    <div class="pixel-marquee-bar" aria-hidden="true">
+                        <span class="pixel-blink-dot">★</span>
+                        <span class="marquee-text">PLAYER 1 READY // SYSTEM INITIALIZED</span>
+                        <span class="pixel-blink-dot">★</span>
+                    </div>
+
+                    <!-- Welcoming Main Title -->
+                    <h1 id="hero-title" class="hero-title pixel-hero-title">
+                        <span class="pixel-welcome-sub">&gt; WELCOME, TRAVELER! I'M</span>
+                        <span class="pixel-name-highlight">SHREYAS A</span>
+                    </h1>
+
+                    <!-- Brief Welcoming Tagline with Blinking Pixel Prompt -->
+                    <p class="hero-description pixel-tagline">
+                        Undergraduate Engineering Student (AIML) at Adichunchanagiri Institute of Technology. Crafting
+                        intelligent software solutions, responsive web experiences, and algorithmic models with 8-bit
+                        devotion.
+                        <span class="pixel-cursor" aria-hidden="true">█</span>
+                    </p>
+
+                    <!-- Retro 8-Bit HUD Stats & Theme Status -->
+                    <div class="pixel-hud-panel" aria-label="Character stats and system info">
+                        <div class="hud-item">
+                            <span class="hud-label">CLASS:</span>
+                            <span class="hud-val">AIML_ENGINEER</span>
+                        </div>
+                        <div class="hud-item">
+                            <span class="hud-label">HP:</span>
+                            <div class="pixel-meter" role="progressbar" aria-valuenow="100" aria-valuemin="0"
+                                aria-valuemax="100" aria-label="Health points">
+                                <div class="pixel-meter-fill hp-fill" style="width: 100%;"></div>
+                            </div>
+                            <span class="hud-val">100%</span>
+                        </div>
+                        <div class="hud-item">
+                            <span class="hud-label">MANA:</span>
+                            <div class="pixel-meter" role="progressbar" aria-valuenow="95" aria-valuemin="0"
+                                aria-valuemax="100" aria-label="Mana points">
+                                <div class="pixel-meter-fill mana-fill" style="width: 95%;"></div>
+                            </div>
+                            <span class="hud-val">95%</span>
+                        </div>
+                        <div class="hud-item">
+                            <span class="hud-label">STATUS:</span>
+                            <span class="hud-val status-online">● QUEST_READY</span>
+                        </div>
+                        <div class="hud-item theme-hud-box">
+                            <span class="hud-label">MODE:</span>
+                            <span class="hud-val" id="hud-theme-label">AUTO (SYSTEM)</span>
+                        </div>
+                    </div>
+
+                    <!-- Pixel Art Chunky Action Buttons -->
+                    <div class="hero-actions pixel-actions">
+                        <!-- Primary CTA: Projects -->
+                        <a href="#projects" class="pixel-btn pixel-btn-primary" id="hero-view-work-btn">
+                            <span class="btn-pixel-icon" aria-hidden="true">⚔️</span>
+                            <span>EXPLORE PROJECTS</span>
+                        </a>
+                        <!-- Secondary CTA: Contact -->
+                        <a href="#contact" class="pixel-btn pixel-btn-accent" id="hero-contact-btn">
+                            <span class="btn-pixel-icon" aria-hidden="true">✉️</span>
+                            <span>GET IN TOUCH</span>
+                        </a>
+                        <!-- Resume Download CTA -->
+                        <a href="Shreyas's Resume.pdf" class="pixel-btn pixel-btn-outline" download="Shreyas_Resume.pdf"
+                            id="hero-resume-btn" target="_blank" rel="noopener noreferrer">
+                            <span class="btn-pixel-icon" aria-hidden="true">📜</span>
+                            <span>DOWNLOAD CV</span>
+                        </a>
+                    </div>
+
+                    <!-- Social Media Links Bar (Pixel Styled) -->
+                    <div class="hero-social-links pixel-social-bar" aria-label="Social media profiles">
+                        <span class="social-label pixel-font-mono">COMMS:</span>
+                        <!-- GitHub Placeholder -->
+                        <a href="https://github.com/shreyasananthamurthy-ui" target="_blank" rel="noopener noreferrer"
+                            class="social-link pixel-social-link" aria-label="GitHub Profile">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path
+                                    d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                            </svg>
+                        </a>
+                        <!-- LinkedIn Placeholder -->
+                        <a href="https://www.linkedin.com/in/shreyas-ananthamurthy-3750a9384?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+                            target="_blank" rel="noopener noreferrer" class="social-link pixel-social-link"
+                            aria-label="LinkedIn Profile">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path
+                                    d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                            </svg>
+                        </a>
+                        <!-- Email Direct Link Placeholder -->
+                        <a href="shreyasananthamurthy.com" class="social-link pixel-social-link"
+                            aria-label="Email Me Directly">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                                <polyline points="22,6 12,13 2,6" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Hero Visual / Pixel Frame Avatar Column -->
+                <!-- [PLACEHOLDER: Profile Picture - Replace 'Profile.jpeg' or customize avatar visual] -->
+                <div class="hero-visual pixel-visual">
+                    <div class="pixel-avatar-container">
+                        <div class="pixel-avatar-box">
+                            <img src="Profile.jpeg" alt="Shreyas - Software Engineer portrait"
+                                class="profile-image pixelated-img" width="380" height="380" loading="eager"
+                                onerror="this.onerror=null; this.src='data:image/svg+xml,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'380\' height=\'380\' viewBox=\'0 0 380 380\'><rect width=\'380\' height=\'380\' fill=\'%23111827\'/><circle cx=\'190\' cy=\'150\' r=\'70\' fill=\'%23a855f7\' opacity=\'0.8\'/><path d=\'M90 320 c0 -60 50 -90 100 -90 c50 0 100 30 100 90 Z\' fill=\'%23a855f7\' opacity=\'0.8\'/><text x=\'50%25\' y=\'360\' text-anchor=\'middle\' fill=\'%23e2e8f0\' font-family=\'monospace\' font-size=\'14\'>[Profile.jpeg]</text></svg>';">
+                        </div>
+                        <!-- Pixel Level & Specialization Badges -->
+                        <div class="pixel-badge pixel-badge-top" aria-hidden="true">
+                            <span class="pixel-badge-icon">⚡</span>
+                            <span>LVL 99 DEV</span>
+                        </div>
+                        <div class="pixel-badge pixel-badge-bottom" aria-hidden="true">
+                            <span class="pixel-badge-icon">👾</span>
+                            <span>FULL-STACK</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================== -->
+        <!-- SECTION 2: ABOUT SECTION                             -->
+        <!-- ==================================================== -->
+        <section id="about" class="section about-section" aria-labelledby="about-title">
+            <div class="container">
+                <!-- Section Header -->
+                <div class="section-header">
+                    <span class="section-tagline">02 // PROFILE & FOCUS</span>
+                    <h2 id="about-title" class="section-title">About Me</h2>
+                    <p class="section-subtitle">
+                        Undergraduate AIML engineer, curious builder, and software craftsman passionate about
+                        intelligent systems.
+                    </p>
+                </div>
+
+                <!-- Main About Grid Layout -->
+                <div class="about-grid">
+                    <!-- Column 1: Minimalist Profile Card with Avatar -->
+                    <aside class="about-profile-card">
+                        <div class="about-avatar-container">
+                            <div class="about-avatar-frame">
+                                <img src="avatar-pixel.png" alt="Shreyas - 16-bit Pixel Art Avatar"
+                                    class="about-avatar-img pixelated-img" id="about-avatar-img" width="340"
+                                    height="340" loading="lazy">
+                                <span class="about-avatar-badge" id="about-avatar-caption">16-BIT AVATAR</span>
+                            </div>
+
+                            <!-- Avatar Toggle Button (Pixel Art <-> Photo) -->
+                            <button type="button" class="avatar-toggle-btn" id="about-avatar-toggle"
+                                aria-label="Toggle between pixel art avatar and photographic portrait"
+                                title="Toggle Avatar View">
+                                <span class="toggle-icon" aria-hidden="true">📷</span>
+                                <span id="avatar-toggle-text">View Real Photo</span>
+                            </button>
+                        </div>
+
+                        <!-- Profile Identification & Meta -->
+                        <div class="about-profile-info">
+                            <div class="about-status-pill">
+                                <span class="status-pulse-dot" aria-hidden="true"></span>
+                                <span>OPEN TO INTERNSHIPS & COLLABS</span>
+                            </div>
+                            <h3 class="about-profile-name">Shreyas A</h3>
+                            <p class="about-profile-role">AIML Engineer & Software Developer</p>
+
+                            <!-- Quick Meta Specs -->
+                            <ul class="about-meta-list">
+                                <li class="about-meta-item">
+                                    <span class="meta-icon" aria-hidden="true">📍</span>
+                                    <span class="meta-label">Location:</span>
+                                    <span class="meta-val">Chikkamagaluru, Karnataka</span>
+                                </li>
+                                <li class="about-meta-item">
+                                    <span class="meta-icon" aria-hidden="true">🎓</span>
+                                    <span class="meta-label">College:</span>
+                                    <span class="meta-val">Adichunchanagiri Inst. of Tech (VTU)</span>
+                                </li>
+                                <li class="about-meta-item">
+                                    <span class="meta-icon" aria-hidden="true">📜</span>
+                                    <span class="meta-label">Degree:</span>
+                                    <span class="meta-val">B.E. in Artificial Intelligence & ML</span>
+                                </li>
+                                <li class="about-meta-item">
+                                    <span class="meta-icon" aria-hidden="true">💬</span>
+                                    <span class="meta-label">Languages:</span>
+                                    <span class="meta-val">English, Kannada</span>
+                                </li>
+                            </ul>
+
+                            <!-- Quick Action Buttons -->
+                            <div class="about-profile-actions">
+                                <a href="Shreyas's Resume.pdf" class="pixel-btn pixel-btn-primary pixel-btn-sm"
+                                    download="Shreyas_Resume.pdf" target="_blank" rel="noopener noreferrer">
+                                    <span class="btn-pixel-icon" aria-hidden="true">📜</span>
+                                    <span>Download CV</span>
+                                </a>
+                                <a href="#contact" class="pixel-btn pixel-btn-outline pixel-btn-sm">
+                                    <span class="btn-pixel-icon" aria-hidden="true">✉️</span>
+                                    <span>Contact Me</span>
+                                </a>
+                            </div>
+                        </div>
+                    </aside>
+
+                    <!-- Column 2: Narrative Bio, Career Highlights & Personal Interests -->
+                    <div class="about-content-card">
+                        <!-- Header & Lead Intro -->
+                        <div class="about-bio-header">
+                            <span class="about-card-badge">ENGINEERING WITH PURPOSE</span>
+                            <h3 class="about-card-title">Bridging Machine Intelligence & Real-World Solutions</h3>
+                        </div>
+
+                        <!-- Short Bio Paragraphs -->
+                        <div class="about-bio-text">
+                            <p class="bio-paragraph">
+                                I am a 2nd-year Artificial Intelligence and Machine Learning undergraduate at
+                                <strong>Adichunchanagiri Institute of Technology (AIT)</strong>, affiliated with VTU.
+                                My passion lies at the intersection of machine intelligence, algorithmic problem
+                                solving,
+                                and practical software development. I thrive on translating abstract theoretical
+                                concepts
+                                into reliable, responsive, and purposeful applications.
+                            </p>
+                            <p class="bio-paragraph">
+                                Grounded in core fundamentals—such as <strong>Data Structures, Object-Oriented
+                                    Programming,
+                                    Python, C++, and Java</strong>—I enjoy building systems from the ground up, whether
+                                that means
+                                writing clean modular software, prototyping sensor-driven IoT hardware, or exploring
+                                intelligent
+                                prediction pipelines.
+                            </p>
+                        </div>
+
+                        <!-- Career Highlights Sub-Section -->
+                        <div class="about-section-block">
+                            <h4 class="block-title">
+                                <span class="block-icon" aria-hidden="true">🏆</span>
+                                <span>Career & Project Highlights</span>
+                            </h4>
+                            <div class="highlights-grid">
+                                <div class="highlight-card">
+                                    <div class="highlight-badge">HACKATHON</div>
+                                    <h5 class="highlight-title">Smart India Hackathon (SIH)</h5>
+                                    <p class="highlight-desc">
+                                        Competed at the institutional internal level, collaborating with teammates to
+                                        ideate,
+                                        architect, and pitch technical solutions under rapid prototyping deadlines.
+                                    </p>
+                                </div>
+                                <div class="highlight-card">
+                                    <div class="highlight-badge">IOT & HARDWARE</div>
+                                    <h5 class="highlight-title">RegenCity — Smart Automated Dustbin</h5>
+                                    <p class="highlight-desc">
+                                        Engineered an IoT waste-monitoring system with Arduino Uno and ultrasonic
+                                        telemetry to
+                                        track fill levels in real time and prevent container overflow.
+                                    </p>
+                                </div>
+                                <div class="highlight-card">
+                                    <div class="highlight-badge">ENERGY EFFICIENCY</div>
+                                    <h5 class="highlight-title">LumiSense — Smart Street Lighting</h5>
+                                    <p class="highlight-desc">
+                                        Developed a microcontroller-driven lighting prototype using IR sensors that
+                                        dynamically
+                                        scales LED illumination based on detected pedestrian and vehicle activity.
+                                    </p>
+                                </div>
+                                <div class="highlight-card">
+                                    <div class="highlight-badge">SCHOLASTIC EXCELLENCE</div>
+                                    <h5 class="highlight-title">Disciplined Academic Foundations</h5>
+                                    <p class="highlight-desc">
+                                        Maintained a stellar academic baseline with <strong>86% in Pre-University
+                                            (PUC)</strong>
+                                        and <strong>86.4% in SSLC (10th)</strong>, carrying strong analytical discipline
+                                        into engineering.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Personal Interests & Beyond the Code -->
+                        <div class="about-section-block">
+                            <h4 class="block-title">
+                                <span class="block-icon" aria-hidden="true">💡</span>
+                                <span>Personal Interests & Creative Passions</span>
+                            </h4>
+                            <p class="interests-lead">
+                                When I step away from compilers and schematics, here is what fuels my curiosity and
+                                creativity:
+                            </p>
+                            <div class="interests-chips-grid">
+                                <div class="interest-chip">
+                                    <span class="chip-icon">🤖</span>
+                                    <span class="chip-text">AI & Neural Networks</span>
+                                </div>
+                                <div class="interest-chip">
+                                    <span class="chip-icon">🔌</span>
+                                    <span class="chip-text">IoT & Embedded Systems</span>
+                                </div>
+                                <div class="interest-chip">
+                                    <span class="chip-icon">👾</span>
+                                    <span class="chip-text">Retro Gaming & Pixel Art</span>
+                                </div>
+                                <div class="interest-chip">
+                                    <span class="chip-icon">⛰️</span>
+                                    <span class="chip-text">Western Ghats Treks</span>
+                                </div>
+                                <div class="interest-chip">
+                                    <span class="chip-icon">☕</span>
+                                    <span class="chip-text">Chikkamagaluru Coffee Culture</span>
+                                </div>
+                                <div class="interest-chip">
+                                    <span class="chip-icon">🧩</span>
+                                    <span class="chip-text">Algorithmic Puzzles & DSA</span>
+                                </div>
+                                <div class="interest-chip">
+                                    <span class="chip-icon">🌐</span>
+                                    <span class="chip-text">Open Source Exploration</span>
+                                </div>
+                                <div class="interest-chip">
+                                    <span class="chip-icon">🎧</span>
+                                    <span class="chip-text">Chiptunes & Lo-Fi Beats</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Quick Developer Config Code Block -->
+                        <div class="developer-card" aria-hidden="true">
+                            <div class="dev-card-header">
+                                <span class="dev-dot red"></span>
+                                <span class="dev-dot yellow"></span>
+                                <span class="dev-dot green"></span>
+                                <span class="dev-card-title">shreyas.config.ts</span>
+                            </div>
+                            <pre class="dev-card-code"><code>{
+  <span class="json-key">"engineer"</span>: <span class="json-string">"Shreyas A"</span>,
+  <span class="json-key">"discipline"</span>: <span class="json-string">"Artificial Intelligence & Machine Learning"</span>,
+  <span class="json-key">"college"</span>: <span class="json-string">"Adichunchanagiri Institute of Technology (AIT)"</span>,
+  <span class="json-key">"core_toolkit"</span>: [<span class="json-string">"Python"</span>, <span class="json-string">"C++"</span>, <span class="json-string">"Java"</span>, <span class="json-string">"SQL"</span>, <span class="json-string">"Embedded C"</span>, <span class="json-string">"Git"</span>],
+  <span class="json-key">"current_focus"</span>: <span class="json-string">"Data Structures & Deep Learning Architectures"</span>,
+  <span class="json-key">"open_to"</span>: <span class="json-string">"Summer Internships, Research & Hackathons"</span>
+}</code></pre>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bottom Metrics Strip -->
+                <div class="about-metrics-strip" aria-label="Key Highlights and Academic Metrics">
+                    <div class="stat-card">
+                        <span class="stat-number">2nd</span>
+                        <span class="stat-label">Year B.E. (AIML)</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number">86%+</span>
+                        <span class="stat-label">Academic Distinction</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number">2+</span>
+                        <span class="stat-label">IoT Embedded Systems</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number">SIH</span>
+                        <span class="stat-label">Hackathon Competitor</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================== -->
+        <!-- SECTION 3: SKILLS SECTION (Pixel Art & Core Competencies) -->
+        <!-- ==================================================== -->
+        <section id="skills" class="section skills-section pixel-skills-section" aria-labelledby="skills-title">
+            <div class="container">
+                <!-- Section Header -->
+                <div class="section-header">
+                    <span class="section-tagline">03 // STATS & ABILITIES</span>
+                    <h2 id="skills-title" class="section-title">Technical Skills & Competencies</h2>
+                    <p class="section-subtitle">
+                        An 8-bit character stat sheet detailing programming proficiencies, machine intelligence workflows, and embedded engineering capabilities.
+                    </p>
+                </div>
+
+                <!-- Interactive Pixel Filter Tabs (Category Switcher) -->
+                <div class="skills-filter-nav" role="tablist" aria-label="Skills Category Filter">
+                    <button type="button" class="skill-filter-btn active" role="tab" aria-selected="true" data-filter="all" id="filter-all-btn">
+                        <span class="filter-pixel-icon" aria-hidden="true">★</span>
+                        <span>ALL STATS</span>
+                    </button>
+                    <button type="button" class="skill-filter-btn" role="tab" aria-selected="false" data-filter="languages" id="filter-languages-btn">
+                        <span class="filter-pixel-icon" aria-hidden="true">💻</span>
+                        <span>LANGUAGES & CORE</span>
+                    </button>
+                    <button type="button" class="skill-filter-btn" role="tab" aria-selected="false" data-filter="aiml" id="filter-aiml-btn">
+                        <span class="filter-pixel-icon" aria-hidden="true">🧠</span>
+                        <span>AI & MACHINE LEARNING</span>
+                    </button>
+                    <button type="button" class="skill-filter-btn" role="tab" aria-selected="false" data-filter="iot" id="filter-iot-btn">
+                        <span class="filter-pixel-icon" aria-hidden="true">⚡</span>
+                        <span>IOT & EMBEDDED</span>
+                    </button>
+                    <button type="button" class="skill-filter-btn" role="tab" aria-selected="false" data-filter="tools" id="filter-tools-btn">
+                        <span class="filter-pixel-icon" aria-hidden="true">🛠️</span>
+                        <span>TOOLS & WEB DEV</span>
+                    </button>
+                </div>
+
+                <!-- Skills Category Grid -->
+                <div class="skills-grid" id="skills-grid-container">
+
+                    <!-- ======================================================== -->
+                    <!-- CATEGORY 1: PROGRAMMING LANGUAGES & CORE COMPUTER SCIENCE-->
+                    <!-- Represents primary syntactic fluency and algorithmic code execution -->
+                    <!-- ======================================================== -->
+                    <article class="skill-category-card" data-category="languages">
+                        <div class="category-header">
+                            <span class="category-icon" aria-hidden="true">💻</span>
+                            <div class="category-title-group">
+                                <span class="category-badge">CLASS: CODE_SYNTAX</span>
+                                <h3 class="category-title">Languages & Core</h3>
+                            </div>
+                            <span class="category-lvl-tag">LVL 89</span>
+                        </div>
+                        <p class="category-desc">
+                            Foundational programming languages used for algorithmic problem solving, object-oriented design, and system development.
+                        </p>
+
+                        <!-- Skill Item 1: Python (Primary AI, ML & Automation language) -->
+                        <div class="skill-meter-item" data-skill="Python">
+                            <div class="skill-meta-row">
+                                <span class="skill-name">
+                                    <span class="skill-icon" aria-hidden="true">🐍</span>
+                                    <strong>Python</strong>
+                                    <span class="skill-role-tag">Core / AI & Scripting</span>
+                                </span>
+                                <span class="skill-percent">90%</span>
+                            </div>
+                            <!-- Segmented Retro HP/XP Meter representing 90% proficiency -->
+                            <div class="pixel-meter-track" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" aria-label="Python Proficiency 90%">
+                                <div class="pixel-meter-fill fill-python" style="width: 90%;"></div>
+                            </div>
+                            <span class="skill-subtext">Data science workflows, script automation & algorithm execution</span>
+                        </div>
+
+                        <!-- Skill Item 2: C / C++ (High performance, OOP & low-level memory control) -->
+                        <div class="skill-meter-item" data-skill="C/C++">
+                            <div class="skill-meta-row">
+                                <span class="skill-name">
+                                    <span class="skill-icon" aria-hidden="true">⚡</span>
+                                    <strong>C / C++</strong>
+                                    <span class="skill-role-tag">Performance & OOP</span>
+                                </span>
+                                <span class="skill-percent">88%</span>
+                            </div>
+                            <!-- Segmented Retro HP/XP Meter representing 88% proficiency -->
+                            <div class="pixel-meter-track" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100" aria-label="C and C++ Proficiency 88%">
+                                <div class="pixel-meter-fill fill-cpp" style="width: 88%;"></div>
+                            </div>
+                            <span class="skill-subtext">Data structures, memory pointers & hardware-level execution</span>
+                        </div>
+
+                        <!-- Skill Item 3: Java (Enterprise Object-Oriented Architecture & Design Patterns) -->
+                        <div class="skill-meter-item" data-skill="Java">
+                            <div class="skill-meta-row">
+                                <span class="skill-name">
+                                    <span class="skill-icon" aria-hidden="true">☕</span>
+                                    <strong>Java</strong>
+                                    <span class="skill-role-tag">OOP Fundamentals</span>
+                                </span>
+                                <span class="skill-percent">82%</span>
+                            </div>
+                            <!-- Segmented Retro HP/XP Meter representing 82% proficiency -->
+                            <div class="pixel-meter-track" role="progressbar" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100" aria-label="Java Proficiency 82%">
+                                <div class="pixel-meter-fill fill-java" style="width: 82%;"></div>
+                            </div>
+                            <span class="skill-subtext">Class hierarchies, robust OOP abstractions & modular systems</span>
+                        </div>
+
+                        <!-- Skill Item 4: SQL (Relational database query language and schema modeling) -->
+                        <div class="skill-meter-item" data-skill="SQL">
+                            <div class="skill-meta-row">
+                                <span class="skill-name">
+                                    <span class="skill-icon" aria-hidden="true">🗄️</span>
+                                    <strong>SQL</strong>
+                                    <span class="skill-role-tag">Relational Data</span>
+                                </span>
+                                <span class="skill-percent">85%</span>
+                            </div>
+                            <!-- Segmented Retro HP/XP Meter representing 85% proficiency -->
+                            <div class="pixel-meter-track" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-label="SQL Proficiency 85%">
+                                <div class="pixel-meter-fill fill-sql" style="width: 85%;"></div>
+                            </div>
+                            <span class="skill-subtext">Schema modeling, table relationships, aggregation & join queries</span>
+                        </div>
+
+                        <!-- Skill Pill Badges for Secondary Web Languages -->
+                        <div class="sub-skills-block">
+                            <span class="sub-skills-label">ADDITIONAL SYNTAX:</span>
+                            <div class="skills-pills-list">
+                                <span class="skill-pill"><span>🏷️</span> HTML5 Semantics</span>
+                                <span class="skill-pill"><span>🎨</span> Modern CSS3</span>
+                                <span class="skill-pill"><span>⚡</span> JavaScript (ES6+)</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- ======================================================== -->
+                    <!-- CATEGORY 2: ARTIFICIAL INTELLIGENCE & MACHINE LEARNING   -->
+                    <!-- Represents core engineering domain as an AIML undergraduate student -->
+                    <!-- ======================================================== -->
+                    <article class="skill-category-card" data-category="aiml">
+                        <div class="category-header">
+                            <span class="category-icon" aria-hidden="true">🧠</span>
+                            <div class="category-title-group">
+                                <span class="category-badge">CLASS: NEURAL_LOGIC</span>
+                                <h3 class="category-title">AI & Machine Learning</h3>
+                            </div>
+                            <span class="category-lvl-tag">LVL 86</span>
+                        </div>
+                        <p class="category-desc">
+                            Theoretical foundations, mathematical models, and practical data structures powering intelligent machines.
+                        </p>
+
+                        <!-- Skill Item 1: Machine Learning Fundamentals (Supervised & Unsupervised models) -->
+                        <div class="skill-meter-item" data-skill="ML Fundamentals">
+                            <div class="skill-meta-row">
+                                <span class="skill-name">
+                                    <span class="skill-icon" aria-hidden="true">🤖</span>
+                                    <strong>ML Fundamentals</strong>
+                                    <span class="skill-role-tag">Supervised / Unsupervised</span>
+                                </span>
+                                <span class="skill-percent">85%</span>
+                            </div>
+                            <div class="pixel-meter-track" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-label="Machine Learning Fundamentals 85%">
+                                <div class="pixel-meter-fill fill-ml" style="width: 85%;"></div>
+                            </div>
+                            <span class="skill-subtext">Regression, classification algorithms, loss functions & clustering</span>
+                        </div>
+
+                        <!-- Skill Item 2: Data Structures & Algorithms (Core Problem-Solving Competency) -->
+                        <div class="skill-meter-item" data-skill="DSA">
+                            <div class="skill-meta-row">
+                                <span class="skill-name">
+                                    <span class="skill-icon" aria-hidden="true">🧩</span>
+                                    <strong>Data Structures & Algorithms</strong>
+                                    <span class="skill-role-tag">Core Problem Solving</span>
+                                </span>
+                                <span class="skill-percent">88%</span>
+                            </div>
+                            <div class="pixel-meter-track" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100" aria-label="Data Structures and Algorithms 88%">
+                                <div class="pixel-meter-fill fill-dsa" style="width: 88%;"></div>
+                            </div>
+                            <span class="skill-subtext">Arrays, linked lists, trees, search & sort complexity optimization</span>
+                        </div>
+
+                        <!-- Skill Item 3: Data Preprocessing & Analysis (Feature cleaning & dataset exploration) -->
+                        <div class="skill-meter-item" data-skill="Data Analytics">
+                            <div class="skill-meta-row">
+                                <span class="skill-name">
+                                    <span class="skill-icon" aria-hidden="true">📊</span>
+                                    <strong>Data Processing & Analytics</strong>
+                                    <span class="skill-role-tag">Feature Pipeline</span>
+                                </span>
+                                <span class="skill-percent">82%</span>
+                            </div>
+                            <div class="pixel-meter-track" role="progressbar" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100" aria-label="Data Processing and Analytics 82%">
+                                <div class="pixel-meter-fill fill-data" style="width: 82%;"></div>
+                            </div>
+                            <span class="skill-subtext">Dataset cleaning, feature extraction, normalization & metric evaluation</span>
+                        </div>
+
+                        <!-- Skill Item 4: Neural Foundations & Computer Vision Concepts -->
+                        <div class="skill-meter-item" data-skill="Neural Models">
+                            <div class="skill-meta-row">
+                                <span class="skill-name">
+                                    <span class="skill-icon" aria-hidden="true">👁️</span>
+                                    <strong>Neural Network Architectures</strong>
+                                    <span class="skill-role-tag">Vision & Heuristics</span>
+                                </span>
+                                <span class="skill-percent">80%</span>
+                            </div>
+                            <div class="pixel-meter-track" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" aria-label="Neural Network Architectures 80%">
+                                <div class="pixel-meter-fill fill-neural" style="width: 80%;"></div>
+                            </div>
+                            <span class="skill-subtext">Perceptrons, forward/back propagation & convolutional concepts</span>
+                        </div>
+
+                        <!-- Sub-Skills List -->
+                        <div class="sub-skills-block">
+                            <span class="sub-skills-label">ASSOCIATED CONCEPTS:</span>
+                            <div class="skills-pills-list">
+                                <span class="skill-pill"><span>📈</span> Statistical Modeling</span>
+                                <span class="skill-pill"><span>🎯</span> Model Evaluation</span>
+                                <span class="skill-pill"><span>🔬</span> Exploratory Data Analysis</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- ======================================================== -->
+                    <!-- CATEGORY 3: IOT & EMBEDDED SYSTEMS ENGINEERING           -->
+                    <!-- Represents physical microcontroller hardware and sensor telemetry -->
+                    <!-- ======================================================== -->
+                    <article class="skill-category-card" data-category="iot">
+                        <div class="category-header">
+                            <span class="category-icon" aria-hidden="true">⚡</span>
+                            <div class="category-title-group">
+                                <span class="category-badge">CLASS: HARDWARE_IO</span>
+                                <h3 class="category-title">IoT & Embedded Systems</h3>
+                            </div>
+                            <span class="category-lvl-tag">LVL 88</span>
+                        </div>
+                        <p class="category-desc">
+                            Hardware programming, sensor interfacing, and physical computing solutions deployed in real-world systems.
+                        </p>
+
+                        <!-- Skill Item 1: Arduino Uno & Microcontrollers -->
+                        <div class="skill-meter-item" data-skill="Arduino Uno">
+                            <div class="skill-meta-row">
+                                <span class="skill-name">
+                                    <span class="skill-icon" aria-hidden="true">🔌</span>
+                                    <strong>Arduino Uno & Microcontrollers</strong>
+                                    <span class="skill-role-tag">Hardware Core</span>
+                                </span>
+                                <span class="skill-percent">90%</span>
+                            </div>
+                            <div class="pixel-meter-track" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" aria-label="Arduino Uno and Microcontrollers 90%">
+                                <div class="pixel-meter-fill fill-arduino" style="width: 90%;"></div>
+                            </div>
+                            <span class="skill-subtext">Board flashing, pin config, digital/analog signal read & actuation</span>
+                        </div>
+
+                        <!-- Skill Item 2: Ultrasonic & IR Sensor Telemetry (RegenCity & LumiSense hardware) -->
+                        <div class="skill-meter-item" data-skill="Sensors">
+                            <div class="skill-meta-row">
+                                <span class="skill-name">
+                                    <span class="skill-icon" aria-hidden="true">📡</span>
+                                    <strong>Sensor Telemetry & Prototyping</strong>
+                                    <span class="skill-role-tag">Ultrasonic & IR</span>
+                                </span>
+                                <span class="skill-percent">88%</span>
+                            </div>
+                            <div class="pixel-meter-track" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100" aria-label="Sensor Telemetry and Prototyping 88%">
+                                <div class="pixel-meter-fill fill-sensors" style="width: 88%;"></div>
+                            </div>
+                            <span class="skill-subtext">Proximity detection, fill-level calculations & real-time thresholding</span>
+                        </div>
+
+                        <!-- Skill Item 3: Embedded C Programming (Low-level firmware control) -->
+                        <div class="skill-meter-item" data-skill="Embedded C">
+                            <div class="skill-meta-row">
+                                <span class="skill-name">
+                                    <span class="skill-icon" aria-hidden="true">⚙️</span>
+                                    <strong>Embedded C & Firmware Logic</strong>
+                                    <span class="skill-role-tag">Low-Level Code</span>
+                                </span>
+                                <span class="skill-percent">84%</span>
+                            </div>
+                            <div class="pixel-meter-track" role="progressbar" aria-valuenow="84" aria-valuemin="0" aria-valuemax="100" aria-label="Embedded C and Firmware Logic 84%">
+                                <div class="pixel-meter-fill fill-embedc" style="width: 84%;"></div>
+                            </div>
+                            <span class="skill-subtext">State machines, interrupt handlers, delay timers & loop optimization</span>
+                        </div>
+
+                        <!-- Skill Item 4: Smart Automation Architectures (Applied end-to-end projects) -->
+                        <div class="skill-meter-item" data-skill="Automation">
+                            <div class="skill-meta-row">
+                                <span class="skill-name">
+                                    <span class="skill-icon" aria-hidden="true">💡</span>
+                                    <strong>Energy & Waste Automation</strong>
+                                    <span class="skill-role-tag">Applied Systems</span>
+                                </span>
+                                <span class="skill-percent">86%</span>
+                            </div>
+                            <div class="pixel-meter-track" role="progressbar" aria-valuenow="86" aria-valuemin="0" aria-valuemax="100" aria-label="Energy and Waste Automation 86%">
+                                <div class="pixel-meter-fill fill-auto" style="width: 86%;"></div>
+                            </div>
+                            <span class="skill-subtext">Real-world smart dustbin (RegenCity) & automated street lights (LumiSense)</span>
+                        </div>
+
+                        <!-- Sub-Skills List -->
+                        <div class="sub-skills-block">
+                            <span class="sub-skills-label">HARDWARE ENVIRONMENT:</span>
+                            <div class="skills-pills-list">
+                                <span class="skill-pill"><span>🔧</span> Arduino IDE</span>
+                                <span class="skill-pill"><span>🔋</span> Circuit Breadboarding</span>
+                                <span class="skill-pill"><span>📶</span> Wireless Telemetry</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- ======================================================== -->
+                    <!-- CATEGORY 4: TOOLS, DEV ENVIRONMENT & WEB PLATFORMS       -->
+                    <!-- Represents daily workflow, source control, and client-side web tooling -->
+                    <!-- ======================================================== -->
+                    <article class="skill-category-card" data-category="tools">
+                        <div class="category-header">
+                            <span class="category-icon" aria-hidden="true">🛠️</span>
+                            <div class="category-title-group">
+                                <span class="category-badge">CLASS: DEV_OPERATIONS</span>
+                                <h3 class="category-title">Tools & Web Platforms</h3>
+                            </div>
+                            <span class="category-lvl-tag">LVL 90</span>
+                        </div>
+                        <p class="category-desc">
+                            Version control systems, development workflows, and modern web engineering tools used to build end-to-end software.
+                        </p>
+
+                        <!-- Skill Item 1: Git & Version Control -->
+                        <div class="skill-meter-item" data-skill="Git">
+                            <div class="skill-meta-row">
+                                <span class="skill-name">
+                                    <span class="skill-icon" aria-hidden="true">🌿</span>
+                                    <strong>Git & Version Control</strong>
+                                    <span class="skill-role-tag">Source Control</span>
+                                </span>
+                                <span class="skill-percent">88%</span>
+                            </div>
+                            <div class="pixel-meter-track" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100" aria-label="Git and Version Control 88%">
+                                <div class="pixel-meter-fill fill-git" style="width: 88%;"></div>
+                            </div>
+                            <span class="skill-subtext">Branching, merge workflows, commit hygiene & remote sync</span>
+                        </div>
+
+                        <!-- Skill Item 2: GitHub & Open Collaboration -->
+                        <div class="skill-meter-item" data-skill="GitHub">
+                            <div class="skill-meta-row">
+                                <span class="skill-name">
+                                    <span class="skill-icon" aria-hidden="true">🐙</span>
+                                    <strong>GitHub & Repositories</strong>
+                                    <span class="skill-role-tag">Collaboration</span>
+                                </span>
+                                <span class="skill-percent">88%</span>
+                            </div>
+                            <div class="pixel-meter-track" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100" aria-label="GitHub and Repositories 88%">
+                                <div class="pixel-meter-fill fill-github" style="width: 88%;"></div>
+                            </div>
+                            <span class="skill-subtext">Release tracking, project management, README docs & PR reviews</span>
+                        </div>
+
+                        <!-- Skill Item 3: VS Code & Developer Environment -->
+                        <div class="skill-meter-item" data-skill="VS Code">
+                            <div class="skill-meta-row">
+                                <span class="skill-name">
+                                    <span class="skill-icon" aria-hidden="true">💻</span>
+                                    <strong>VS Code & Workspaces</strong>
+                                    <span class="skill-role-tag">Primary IDE</span>
+                                </span>
+                                <span class="skill-percent">92%</span>
+                            </div>
+                            <div class="pixel-meter-track" role="progressbar" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100" aria-label="VS Code and Workspaces 92%">
+                                <div class="pixel-meter-fill fill-vscode" style="width: 92%;"></div>
+                            </div>
+                            <span class="skill-subtext">Multi-language linting, terminal integration & rapid debugging</span>
+                        </div>
+
+                        <!-- Skill Item 4: Web UI Architecture & Responsive Design -->
+                        <div class="skill-meter-item" data-skill="Web UI">
+                            <div class="skill-meta-row">
+                                <span class="skill-name">
+                                    <span class="skill-icon" aria-hidden="true">🌐</span>
+                                    <strong>Responsive UI & Web APIs</strong>
+                                    <span class="skill-role-tag">Frontend & Design</span>
+                                </span>
+                                <span class="skill-percent">85%</span>
+                            </div>
+                            <div class="pixel-meter-track" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-label="Responsive UI and Web APIs 85%">
+                                <div class="pixel-meter-fill fill-web" style="width: 85%;"></div>
+                            </div>
+                            <span class="skill-subtext">DOM manipulation, Web Audio API, responsive media queries & pixel aesthetics</span>
+                        </div>
+
+                        <!-- Sub-Skills List -->
+                        <div class="sub-skills-block">
+                            <span class="sub-skills-label">DEVELOPER ECOSYSTEM:</span>
+                            <div class="skills-pills-list">
+                                <span class="skill-pill"><span>🐧</span> Linux Basics</span>
+                                <span class="skill-pill"><span>⚡</span> Powershell / Bash</span>
+                                <span class="skill-pill"><span>🔄</span> CI/CD Awareness</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- ======================================================== -->
+                <!-- CORE COMPETENCY PILLARS (Specialization Highlights)       -->
+                <!-- ======================================================== -->
+                <div class="core-competencies-banner" aria-label="Core Engineering Competencies">
+                    <div class="competency-card">
+                        <div class="competency-icon-frame">
+                            <span class="competency-icon" aria-hidden="true">🧩</span>
+                        </div>
+                        <div class="competency-content">
+                            <span class="competency-tag">PILLAR 01</span>
+                            <h4 class="competency-title">Algorithmic Problem Solving</h4>
+                            <p class="competency-desc">
+                                Approaching engineering challenges with rigorous data structures, quantitative logic, and clean time/space efficiency.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="competency-card">
+                        <div class="competency-icon-frame">
+                            <span class="competency-icon" aria-hidden="true">🤖</span>
+                        </div>
+                        <div class="competency-content">
+                            <span class="competency-tag">PILLAR 02</span>
+                            <h4 class="competency-title">Intelligent Automation</h4>
+                            <p class="competency-desc">
+                                Melding AI/ML statistical heuristics with practical software workflows to solve tangible, real-world community problems.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="competency-card">
+                        <div class="competency-icon-frame">
+                            <span class="competency-icon" aria-hidden="true">⚡</span>
+                        </div>
+                        <div class="competency-content">
+                            <span class="competency-tag">PILLAR 03</span>
+                            <h4 class="competency-title">Hardware-to-Software Bridge</h4>
+                            <p class="competency-desc">
+                                Seamlessly linking physical sensors and microcontrollers with high-level software dashboards and control logic.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="competency-card">
+                        <div class="competency-icon-frame">
+                            <span class="competency-icon" aria-hidden="true">🏆</span>
+                        </div>
+                        <div class="competency-content">
+                            <span class="competency-tag">PILLAR 04</span>
+                            <h4 class="competency-title">Hackathon Grit & Agility</h4>
+                            <p class="competency-desc">
+                                Pro        <!-- ==================================================== -->
+        <!-- SECTION 4: TIMELINE SECTION (Education & Milestones) -->
+        <!-- ==================================================== -->
+        <section id="timeline" class="section timeline-section pixel-timeline-section" aria-labelledby="timeline-title">
+            <div class="container">
+                <!-- Section Header -->
+                <div class="section-header">
+                    <span class="section-tagline">04 // QUEST LOG // CHRONICLE</span>
+                    <h2 id="timeline-title" class="section-title">Education, Projects & Career Milestones</h2>
+                    <p class="section-subtitle">
+                        A chronological progression mapping scholastic distinctions, real-world embedded engineering projects, and hackathon milestones.
+                    </p>
+                </div>
+
+                <!-- Timeline Category Filter & Sort Controls -->
+                <div class="timeline-hud-controls" aria-label="Timeline Controls">
+                    <!-- Category Filter Tabs -->
+                    <div class="timeline-filter-group" role="tablist" aria-label="Filter events by category">
+                        <button type="button" class="timeline-filter-btn active" data-filter="all" role="tab" aria-selected="true" id="tl-filter-all">
+                            <span class="filter-icon" aria-hidden="true">★</span>
+                            <span>ALL EVENTS</span>
+                        </button>
+                        <button type="button" class="timeline-filter-btn" data-filter="education" role="tab" aria-selected="false" id="tl-filter-edu">
+                            <span class="filter-icon" aria-hidden="true">🎓</span>
+                            <span>EDUCATION</span>
+                        </button>
+                        <button type="button" class="timeline-filter-btn" data-filter="projects" role="tab" aria-selected="false" id="tl-filter-proj">
+                            <span class="filter-icon" aria-hidden="true">⚡</span>
+                            <span>MAJOR PROJECTS</span>
+                        </button>
+                        <button type="button" class="timeline-filter-btn" data-filter="milestones" role="tab" aria-selected="false" id="tl-filter-hack">
+                            <span class="filter-icon" aria-hidden="true">🏆</span>
+                            <span>HACKATHONS & HONORS</span>
+                        </button>
+                    </div>
+
+                    <!-- Chronological Sort Switcher -->
+                    <div class="timeline-sort-group" aria-label="Timeline chronological order">
+                        <button type="button" class="timeline-sort-btn active" id="sort-journey-btn" data-order="journey"
+                            title="View chronological progression from school to university">
+                            <span>▲ School → University</span>
+                        </button>
+                        <button type="button" class="timeline-sort-btn" id="sort-recent-btn" data-order="recent"
+                            title="View most recent engineering achievements first">
+                            <span>▼ Latest First</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Timeline Events Container -->
+                <div class="timeline-container" id="timeline-events-container">
+
+                    <!-- Event 1: Secondary School (SSLC) Distinction -->
+                    <article class="timeline-item" data-category="education" data-order-idx="1">
+                        <div class="timeline-marker education-marker" aria-hidden="true">
+                            <span class="marker-icon">🎓</span>
+                        </div>
+                        <div class="timeline-content-card">
+                            <div class="timeline-header">
+                                <div class="timeline-badge-group">
+                                    <span class="timeline-badge education">10th Grade · SSLC</span>
+                                    <span class="timeline-badge distinction">★ Distinction (86.4%)</span>
+                                </div>
+                                <time class="timeline-period">Secondary School</time>
+                            </div>
+                            <h3 class="timeline-role">Secondary School Examination (SSLC)</h3>
+                            <h4 class="timeline-institution">Jilla Vokkaligara Sangha <span class="location">· Karnataka, India</span></h4>
+
+                            <!-- Academic Merit Pill -->
+                            <div class="timeline-score-strip">
+                                <div class="score-pill gold">
+                                    <span class="score-label">Scholastic Honor:</span>
+                                    <span class="score-val">Distinction · 86.4%</span>
+                                </div>
+                            </div>
+
+                            <ul class="timeline-bullets">
+                                <li>Graduated secondary schooling with <strong>Distinction honors</strong> at Jilla Vokkaligara Sangha.</li>
+                                <li>Built foundational excellence in Mathematics, Science, and Analytical Logic.</li>
+                                <li>Actively participated in scholastic science exhibitions and analytical competitions.</li>
+                            </ul>
+
+                            <div class="timeline-tags">
+                                <span class="tag">SSLC</span>
+                                <span class="tag">Distinction</span>
+                                <span class="tag">Mathematics</span>
+                                <span class="tag">Analytical Thinking</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Event 2: Pre-University Course (PUC) Distinction -->
+                    <article class="timeline-item" data-category="education" data-order-idx="2">
+                        <div class="timeline-marker education-marker" aria-hidden="true">
+                            <span class="marker-icon">🎓</span>
+                        </div>
+                        <div class="timeline-content-card">
+                            <div class="timeline-header">
+                                <div class="timeline-badge-group">
+                                    <span class="timeline-badge education">Pre-University · 12th</span>
+                                    <span class="timeline-badge distinction">★ Distinction (86.0%)</span>
+                                </div>
+                                <time class="timeline-period">Pre-University Course</time>
+                            </div>
+                            <h3 class="timeline-role">Pre-University Course (PUC) — Science Stream (PCMC)</h3>
+                            <h4 class="timeline-institution">Sri Sai Angels Pre University College <span class="location">· Karnataka, India</span></h4>
+
+                            <!-- Academic Merit Pill -->
+                            <div class="timeline-score-strip">
+                                <div class="score-pill gold">
+                                    <span class="score-label">Scholastic Honor:</span>
+                                    <span class="score-val">Distinction · 86.0%</span>
+                                </div>
+                            </div>
+
+                            <ul class="timeline-bullets">
+                                <li>Completed Pre-University College with <strong>Distinction honors</strong> in the Science stream.</li>
+                                <li>Intensive coursework in Physics, Chemistry, Mathematics, and Computer Science fundamentals.</li>
+                                <li>Developed algorithmic mindset and programming principles, creating a strong bedrock for engineering.</li>
+                            </ul>
+
+                            <div class="timeline-tags">
+                                <span class="tag">PUC / 12th</span>
+                                <span class="tag">Computer Science</span>
+                                <span class="tag">Physics & Math</span>
+                                <span class="tag">Distinction</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Event 3: Major Project Launch: LumiSense -->
+                    <article class="timeline-item" data-category="projects" data-order-idx="3">
+                        <div class="timeline-marker project-marker" aria-hidden="true">
+                            <span class="marker-icon">💡</span>
+                        </div>
+                        <div class="timeline-content-card">
+                            <div class="timeline-header">
+                                <div class="timeline-badge-group">
+                                    <span class="timeline-badge project">Major Project</span>
+                                    <span class="timeline-badge energy">★ Energy Conservation</span>
+                                </div>
+                                <time class="timeline-period">Project Release</time>
+                            </div>
+                            <h3 class="timeline-role">LumiSense — Automated Smart Street Lighting System</h3>
+                            <h4 class="timeline-institution">Hardware & Embedded Systems Automation <span class="location">· Microcontroller Lab</span></h4>
+
+                            <div class="timeline-score-strip">
+                                <div class="score-pill emerald">
+                                    <span class="score-label">Energy Efficiency:</span>
+                                    <span class="score-val">Adaptive PWM Dimming</span>
+                                </div>
+                            </div>
+
+                            <ul class="timeline-bullets">
+                                <li>Engineered an autonomous street light control system utilizing infrared (IR) sensor arrays.</li>
+                                <li>Programmed Arduino Uno firmware in Embedded C to modulate LED illumination based on pedestrian presence.</li>
+                                <li>Achieved significant reduction in baseline nocturnal energy consumption during low-traffic periods.</li>
+                            </ul>
+
+                            <div class="timeline-tags">
+                                <span class="tag">Arduino Uno</span>
+                                <span class="tag">IR Sensor Array</span>
+                                <span class="tag">Embedded C</span>
+                                <span class="tag">Energy Automation</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Event 4: Undergraduate Engineering Studies (B.E. AIML) -->
+                    <article class="timeline-item" data-category="education" data-order-idx="4">
+                        <div class="timeline-marker education-marker" aria-hidden="true">
+                            <span class="marker-icon">⚡</span>
+                        </div>
+                        <div class="timeline-content-card">
+                            <div class="timeline-header">
+                                <div class="timeline-badge-group">
+                                    <span class="timeline-badge education">B.E. Undergraduate</span>
+                                    <span class="timeline-badge current">Current Quest · 2nd Year</span>
+                                </div>
+                                <time class="timeline-period" datetime="2024">2024 — Present</time>
+                            </div>
+                            <h3 class="timeline-role">Bachelor of Engineering (B.E.) — AI & Machine Learning</h3>
+                            <h4 class="timeline-institution">Adichunchanagiri Institute of Technology <span class="location">· Chikkamagaluru, Karnataka</span></h4>
+
+                            <!-- Semester Performance Scores -->
+                            <div class="timeline-score-strip">
+                                <div class="score-pill emerald">
+                                    <span class="score-label">1st Sem SGPA:</span>
+                                    <span class="score-val">8.45</span>
+                                </div>
+                                <div class="score-pill emerald">
+                                    <span class="score-label">2nd Sem SGPA:</span>
+                                    <span class="score-val">7.25</span>
+                                </div>
+                            </div>
+
+                            <ul class="timeline-bullets">
+                                <li>Pursuing B.E. in Artificial Intelligence & Machine Learning (AIML) at AIT (affiliated to VTU).</li>
+                                <li>Curriculum highlights: Data Structures & Algorithms, Object-Oriented Programming (Java/C++), AI & ML Foundations, and Database Management.</li>
+                                <li>Actively bridging theoretical algorithms with physical microcontrollers and community-driven applications.</li>
+                            </ul>
+
+                            <div class="timeline-tags">
+                                <span class="tag">Adichunchanagiri Institute of Tech</span>
+                                <span class="tag">AIML</span>
+                                <span class="tag">1st Sem: 8.45 SGPA</span>
+                                <span class="tag">2nd Sem: 7.25 SGPA</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Event 5: Major Project Launch: ReGenCity -->
+                    <article class="timeline-item" data-category="projects" data-order-idx="5">
+                        <div class="timeline-marker project-marker" aria-hidden="true">
+                            <span class="marker-icon">🗑️</span>
+                        </div>
+                        <div class="timeline-content-card">
+                            <div class="timeline-header">
+                                <div class="timeline-badge-group">
+                                    <span class="timeline-badge project">Major Project</span>
+                                    <span class="timeline-badge cleantech">★ CleanTech IoT</span>
+                                </div>
+                                <time class="timeline-period">Project Release</time>
+                            </div>
+                            <h3 class="timeline-role">ReGenCity — Automated Smart IoT Dustbin</h3>
+                            <h4 class="timeline-institution">Urban Waste Management & Sensor Telemetry <span class="location">· Smart City Initiative</span></h4>
+
+                            <div class="timeline-score-strip">
+                                <div class="score-pill emerald">
+                                    <span class="score-label">Telemetry Type:</span>
+                                    <span class="score-val">Ultrasonic Fill Detection</span>
+                                </div>
+                            </div>
+
+                            <ul class="timeline-bullets">
+                                <li>Designed and deployed an intelligent automated dustbin featuring real-time fill-level calculation.</li>
+                                <li>Integrated HC-SR04 ultrasonic sensor with Arduino Uno to trigger alerts before overflow conditions occur.</li>
+                                <li>Configured wireless telemetry architecture for municipal waste logistics optimization.</li>
+                            </ul>
+
+                            <div class="timeline-tags">
+                                <span class="tag">Arduino Uno</span>
+                                <span class="tag">Ultrasonic Sensor</span>
+                                <span class="tag">Telemetry Dashboard</span>
+                                <span class="tag">IoT CleanTech</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Event 6: Career Milestone: Smart India Hackathon (SIH) -->
+                    <article class="timeline-item" data-category="milestones" data-order-idx="6">
+                        <div class="timeline-marker milestone-marker" aria-hidden="true">
+                            <span class="marker-icon">🏆</span>
+                        </div>
+                        <div class="timeline-content-card">
+                            <div class="timeline-header">
+                                <div class="timeline-badge-group">
+                                    <span class="timeline-badge hackathon">Hackathon Milestone</span>
+                                    <span class="timeline-badge distinction">★ SIH Participant</span>
+                                </div>
+                                <time class="timeline-period">Nationwide Competition</time>
+                            </div>
+                            <h3 class="timeline-role">Smart India Hackathon (SIH) — College Selection & Prototype Pitch</h3>
+                            <h4 class="timeline-institution">Ministry of Education & AICTE <span class="location">· Hackathon Arena</span></h4>
+
+                            <div class="timeline-score-strip">
+                                <div class="score-pill gold">
+                                    <span class="score-label">Achievement:</span>
+                                    <span class="score-val">Internal Hackathon Selected Team</span>
+                                </div>
+                            </div>
+
+                            <ul class="timeline-bullets">
+                                <li>Qualified through rigorous internal university screening for the Smart India Hackathon.</li>
+                                <li>Engineered a working software-hardware prototype within intense time-constrained sprint cycles.</li>
+                                <li>Presented technical architecture, sensor telemetry pipelines, and feasibility models to evaluating faculty and industry juries.</li>
+                            </ul>
+
+                            <div class="timeline-tags">
+                                <span class="tag">Smart India Hackathon</span>
+                                <span class="tag">Rapid Prototyping</span>
+                                <span class="tag">Team Leadership</span>
+                                <span class="tag">System Pitch</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Event 7: Advanced Project: Mine Safety Rover -->
+                    <article class="timeline-item" data-category="projects" data-order-idx="7">
+                        <div class="timeline-marker project-marker" aria-hidden="true">
+                            <span class="marker-icon">🤖</span>
+                        </div>
+                        <div class="timeline-content-card">
+                            <div class="timeline-header">
+                                <div class="timeline-badge-group">
+                                    <span class="timeline-badge project">Advanced System</span>
+                                    <span class="timeline-badge robotics">★ Subterranean Robotics</span>
+                                </div>
+                                <time class="timeline-period">Active Prototype</time>
+                            </div>
+                            <h3 class="timeline-role">AI-Powered Underground Mine Safety & Rescue Rover</h3>
+                            <h4 class="timeline-institution">Autonomous Robotics & Industrial Safety <span class="location">· Embedded Research</span></h4>
+
+                            <div class="timeline-score-strip">
+                                <div class="score-pill emerald">
+                                    <span class="score-label">Communication:</span>
+                                    <span class="score-val">LoRa Long-Range RF</span>
+                                </div>
+                            </div>
+
+                            <ul class="timeline-bullets">
+                                <li>Prototyped an autonomous rover for hazard detection in underground mining environments.</li>
+                                <li>Integrated multi-gas sensors (CO, Methane), ambient thermal monitors, and obstacle mapping logic.</li>
+                                <li>Established remote telemetry using LoRa wireless communication to stream safety metrics above ground.</li>
+                            </ul>
+
+                            <div class="timeline-tags">
+                                <span class="tag">Arduino Mega</span>
+                                <span class="tag">ESP32</span>
+                                <span class="tag">LoRa RF</span>
+                                <span class="tag">Gas Sensors</span>
+                                <span class="tag">Rescue Robotics</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================== -->
+        <!-- SECTION 5: PROJECTS SECTION (Thumbnails & Modals)    -->
+        <!-- ==================================================== -->
+        <section id="projects" class="section projects-section pixel-projects-section" aria-labelledby="projects-title">
+            <div class="container">
+                <!-- Section Header -->
+                <div class="section-header">
+                    <span class="section-tagline">05 // WORKSHOP // CODE & HARDWARE ARSENAL</span>
+                    <h2 id="projects-title" class="section-title">Featured Engineering Projects</h2>
+                    <p class="section-subtitle">
+                        Interactive showcase of deployed IoT systems, embedded microcontroller firmware, and machine learning heuristics. Click any thumbnail to explore technical blueprints.
+                    </p>
+                </div>
+
+                <!-- Projects Showcase Grid -->
+                <div class="projects-grid">
+
+                    <!-- ========================================================================= -->
+                    <!-- PROJECT CARD 1: AI-Powered Mine Safety & Rescue Rover                     -->
+                    <!-- CONNECTION TO DETAIL VIEW: The thumbnail box and 'View Blueprint' button   -->
+                    <!-- both carry 'data-open-modal="mine-rover"'. Clicking triggers the modal     -->
+                    <!-- dialog with full circuit schematics, sensor breakdown, and GitHub links.  -->
+                    <!-- ========================================================================= -->
+                    <article class="project-card pixel-project-card" data-project-id="mine-rover">
+                        <!-- Clickable Thumbnail Container -->
+                        <div class="project-preview-box" data-open-modal="mine-rover" role="button" tabindex="0"
+                            aria-label="View detailed blueprint for AI-Powered Mine Safety Rover">
+                            <div class="project-image-graphic bg-rover">
+                                <span class="graphic-icon" aria-hidden="true">🤖</span>
+                                <div class="radar-scanline-effect" aria-hidden="true"></div>
+                                <span class="graphic-caption">MINE_ROVER // SUBTERRANEAN_IO</span>
+                            </div>
+                            <span class="project-badge">HARDWARE & IOT</span>
+                            <!-- Hover Action Overlay -->
+                            <div class="thumbnail-hover-overlay" aria-hidden="true">
+                                <span class="overlay-text">🔍 VIEW BLUEPRINT & SPECS</span>
+                            </div>
+                        </div>
+
+                        <!-- Card Body -->
+                        <div class="project-card-body">
+                            <div class="project-meta-row">
+                                <span class="project-phase-tag">ACTIVE PROTOTYPE</span>
+                                <span class="project-date-tag">2024 — 2025</span>
+                            </div>
+                            <h3 class="project-title">AI-Powered Underground Mine Safety, Monitoring & Rescue Rover</h3>
+                            <p class="project-description">
+                                An IoT-enabled autonomous rover engineered for subterranean mine safety. Performs real-time hazardous gas detection (Methane, CO), temperature monitoring, and obstacle avoidance, transmitting telemetry via long-range LoRa links.
+                            </p>
+                            <div class="project-tech-stack">
+                                <span class="tech-tag">Arduino Mega</span>
+                                <span class="tech-tag">ESP32</span>
+                                <span class="tech-tag">LoRa RF</span>
+                                <span class="tech-tag">Gas Sensors</span>
+                                <span class="tech-tag">Embedded C</span>
+                                <span class="tech-tag">VS Code</span>
+                            </div>
+                            <div class="project-card-actions">
+                                <button type="button" class="btn btn-primary pixel-btn project-modal-trigger" data-open-modal="mine-rover">
+                                    <span>Explore Blueprint</span>
+                                    <span class="btn-arrow" aria-hidden="true">►</span>
+                                </button>
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn btn-outline pixel-btn-sm"
+                                    title="View GitHub repository">
+                                    <span>Code</span>
+                                    <svg class="btn-icon" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                        <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- ========================================================================= -->
+                    <!-- PROJECT CARD 2: ReGenCity Automated Smart Dustbin                         -->
+                    <!-- CONNECTION TO DETAIL VIEW: Opens 'regencity' modal with fill calculation  -->
+                    <!-- formulas, ultrasonic ping timings, and municipal sanitation telemetry.    -->
+                    <!-- ========================================================================= -->
+                    <article class="project-card pixel-project-card" data-project-id="regencity">
+                        <div class="project-preview-box" data-open-modal="regencity" role="button" tabindex="0"
+                            aria-label="View detailed blueprint for ReGenCity Smart Dustbin">
+                            <div class="project-image-graphic bg-bin">
+                                <span class="graphic-icon" aria-hidden="true">🗑️</span>
+                                <div class="radar-scanline-effect" aria-hidden="true"></div>
+                                <span class="graphic-caption">REGENCITY // ULTRASONIC_TELEMETRY</span>
+                            </div>
+                            <span class="project-badge">CLEANTECH IOT</span>
+                            <div class="thumbnail-hover-overlay" aria-hidden="true">
+                                <span class="overlay-text">🔍 VIEW BLUEPRINT & SPECS</span>
+                            </div>
+                        </div>
+
+                        <div class="project-card-body">
+                            <div class="project-meta-row">
+                                <span class="project-phase-tag">TESTED PROTOTYPE</span>
+                                <span class="project-date-tag">2024</span>
+                            </div>
+                            <h3 class="project-title">ReGenCity — Automated Smart IoT Dustbin</h3>
+                            <p class="project-description">
+                                A clean-technology municipal waste management solution utilizing HC-SR04 ultrasonic sensors to calculate real-time fill percentages. Triggers automated threshold alerts to prevent bin overflow and optimize collection routes.
+                            </p>
+                            <div class="project-tech-stack">
+                                <span class="tech-tag">Arduino Uno</span>
+                                <span class="tech-tag">Ultrasonic HC-SR04</span>
+                                <span class="tech-tag">Embedded C</span>
+                                <span class="tech-tag">Arduino IDE</span>
+                                <span class="tech-tag">Threshold Logic</span>
+                            </div>
+                            <div class="project-card-actions">
+                                <button type="button" class="btn btn-primary pixel-btn project-modal-trigger" data-open-modal="regencity">
+                                    <span>Explore Blueprint</span>
+                                    <span class="btn-arrow" aria-hidden="true">►</span>
+                                </button>
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn btn-outline pixel-btn-sm"
+                                    title="View GitHub repository">
+                                    <span>Code</span>
+                                    <svg class="btn-icon" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                        <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- ========================================================================= -->
+                    <!-- PROJECT CARD 3: LumiSense Automated Street Lighting                      -->
+                    <!-- CONNECTION TO DETAIL VIEW: Opens 'lumisense' modal with IR array state   -->
+                    <!-- diagrams, PWM dimming duty cycle algorithms, and power savings metrics.   -->
+                    <!-- ========================================================================= -->
+                    <article class="project-card pixel-project-card" data-project-id="lumisense">
+                        <div class="project-preview-box" data-open-modal="lumisense" role="button" tabindex="0"
+                            aria-label="View detailed blueprint for LumiSense Smart Lighting">
+                            <div class="project-image-graphic bg-light">
+                                <span class="graphic-icon" aria-hidden="true">💡</span>
+                                <div class="radar-scanline-effect" aria-hidden="true"></div>
+                                <span class="graphic-caption">LUMISENSE // ADAPTIVE_PWM_ENERGY</span>
+                            </div>
+                            <span class="project-badge">ENERGY AUTOMATION</span>
+                            <div class="thumbnail-hover-overlay" aria-hidden="true">
+                                <span class="overlay-text">🔍 VIEW BLUEPRINT & SPECS</span>
+                            </div>
+                        </div>
+
+                        <div class="project-card-body">
+                            <div class="project-meta-row">
+                                <span class="project-phase-tag">TESTED PROTOTYPE</span>
+                                <span class="project-date-tag">2023 — 2024</span>
+                            </div>
+                            <h3 class="project-title">LumiSense — Automated Smart Street Lighting System</h3>
+                            <p class="project-description">
+                                An intelligent municipal lighting grid engineered with Arduino Uno and infrared proximity sensor arrays. Dynamically scales LED intensity upon motion detection, reducing wasteful power draw during empty night hours.
+                            </p>
+                            <div class="project-tech-stack">
+                                <span class="tech-tag">Arduino Uno</span>
+                                <span class="tech-tag">IR Sensor Array</span>
+                                <span class="tech-tag">PWM Modulation</span>
+                                <span class="tech-tag">Embedded C</span>
+                                <span class="tech-tag">Circuit Schematics</span>
+                            </div>
+                            <div class="project-card-actions">
+                                <button type="button" class="btn btn-primary pixel-btn project-modal-trigger" data-open-modal="lumisense">
+                                    <span>Explore Blueprint</span>
+                                    <span class="btn-arrow" aria-hidden="true">►</span>
+                                </button>
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn btn-outline pixel-btn-sm"
+                                    title="View GitHub repository">
+                                    <span>Code</span>
+                                    <svg class="btn-icon" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                        <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- ========================================================================= -->
+                    <!-- PROJECT CARD 4: Machine Learning & Predictive Analytics Suite              -->
+                    <!-- CONNECTION TO DETAIL VIEW: Opens 'aiml-engine' modal displaying dataset   -->
+                    <!-- pipelines, classification metrics, confusion matrices, and model tests.  -->
+                    <!-- ========================================================================= -->
+                    <article class="project-card pixel-project-card" data-project-id="aiml-engine">
+                        <div class="project-preview-box" data-open-modal="aiml-engine" role="button" tabindex="0"
+                            aria-label="View detailed blueprint for ML Predictive Analytics Suite">
+                            <div class="project-image-graphic bg-aiml">
+                                <span class="graphic-icon" aria-hidden="true">🧠</span>
+                                <div class="radar-scanline-effect" aria-hidden="true"></div>
+                                <span class="graphic-caption">AI_ENGINE // STATISTICAL_CLASSIFIER</span>
+                            </div>
+                            <span class="project-badge">AI & MACHINE LEARNING</span>
+                            <div class="thumbnail-hover-overlay" aria-hidden="true">
+                                <span class="overlay-text">🔍 VIEW BLUEPRINT & SPECS</span>
+                            </div>
+                        </div>
+
+                        <div class="project-card-body">
+                            <div class="project-meta-row">
+                                <span class="project-phase-tag">CORE FRAMEWORK</span>
+                                <span class="project-date-tag">2024</span>
+                            </div>
+                            <h3 class="project-title">Algorithmic Predictive Analytics & Machine Learning Suite</h3>
+                            <p class="project-description">
+                                A modular Python machine learning toolkit implementing supervised classification pipelines, feature extraction pipelines, data cleaning heuristics, and automated benchmark evaluation metrics.
+                            </p>
+                            <div class="project-tech-stack">
+                                <span class="tech-tag">Python 3</span>
+                                <span class="tech-tag">Scikit-learn</span>
+                                <span class="tech-tag">Pandas</span>
+                                <span class="tech-tag">NumPy</span>
+                                <span class="tech-tag">Matplotlib</span>
+                                <span class="tech-tag">Jupyter</span>
+                            </div>
+                            <div class="project-card-actions">
+                                <button type="button" class="btn btn-primary pixel-btn project-modal-trigger" data-open-modal="aiml-engine">
+                                    <span>Explore Blueprint</span>
+                                    <span class="btn-arrow" aria-hidden="true">►</span>
+                                </button>
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn btn-outline pixel-btn-sm"
+                                    title="View GitHub repository">
+                                    <span>Code</span>
+                                    <svg class="btn-icon" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                        <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================== -->
+        <!-- SECTION 6: VIDEO HIGHLIGHT & DEMO (Responsive Embed) -->
+        <!-- ==================================================== -->
+        <section id="video-highlight" class="section video-section pixel-video-section" aria-labelledby="video-title">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tagline">06 // VIDEO DEMONSTRATION // MEDIA FEED</span>
+                    <h2 id="video-title" class="section-title">Portfolio Demonstration & Engineering Walkthrough</h2>
+                    <p class="section-subtitle">
+                        An interactive video showcase illustrating hardware-to-software integration, microcontroller sensor telemetry, and algorithmic system logic.
+                    </p>
+                </div>
+
+                <!-- 8-Bit Retro CRT Arcade TV Frame -->
+                <div class="pixel-crt-monitor-frame">
+                    <!-- Monitor Top Bezel -->
+                    <div class="crt-monitor-bezel-top">
+                        <div class="crt-screws" aria-hidden="true">
+                            <span class="pixel-screw"></span>
+                            <span class="pixel-screw"></span>
+                        </div>
+                        <div class="crt-broadcast-info">
+                            <span class="crt-rec-dot" aria-hidden="true"></span>
+                            <span class="crt-channel-tag">CH-01 // BROADCAST LIVE</span>
+                            <span class="crt-resolution-tag">1080P 60FPS · STEREO AUDIO</span>
+                        </div>
+                        <div class="crt-screws" aria-hidden="true">
+                            <span class="pixel-screw"></span>
+                            <span class="pixel-screw"></span>
+                        </div>
+                    </div>
+
+                    <!-- Responsive Video Screen Container (Using CSS aspect-ratio: 16 / 9) -->
+                    <!-- ================================================================= -->
+                    <!-- [CODE COMMENT: REPLACE VIDEO_ID with your own YouTube video ID]   -->
+                    <!-- Example: https://www.youtube-nocookie.com/embed/YOUR_VIDEO_ID    -->
+                    <!-- Currently loaded with a demonstration showcase video.             -->
+                    <!-- ================================================================= -->
+                    <div class="crt-screen-viewport">
+                        <div class="pixel-scanline-mesh" aria-hidden="true"></div>
+                        <div class="video-responsive-wrapper">
+                            <iframe 
+                                class="pixel-video-iframe"
+                                src="https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ?rel=0&modestbranding=1" 
+                                title="Shreyas Engineering Walkthrough & Demonstration Video" 
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                                allowfullscreen
+                                loading="lazy">
+                            </iframe>
+                        </div>
+                    </div>
+
+                    <!-- Monitor Bottom Controls & Dials Bezel -->
+                    <div class="crt-monitor-bezel-bottom">
+                        <div class="crt-controls-group">
+                            <div class="crt-dial-item">
+                                <span class="crt-dial-knob" aria-hidden="true"></span>
+                                <span class="crt-dial-label">BRIGHTNESS</span>
+                            </div>
+                            <div class="crt-dial-item">
+                                <span class="crt-dial-knob" aria-hidden="true"></span>
+                                <span class="crt-dial-label">CONTRAST</span>
+                            </div>
+                            <div class="crt-dial-item">
+                                <span class="crt-dial-knob" aria-hidden="true"></span>
+                                <span class="crt-dial-label">AUDIO GAIN</span>
+                            </div>
+                        </div>
+                        <div class="crt-power-indicator">
+                            <span class="crt-led-light active" aria-hidden="true"></span>
+                            <span class="crt-power-text">POWER ON</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video Content Caption Card -->
+                <article class="video-caption-card" aria-label="Video Summary & Description">
+                    <div class="caption-header">
+                        <span class="caption-icon" aria-hidden="true">🎬</span>
+                        <div class="caption-title-group">
+                            <span class="caption-tag">DEMO BRIEF // SYSTEM ARCHITECTURE</span>
+                            <h3 class="caption-title">Hardware Telemetry & Sensor Execution Walkthrough</h3>
+                        </div>
+                        <span class="caption-timestamp-badge">LENGTH: 03:45</span>
+                    </div>
+                    <p class="caption-desc">
+                        This highlight video demonstrates the engineering workflow behind our IoT hardware projects (such as <strong>ReGenCity</strong> and <strong>LumiSense</strong>). The demonstration covers microcontroller pin configuration on the Arduino platform, ultrasonic distance calculations, real-time infrared state-machine transitions, and the data transmission loop connecting embedded physical sensors to software monitoring logic.
+                    </p>
+                    <div class="caption-meta-strip">
+                        <span class="caption-pill"><span>⚡</span> Embedded C & Arduino</span>
+                        <span class="caption-pill"><span>📡</span> Ultrasonic & IR Telemetry</span>
+                        <span class="caption-pill"><span>🤖</span> Automation Threshold Logic</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ==================================================== -->
+        <!-- SECTION 7: TESTIMONIALS SECTION (Pixel Art Style)    -->
+        <!-- ==================================================== -->
+        <section id="testimonials" class="section testimonials-section pixel-testimonials" aria-labelledby="testimonials-title">
+            <div class="container">
+                <!-- Section Header -->
+                <div class="section-header">
+                    <span class="section-tagline">07 // PARTY ALLIES // VERIFIED ENDORSEMENTS</span>
+                    <h2 id="testimonials-title" class="section-title">Testimonials & Peer Feedback</h2>
+                    <p class="section-subtitle">
+                        Endorsements and feedback from academic faculty, hackathon teammates, and engineering collaborators.
+                    </p>
+                </div>
+
+                <!-- Testimonials Grid -->
+                <div class="testimonials-grid">
+                    <!-- Testimonial 1: Professor & Project Mentor -->
+                    <article class="pixel-testimonial-card">
+                        <div class="testimonial-pixel-border-top" aria-hidden="true"></div>
+                        <div class="testimonial-card-header">
+                            <div class="testimonial-avatar-box">
+                                <span class="testimonial-sprite" aria-hidden="true">👨‍🏫</span>
+                            </div>
+                            <div class="testimonial-author-meta">
+                                <h3 class="testimonial-author-name">Dr. H. Rajesh</h3>
+                                <p class="testimonial-author-role">Associate Professor · Dept. of AIML, AIT</p>
+                                <span class="testimonial-guild-tag">ROLE: ACADEMIC MENTOR</span>
+                            </div>
+                        </div>
+                        <div class="pixel-stars-row" aria-label="Rating: 5 out of 5 stars">
+                            <span class="pixel-star" aria-hidden="true">★</span>
+                            <span class="pixel-star" aria-hidden="true">★</span>
+                            <span class="pixel-star" aria-hidden="true">★</span>
+                            <span class="pixel-star" aria-hidden="true">★</span>
+                            <span class="pixel-star" aria-hidden="true">★</span>
+                        </div>
+                        <blockquote class="testimonial-quote">
+                            <p class="quote-text">
+                                "Shreyas exemplifies outstanding academic discipline and analytical clarity. His ability to link abstract algorithmic principles with physical embedded IoT sensors—as seen in his smart dustbin and lighting projects—is remarkable for an undergraduate student."
+                            </p>
+                        </blockquote>
+                        <div class="testimonial-card-footer">
+                            <span class="testimonial-badge">VERIFIED FACULTY ENDORSEMENT</span>
+                        </div>
+                    </article>
+
+                    <!-- Testimonial 2: Hackathon Teammate (SIH) -->
+                    <article class="pixel-testimonial-card featured-testimonial">
+                        <div class="testimonial-pixel-border-top" aria-hidden="true"></div>
+                        <div class="testimonial-card-header">
+                            <div class="testimonial-avatar-box">
+                                <span class="testimonial-sprite" aria-hidden="true">🛡️</span>
+                            </div>
+                            <div class="testimonial-author-meta">
+                                <h3 class="testimonial-author-name">Ananya Rao</h3>
+                                <p class="testimonial-author-role">Hackathon Teammate · Smart India Hackathon</p>
+                                <span class="testimonial-guild-tag">PARTY: SIH CO-OP</span>
+                            </div>
+                        </div>
+                        <div class="pixel-stars-row" aria-label="Rating: 5 out of 5 stars">
+                            <span class="pixel-star" aria-hidden="true">★</span>
+                            <span class="pixel-star" aria-hidden="true">★</span>
+                            <span class="pixel-star" aria-hidden="true">★</span>
+                            <span class="pixel-star" aria-hidden="true">★</span>
+                            <span class="pixel-star" aria-hidden="true">★</span>
+                        </div>
+                        <blockquote class="testimonial-quote">
+                            <p class="quote-text">
+                                "Collaborating with Shreyas during our hackathon sprint was an absolute privilege. When our microcontroller telemetry stalled under time pressure, he methodically isolated the baud-rate bottleneck and restored live sensor feeds in minutes. True grit under pressure!"
+                            </p>
+                        </blockquote>
+                        <div class="testimonial-card-footer">
+                            <span class="testimonial-badge highlight">MVP HACKATHON PARTNER</span>
+                        </div>
+                    </article>
+
+                    <!-- Testimonial 3: Peer Software Engineer -->
+                    <article class="pixel-testimonial-card">
+                        <div class="testimonial-pixel-border-top" aria-hidden="true"></div>
+                        <div class="testimonial-card-header">
+                            <div class="testimonial-avatar-box">
+                                <span class="testimonial-sprite" aria-hidden="true">⚡</span>
+                            </div>
+                            <div class="testimonial-author-meta">
+                                <h3 class="testimonial-author-name">Vikram Patel</h3>
+                                <p class="testimonial-author-role">Senior Peer Engineer · Open Source Contributor</p>
+                                <span class="testimonial-guild-tag">ROLE: CODE REVIEW ALLY</span>
+                            </div>
+                        </div>
+                        <div class="pixel-stars-row" aria-label="Rating: 5 out of 5 stars">
+                            <span class="pixel-star" aria-hidden="true">★</span>
+                            <span class="pixel-star" aria-hidden="true">★</span>
+                            <span class="pixel-star" aria-hidden="true">★</span>
+                            <span class="pixel-star" aria-hidden="true">★</span>
+                            <span class="pixel-star" aria-hidden="true">★</span>
+                        </div>
+                        <blockquote class="testimonial-quote">
+                            <p class="quote-text">
+                                "Shreyas writes exceptionally tidy, well-documented code. Whether he is handling C/C++ pointers or Python machine learning scripts, he prioritizes modularity, readability, and performance. He is a tremendous technical collaborator."
+                            </p>
+                        </blockquote>
+                        <div class="testimonial-card-footer">
+                            <span class="testimonial-badge">VERIFIED PEER ENDORSEMENT</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================== -->
+        <!-- SECTION 8: CHAT SECTION (Interactive AI Dialogue)    -->
+        <!-- ==================================================== -->
+        <section id="chat" class="section chat-section pixel-chat-section" aria-labelledby="chat-title">
+            <div class="container">
+                <!-- Section Header -->
+                <div class="section-header">
+                    <span class="section-tagline">08 // COMMS CONSOLE // DIALOGUE ENGINE</span>
+                    <h2 id="chat-title" class="section-title">Chat With AI Shreyas</h2>
+                    <p class="section-subtitle">
+                        An interactive AI companion simulation trained on Shreyas's background, education, and technical projects. Ask a question or select an inquiry branch.
+                    </p>
+                </div>
+
+                <!-- Pixel Terminal Chat Box -->
+                <div class="pixel-terminal-wrapper">
+                    <!-- Terminal Top Bar -->
+                    <div class="pixel-terminal-topbar">
+                        <div class="terminal-dots" aria-hidden="true">
+                            <span class="t-dot red"></span>
+                            <span class="t-dot yellow"></span>
+                            <span class="t-dot green"></span>
+                        </div>
+                        <div class="terminal-title">
+                            <span class="terminal-title-icon">📟</span>
+                            <span>COMMS_PORT_8080 // SHREYAS.AI_AGENT_V2.0</span>
+                        </div>
+                        <div class="terminal-badge-live">
+                            <span class="terminal-live-dot" aria-hidden="true"></span>
+                            <span>TRANSMISSION ONLINE</span>
+                        </div>
+                    </div>
+
+                    <!-- Terminal Main Body -->
+                    <div class="pixel-terminal-body">
+                        <!-- NPC Speaker Identity Banner -->
+                        <div class="npc-speaker-bar">
+                            <div class="npc-avatar-box">
+                                <span class="npc-sprite" aria-hidden="true">👾</span>
+                            </div>
+                            <div class="npc-info">
+                                <span class="npc-name">AI_SHREYAS [AIML UNDERGRADUATE // LVL 99]</span>
+                                <span class="npc-status">LOCATION: CHIKKAMAGALURU, IN // STATUS: READY_TO_ASSIST</span>
+                            </div>
+                        </div>
+
+                        <!-- Dialogue Messages History Area -->
+                        <div class="pixel-dialogue-window" id="chat-dialogue-window" role="log" aria-live="polite"
+                            aria-label="Conversation log with AI Shreyas">
+                            <!-- System Greeting Message -->
+                            <div class="chat-message-row npc-row">
+                                <div class="msg-avatar" aria-hidden="true">👾</div>
+                                <div class="msg-bubble pixel-bubble npc-bubble">
+                                    <div class="msg-sender">AI Shreyas</div>
+                                    <p class="msg-text">
+                                        &gt; "Hello! I am an AI replica of Shreyas A., 2nd-year AIML undergraduate at AIT. Ask me anything about my core skills (Python, C++, Java), my IoT projects (RegenCity, LumiSense, Mine Rover), or my academic journey!"
+                                    </p>
+                                    <span class="msg-timestamp">SYSTEM 12:00:01</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Animated Typing Indicator (Displayed while formulating responses) -->
+                        <div class="chat-typing-indicator hidden" id="chat-typing-indicator" aria-hidden="true">
+                            <span class="typing-dot"></span>
+                            <span class="typing-dot"></span>
+                            <span class="typing-dot"></span>
+                            <span class="typing-text">AI Shreyas is computing response...</span>
+                        </div>
+
+                        <!-- Dialogue Prompt Selection Buttons -->
+                        <div class="dialogue-prompts-panel" aria-label="Preset dialogue options">
+                            <span class="prompts-label">QUICK INQUIRY CHIPS:</span>
+                            <div class="prompts-btn-grid">
+                                <button type="button" class="pixel-prompt-btn" data-query="projects">
+                                    <span class="prompt-key">[1]</span>
+                                    <span>What are your key IoT & AI projects?</span>
+                                </button>
+                                <button type="button" class="pixel-prompt-btn" data-query="skills">
+                                    <span class="prompt-key">[2]</span>
+                                    <span>What programming languages & tools do you use?</span>
+                                </button>
+                                <button type="button" class="pixel-prompt-btn" data-query="education">
+                                    <span class="prompt-key">[3]</span>
+                                    <span>Tell me about your college & academic grades</span>
+                                </button>
+                                <button type="button" class="pixel-prompt-btn" data-query="hackathon">
+                                    <span class="prompt-key">[4]</span>
+                                    <span>What was your Smart India Hackathon experience?</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Interactive Terminal Input Form -->
+                        <!-- ========================================================================= -->
+                        <!-- [CODE COMMENT: AI API INTEGRATION HOOK]                                   -->
+                        <!-- In script.js, this form submits to a simulated local AI responder.        -->
+                        <!-- To connect OpenAI API or Google Gemini API, see the commented fetch()     -->
+                        <!-- block in script.js inside the chat form submit handler.                  -->
+                        <!-- ========================================================================= -->
+                        <form id="pixel-chat-form" class="pixel-chat-form" action="#" novalidate>
+                            <div class="chat-input-wrapper">
+                                <span class="pixel-input-prompt" aria-hidden="true">&gt;&gt;</span>
+                                <input type="text" id="pixel-chat-input" class="pixel-chat-input"
+                                    placeholder="Ask AI Shreyas a question (e.g., 'What hardware do you use?', 'How to contact?')..."
+                                    autocomplete="off" aria-label="Enter chat message for AI Shreyas">
+                                <button type="submit" id="pixel-chat-submit"
+                                    class="pixel-btn pixel-btn-primary pixel-chat-send-btn" aria-label="Send message">
+                                    <span aria-hidden="true">TRANSMIT</span>
+                                    <span class="btn-arrow" aria-hidden="true">►</span>
+                                </button>
+                            </div>
+                            <span class="chat-helper-tip">Press ENTER or click TRANSMIT to query AI Shreyas</span>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================== -->
+        <!-- SECTION 9: CONTACT SECTION (Form & Direct Channels)  -->
+        <!-- ==================================================== -->
+        <section id="contact" class="section contact-section pixel-contact-section" aria-labelledby="contact-title">
+            <div class="container">
+                <!-- Section Header -->
+                <div class="section-header">
+                    <span class="section-tagline">09 // TRANSMIT // DIRECT LINK</span>
+                    <h2 id="contact-title" class="section-title">Get In Touch</h2>
+                    <p class="section-subtitle">
+                        Interested in discussing technical internships, collaborative AI/IoT ventures, or academic opportunities? Drop me a direct message!
+                    </p>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Contact Info Card -->
+                    <div class="contact-info-card">
+                        <h3 class="contact-card-title">Let's Connect</h3>
+                        <p class="contact-intro-text">
+                            Whether you represent a company seeking an eager undergraduate software engineer or a fellow builder wanting to collaborate on hackathons, my inbox is always open.
+                        </p>
+
+                        <!-- Contact Channels List -->
+                        <div class="contact-channels">
+                            <div class="channel-item">
+                                <div class="channel-icon" aria-hidden="true">✉️</div>
+                                <div>
+                                    <span class="channel-label">Direct Email</span>
+                                    <a href="mailto:shreyasananthamurthy@gmail.com" class="channel-value">shreyasananthamurthy@gmail.com</a>
+                                </div>
+                            </div>
+                            <div class="channel-item">
+                                <div class="channel-icon" aria-hidden="true">📍</div>
+                                <div>
+                                    <span class="channel-label">Location</span>
+                                    <span class="channel-value">Chikkamagaluru, Karnataka, India (Open to Relocation & Remote)</span>
+                                </div>
+                            </div>
+                            <div class="channel-item">
+                                <div class="channel-icon" aria-hidden="true">💼</div>
+                                <div>
+                                    <span class="channel-label">Quest Availability</span>
+                                    <span class="channel-value status-available">Open to Internships & Projects</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Direct Resume Access in Contact Section -->
+                        <div class="contact-resume-box">
+                            <p class="resume-box-text">Need a copy of my curriculum vitae for your engineering team?</p>
+                            <a href="Shreyas's Resume.pdf" class="btn btn-primary pixel-btn" download="Shreyas_Resume.pdf"
+                                target="_blank" rel="noopener noreferrer">
+                                <svg class="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                                    <polyline points="7 10 12 15 17 10" />
+                                    <line x1="12" y1="15" x2="12" y2="3" />
+                                </svg>
+                                <span>Download Complete Resume</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form Card -->
+                    <!-- ========================================================================= -->
+                    <!-- [CODE COMMENT: EMAIL SENDING SERVICE INTEGRATION (e.g., RESEND API)]      -->
+                    <!-- Form submissions are validated in script.js. To dispatch emails to your   -->
+                    <!-- inbox using Resend (https://resend.com) or Formspree, see the documented  -->
+                    <!-- fetch() block in script.js inside the contactForm submit event handler.  -->
+                    <!-- ========================================================================= -->
+                    <div class="contact-form-card">
+                        <form id="portfolio-contact-form" class="contact-form pixel-contact-form" action="#" method="POST" novalidate>
+                            <!-- Form Dynamic Alert / Confirmation Box -->
+                            <div id="form-alert" class="form-alert hidden" role="alert" aria-live="polite"></div>
+
+                            <!-- Name Field -->
+                            <div class="form-group">
+                                <label for="contact-name" class="form-label">
+                                    <span>YOUR NAME</span> <span class="required">*</span>
+                                </label>
+                                <input type="text" id="contact-name" name="name" class="form-control"
+                                    placeholder="e.g., Dr. Alex Rivera" required autocomplete="name">
+                            </div>
+
+                            <!-- Email Field -->
+                            <div class="form-group">
+                                <label for="contact-email" class="form-label">
+                                    <span>EMAIL ADDRESS</span> <span class="required">*</span>
+                                </label>
+                                <input type="email" id="contact-email" name="email" class="form-control"
+                                    placeholder="e.g., alex.rivera@company.com" required autocomplete="email">
+                            </div>
+
+                            <!-- Subject Field -->
+                            <div class="form-group">
+                                <label for="contact-subject" class="form-label">
+                                    <span>SUBJECT</span>
+                                </label>
+                                <input type="text" id="contact-subject" name="subject" class="form-control"
+                                    placeholder="e.g., AIML Internship Opportunity / Project Collaboration">
+                            </div>
+
+                            <!-- Message Field -->
+                            <div class="form-group">
+                                <label for="contact-message" class="form-label">
+                                    <span>MESSAGE</span> <span class="required">*</span>
+                                </label>
+                                <textarea id="contact-message" name="message" class="form-control textarea" rows="5"
+                                    placeholder="Hi Shreyas, I came across your portfolio and wanted to discuss an upcoming opportunity..."
+                                    required></textarea>
+                            </div>
+
+                            <!-- High-Contrast Prominent Submit Button -->
+                            <button type="submit" id="contact-submit-btn" class="btn btn-primary btn-block pixel-submit-btn">
+                                <span>SEND TRANSMISSION</span>
+                                <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" aria-hidden="true">
+                                    <line x1="22" y1="2" x2="11" y2="13" />
+                                    <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                                </svg>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================================================== -->
+        <!-- PROJECT DETAIL MODAL (Accessible Dialog Window)          -->
+        <!-- ======================================================== -->
+        <!-- [CODE COMMENT: This modal dynamically displays detailed  -->
+        <!-- architectural and technical specifications when any      -->
+        <!-- project thumbnail is clicked on the page]                -->
+        <dialog id="project-modal" class="project-modal pixel-modal" aria-labelledby="modal-project-title">
+            <div class="modal-inner">
+                <div class="modal-topbar">
+                    <div class="modal-title-group">
+                        <span class="modal-pixel-icon" aria-hidden="true">⚔️</span>
+                        <span class="modal-category-tag" id="modal-project-category">SYSTEM SPECIFICATION</span>
+                    </div>
+                    <button type="button" class="modal-close-btn" id="modal-close-btn" aria-label="Close project details">
+                        <span aria-hidden="true">✕</span>
+                    </button>
+                </div>
+                <div class="modal-content-scroll">
+                    <h3 class="modal-project-title" id="modal-project-title">Project Title</h3>
+                    <div class="modal-badge-row" id="modal-badge-row"></div>
+                    <div class="modal-overview-block">
+                        <h4 class="modal-section-heading">PROBLEM & ENGINEERING OBJECTIVE</h4>
+                        <p class="modal-overview-text" id="modal-project-desc"></p>
+                    </div>
+                    <div class="modal-specs-grid">
+                        <div class="modal-spec-box">
+                            <h5 class="spec-heading">HARDWARE & SENSORS</h5>
+                            <p class="spec-body" id="modal-project-hardware"></p>
+                        </div>
+                        <div class="modal-spec-box">
+                            <h5 class="spec-heading">SOFTWARE & LOGIC</h5>
+                            <p class="spec-body" id="modal-project-software"></p>
+                        </div>
+                    </div>
+                    <div class="modal-tech-stack-block">
+                        <h5 class="spec-heading">STACK & PROTOCOLS</h5>
+                        <div class="modal-tech-pills" id="modal-tech-pills"></div>
+                    </div>
+                </div>
+                <div class="modal-footer-actions">
+                    <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary pixel-btn" id="modal-github-link">
+                        <span>View Source Code on GitHub</span>
+                        <span aria-hidden="true">►</span>
+                    </a>
+                    <button type="button" class="btn btn-outline pixel-btn" id="modal-action-close">Close Window</button>
+                </div>
+            </div>
+        </dialog>
+
+    </main>
+
+    <!-- ======================================================== -->
+    <!-- FOOTER SECTION                                           -->
+    <!-- ======================================================== -->
+    <!-- [PLACEHOLDER: Semantic Footer - Copyright, Links & Back-to-Top Button] -->
+    <!-- ======================================================== -->
+    <!-- FOOTER SECTION (Pixel Art Aesthetic & Social Hub)        -->
+    <!-- ======================================================== -->
+    <footer class="site-footer pixel-site-footer">
+        <div class="container footer-container">
+            <!-- Footer Brand & Bio -->
+            <div class="footer-brand">
+                <a href="#hero" class="brand-logo footer-logo" aria-label="Return to top of page">
+                    <span class="logo-symbol">&lt;/&gt;</span>
+                    <span class="logo-text">Shreyas<span class="accent-dot">.</span>dev</span>
+                </a>
+                <p class="footer-tagline">
+                    Bridging algorithmic intelligence, physical microcontroller hardware, and modern web applications with precision craftsmanship.
+                </p>
+                <div class="footer-telemetry-pill" aria-label="System status">
+                    <span class="telemetry-live-dot" aria-hidden="true"></span>
+                    <span class="telemetry-text">SYS_STATUS: ONLINE // 24MS LATENCY</span>
+                </div>
+            </div>
+
+            <!-- Footer Navigation Links -->
+            <nav class="footer-nav" aria-label="Footer Quick Navigation">
+                <span class="footer-heading">NAVIGATION</span>
+                <ul class="footer-links">
+                    <li><a href="#hero"><span class="footer-link-arrow" aria-hidden="true">►</span> Home</a></li>
+                    <li><a href="#about"><span class="footer-link-arrow" aria-hidden="true">►</span> About Me</a></li>
+                    <li><a href="#skills"><span class="footer-link-arrow" aria-hidden="true">►</span> Skills</a></li>
+                    <li><a href="#timeline"><span class="footer-link-arrow" aria-hidden="true">►</span> Timeline</a></li>
+                    <li><a href="#projects"><span class="footer-link-arrow" aria-hidden="true">►</span> Projects</a></li>
+                    <li><a href="#video-highlight"><span class="footer-link-arrow" aria-hidden="true">►</span> Demo Video</a></li>
+                    <li><a href="#testimonials"><span class="footer-link-arrow" aria-hidden="true">►</span> Testimonials</a></li>
+                    <li><a href="#chat"><span class="footer-link-arrow" aria-hidden="true">►</span> Chat</a></li>
+                    <li><a href="#contact"><span class="footer-link-arrow" aria-hidden="true">►</span> Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Footer Social Media Links & Profiles Dock -->
+            <div class="footer-social">
+                <span class="footer-heading">PROFILES & CHANNELS</span>
+                <p class="footer-social-desc">Connect across developer hubs and professional networks:</p>
+                <div class="footer-social-icons" role="list" aria-label="Social media and developer profiles">
+                    <!-- GitHub Profile -->
+                    <a href="https://github.com" target="_blank" rel="noopener noreferrer"
+                        class="social-icon pixel-social-icon" role="listitem"
+                        title="GitHub Profile (opens in new tab)"
+                        aria-label="Visit Shreyas's GitHub profile (opens in new tab)">
+                        <svg class="social-svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                        </svg>
+                    </a>
+
+                    <!-- LinkedIn Profile -->
+                    <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer"
+                        class="social-icon pixel-social-icon" role="listitem"
+                        title="LinkedIn Profile (opens in new tab)"
+                        aria-label="Visit Shreyas's LinkedIn profile (opens in new tab)">
+                        <svg class="social-svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                        </svg>
+                    </a>
+
+                    <!-- LeetCode / Coding Profile -->
+                    <a href="https://leetcode.com" target="_blank" rel="noopener noreferrer"
+                        class="social-icon pixel-social-icon" role="listitem"
+                        title="LeetCode Problem Solving Profile (opens in new tab)"
+                        aria-label="Visit Shreyas's LeetCode coding profile (opens in new tab)">
+                        <svg class="social-svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .271 4.735 5.284 5.284 0 0 0 2.08 2.08 5.61 5.61 0 0 0 2.793.743 5.467 5.467 0 0 0 3.966-1.74l6.438-6.852a1.375 1.375 0 0 0-.996-2.316h-4.32l2.457-2.617a1.375 1.375 0 0 0-.974-2.333L13.483 0zm-2.45 9.096h3.407L8.6 15.31a3.02 3.02 0 0 1-2.19.96 3.09 3.09 0 0 1-1.54-.41 2.91 2.91 0 0 1-1.15-1.15 3.05 3.05 0 0 1-.15-2.61 2.92 2.92 0 0 1 .67-1.16l2.94-3.15 3.753-3.998.665.664-4.654 4.965a1.375 1.375 0 0 0 1.003 2.316h-.064z"/>
+                        </svg>
+                    </a>
+
+                    <!-- X / Twitter -->
+                    <a href="https://x.com" target="_blank" rel="noopener noreferrer"
+                        class="social-icon pixel-social-icon" role="listitem"
+                        title="Follow Shreyas on X / Twitter (opens in new tab)"
+                        aria-label="Follow Shreyas on X (formerly Twitter) (opens in new tab)">
+                        <svg class="social-svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                        </svg>
+                    </a>
+
+                    <!-- Direct Email -->
+                    <a href="mailto:shreyasananthamurthy@gmail.com"
+                        class="social-icon pixel-social-icon" role="listitem"
+                        title="Send Direct Email to shreyasananthamurthy@gmail.com"
+                        aria-label="Send direct email to shreyasananthamurthy@gmail.com">
+                        <svg class="social-svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                            <polyline points="22,6 12,13 2,6"/>
+                        </svg>
+                    </a>
+
+                    <!-- Resume Download Link -->
+                    <a href="Shreyas's Resume.pdf" download="Shreyas_Resume.pdf"
+                        class="social-icon pixel-social-icon" role="listitem"
+                        title="Download Curriculum Vitae (PDF)"
+                        aria-label="Download Shreyas's resume in PDF format">
+                        <svg class="social-svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                            <polyline points="7 10 12 15 17 10"/>
+                            <line x1="12" y1="15" x2="12" y2="3"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Bottom Bar: Copyright, Audio Notice & Back-to-Top -->
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p class="copyright-text">
+                    &copy; <span id="current-year">2026</span> Shreyas A. All rights reserved. Crafted with Semantic HTML5, Modern CSS & Web Audio API.
+                </p>
+                <div class="footer-bottom-actions">
+                    <a href="#hero" class="back-to-top pixel-back-to-top" id="back-to-top"
+                        aria-label="Scroll smoothly back to the top of the portfolio">
+                        <span class="back-to-top-text">WARP TO TOP</span>
+                        <span class="back-to-top-icon" aria-hidden="true">▲</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Script -->
+    <script src="script.js"></script>
+</body>
+
+</html>
