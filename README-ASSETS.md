@@ -14,11 +14,12 @@ Replace any placeholder asset below with your own production files. All paths ma
    - `mine-rover-preview.png`
    - `lumisense-preview.png`
    - `smart-waste-preview.png`
+   - `risklens-preview.png`
    - Update `image` in `src/data/projects.js` once added; until then, interactive schematic previews + clear placeholder indicators are rendered automatically.
 
 4. **Hackathon & Event Photos (`public/assets/journey/`)**
    - `sih-internal.jpg`
    - `code-breaker-2.jpg`
    - `avishkar-2k26.jpg`
-   - `workshops-milestones.jpg`
-   - Update `photo` in `src/data/journey.js` once added.
+   - `automathon-2.jpg`
+   - Update `photoPlaceholder` in `src/data/journey.js` once added.
