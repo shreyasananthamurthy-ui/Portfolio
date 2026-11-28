@@ -60,7 +60,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
             osc.type = type;
             osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
-            // Quick pitch slide for arcade feel
             osc.frequency.exponentialRampToValueAtTime(freq * 1.3, audioCtx.currentTime + duration);
 
             gain.gain.setValueAtTime(gainVal, audioCtx.currentTime);
@@ -74,6 +73,210 @@ document.addEventListener('DOMContentLoaded', () => {
         } catch {
             // Audio context not allowed or unsupported; fail silently
         }
+    }
+
+    // Minecraft Stone/Wood Button Click Sound
+    function playMinecraftClick() {
+        if (!sfxEnabled) return;
+        try {
+            const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+            if (!AudioContextClass) return;
+            if (!audioCtx) audioCtx = new AudioContextClass();
+            if (audioCtx.state === 'suspended') audioCtx.resume();
+
+            const t = audioCtx.currentTime;
+            const osc = audioCtx.createOscillator();
+            const gain = audioCtx.createGain();
+
+            osc.type = 'triangle';
+            osc.frequency.setValueAtTime(320, t);
+            osc.frequency.exponentialRampToValueAtTime(140, t + 0.035);
+
+            gain.gain.setValueAtTime(0.14, t);
+            gain.gain.exponentialRampToValueAtTime(0.001, t + 0.035);
+
+            osc.connect(gain);
+            gain.connect(audioCtx.destination);
+
+            osc.start(t);
+            osc.stop(t + 0.035);
+        } catch {
+            // fail silently
+        }
+    }
+
+    // Minecraft XP Orb Pickup Chime (Ascending Pentatonic)
+    function playMinecraftOrb() {
+        if (!sfxEnabled) return;
+        try {
+            const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+            if (!AudioContextClass) return;
+            if (!audioCtx) audioCtx = new AudioContextClass();
+            if (audioCtx.state === 'suspended') audioCtx.resume();
+
+            const pitches = [587.33, 739.99, 880.00]; // D5, F#5, A5 chime
+            pitches.forEach((freq, idx) => {
+                const t = audioCtx.currentTime + idx * 0.055;
+                const osc = audioCtx.createOscillator();
+                const gain = audioCtx.createGain();
+
+                osc.type = 'sine';
+                osc.frequency.setValueAtTime(freq, t);
+
+                gain.gain.setValueAtTime(0.09, t);
+                gain.gain.exponentialRampToValueAtTime(0.001, t + 0.12);
+
+                osc.connect(gain);
+                gain.connect(audioCtx.destination);
+
+                osc.start(t);
+                osc.stop(t + 0.12);
+            });
+        } catch {
+            // fail silently
+        }
+    }
+
+    // Minecraft Level-Up Fanfare Sound
+    function playMinecraftLevelUp() {
+        if (!sfxEnabled) return;
+        try {
+            const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+            if (!AudioContextClass) return;
+            if (!audioCtx) audioCtx = new AudioContextClass();
+            if (audioCtx.state === 'suspended') audioCtx.resume();
+
+            const chord = [523.25, 659.25, 783.99, 1046.50]; // C5, E5, G5, C6 triumphant chord
+            chord.forEach((freq, idx) => {
+                const t = audioCtx.currentTime + idx * 0.04;
+                const osc = audioCtx.createOscillator();
+                const gain = audioCtx.createGain();
+
+                osc.type = 'triangle';
+                osc.frequency.setValueAtTime(freq, t);
+
+                gain.gain.setValueAtTime(0.12, t);
+                gain.gain.exponentialRampToValueAtTime(0.001, t + 0.35);
+
+                osc.connect(gain);
+                gain.connect(audioCtx.destination);
+
+                osc.start(t);
+                osc.stop(t + 0.35);
+            });
+        } catch {}
+    }
+
+    // Minecraft Heavy Anvil Sound (For Resume Downloads)
+    function playMinecraftAnvil() {
+        if (!sfxEnabled) return;
+        try {
+            const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+            if (!AudioContextClass) return;
+            if (!audioCtx) audioCtx = new AudioContextClass();
+            if (audioCtx.state === 'suspended') audioCtx.resume();
+
+            const t = audioCtx.currentTime;
+            // High metallic impact clang
+            const osc1 = audioCtx.createOscillator();
+            const gain1 = audioCtx.createGain();
+            osc1.type = 'sine';
+            osc1.frequency.setValueAtTime(840, t);
+            osc1.frequency.exponentialRampToValueAtTime(320, t + 0.4);
+            gain1.gain.setValueAtTime(0.2, t);
+            gain1.gain.exponentialRampToValueAtTime(0.001, t + 0.4);
+            osc1.connect(gain1);
+            gain1.connect(audioCtx.destination);
+            osc1.start(t);
+            osc1.stop(t + 0.4);
+
+            // Deep iron resonance body
+            const osc2 = audioCtx.createOscillator();
+            const gain2 = audioCtx.createGain();
+            osc2.type = 'triangle';
+            osc2.frequency.setValueAtTime(210, t);
+            osc2.frequency.exponentialRampToValueAtTime(90, t + 0.5);
+            gain2.gain.setValueAtTime(0.25, t);
+            gain2.gain.exponentialRampToValueAtTime(0.001, t + 0.5);
+            osc2.connect(gain2);
+            gain2.connect(audioCtx.destination);
+            osc2.start(t);
+            osc2.stop(t + 0.5);
+        } catch {}
+    }
+
+    // Minecraft Crafting Workbench Pop Sound
+    function playMinecraftCraft() {
+        if (!sfxEnabled) return;
+        try {
+            const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+            if (!AudioContextClass) return;
+            if (!audioCtx) audioCtx = new AudioContextClass();
+            if (audioCtx.state === 'suspended') audioCtx.resume();
+
+            const t = audioCtx.currentTime;
+            const osc = audioCtx.createOscillator();
+            const gain = audioCtx.createGain();
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(400, t);
+            osc.frequency.exponentialRampToValueAtTime(820, t + 0.08);
+            gain.gain.setValueAtTime(0.18, t);
+            gain.gain.exponentialRampToValueAtTime(0.001, t + 0.08);
+            osc.connect(gain);
+            gain.connect(audioCtx.destination);
+            osc.start(t);
+            osc.stop(t + 0.08);
+        } catch {}
+    }
+
+    // Minecraft Wooden Chest Opening Creak
+    function playMinecraftChest() {
+        if (!sfxEnabled) return;
+        try {
+            const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+            if (!AudioContextClass) return;
+            if (!audioCtx) audioCtx = new AudioContextClass();
+            if (audioCtx.state === 'suspended') audioCtx.resume();
+
+            const t = audioCtx.currentTime;
+            const osc = audioCtx.createOscillator();
+            const gain = audioCtx.createGain();
+            osc.type = 'sawtooth';
+            osc.frequency.setValueAtTime(140, t);
+            osc.frequency.linearRampToValueAtTime(280, t + 0.12);
+            gain.gain.setValueAtTime(0.06, t);
+            gain.gain.exponentialRampToValueAtTime(0.001, t + 0.14);
+            osc.connect(gain);
+            gain.connect(audioCtx.destination);
+            osc.start(t);
+            osc.stop(t + 0.14);
+        } catch {}
+    }
+
+    // Minecraft Java Edition Advancement Fanfare
+    function playMinecraftToast() {
+        if (!sfxEnabled) return;
+        try {
+            const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+            if (!AudioContextClass) return;
+            if (!audioCtx) audioCtx = new AudioContextClass();
+            if (audioCtx.state === 'suspended') audioCtx.resume();
+
+            const notes = [440.00, 554.37, 659.25, 880.00, 1108.73]; // A4, C#5, E5, A5, C#6
+            notes.forEach((freq, idx) => {
+                const t = audioCtx.currentTime + idx * 0.065;
+                const osc = audioCtx.createOscillator();
+                const gain = audioCtx.createGain();
+                osc.type = 'triangle';
+                osc.frequency.setValueAtTime(freq, t);
+                gain.gain.setValueAtTime(0.1, t);
+                gain.gain.exponentialRampToValueAtTime(0.001, t + 0.28);
+                osc.connect(gain);
+                gain.connect(audioCtx.destination);
+                osc.start(t);
+                osc.stop(t + 0.28);
+            });
+        } catch {}
     }
 
     // -------------------------------------------------------------------------
@@ -129,11 +332,23 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     });
 
-    // Close drawer when a nav link is clicked & play retro blip
+    // Close drawer & trigger Minecraft chunk loading when a nav link is clicked
     allNavLinks.forEach(link => {
-        link.addEventListener('click', () => {
+        link.addEventListener('click', (e) => {
             playRetroBlip(620, 'square', 0.04);
-            if (window.innerWidth <= 1024 && sidebarNav && sidebarNav.classList.contains('open')) {
+            const href = link.getAttribute('href');
+            if (href && href.startsWith('#') && href.length > 1) {
+                const targetId = href.substring(1);
+                const targetElem = document.getElementById(targetId);
+                if (targetElem) {
+                    e.preventDefault();
+                    if (window.innerWidth <= 1024 && sidebarNav && sidebarNav.classList.contains('open')) {
+                        closeMobileDrawer();
+                    }
+                    playRetroBlip(540, 'triangle', 0.03);
+                    targetElem.scrollIntoView({ behavior: 'smooth' });
+                }
+            } else if (window.innerWidth <= 1024 && sidebarNav && sidebarNav.classList.contains('open')) {
                 closeMobileDrawer();
             }
         });
@@ -231,14 +446,12 @@ document.addEventListener('DOMContentLoaded', () => {
         });
 
         themeButtons.forEach(btn => {
-            btn.setAttribute('title', `Current Theme: ${isDark ? 'Night' : 'Day'} Mode (${source === 'system' ? 'Browser Detected' : 'Manual Override'})`);
-            btn.setAttribute('aria-label', `Switch to ${isDark ? 'Day' : 'Night'} Mode`);
+            btn.setAttribute('title', `Current Theme: ${isDark ? 'Minecraft Night (Deepslate)' : 'Overworld Day (Sun)'}`);
+            btn.setAttribute('aria-label', `Switch to ${isDark ? 'Overworld Day' : 'Minecraft Night'} Mode`);
         });
 
         if (hudThemeLabel) {
-            hudThemeLabel.textContent = source === 'system'
-                ? (isDark ? 'NIGHT (AUTO)' : 'DAY (AUTO)')
-                : (isDark ? 'NIGHT (USER)' : 'DAY (USER)');
+            hudThemeLabel.textContent = isDark ? 'MINECRAFT (NIGHT)' : 'OVERWORLD (DAY)';
         }
     }
 
@@ -258,14 +471,14 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // Bind click events on all theme buttons
+    // Bind click events on all theme buttons with Minecraft loading transition
     themeButtons.forEach(btn => {
         btn.addEventListener('click', () => {
-            playRetroBlip(750, 'triangle', 0.05);
             const current = resolveCurrentTheme();
             const nextTheme = current.theme === 'dark' ? 'light' : 'dark';
             localStorage.setItem('shreyas-portfolio-theme', nextTheme);
             applyThemeState({ theme: nextTheme, source: 'manual' });
+            playRetroBlip(nextTheme === 'dark' ? 380 : 580, 'sine', 0.05);
         });
     });
 
@@ -581,7 +794,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     // -------------------------------------------------------------------------
-    // 9. About Me Avatar View Switcher (Pixel Art Avatar <-> Photographic Portrait)
+    // 9. About Me Avatar View Switcher (The Professor Avatar <-> Photographic Portrait)
     // -------------------------------------------------------------------------
     const aboutAvatarToggle = document.getElementById('about-avatar-toggle');
     const aboutAvatarImg = document.getElementById('about-avatar-img');
@@ -589,29 +802,28 @@ document.addEventListener('DOMContentLoaded', () => {
     const avatarToggleText = document.getElementById('avatar-toggle-text');
 
     if (aboutAvatarToggle && aboutAvatarImg) {
-        let isPixelArt = true;
+        let isProfessor = true;
         aboutAvatarToggle.addEventListener('click', () => {
-            isPixelArt = !isPixelArt;
-            if (isPixelArt) {
-                aboutAvatarImg.src = 'avatar-pixel.png';
-                aboutAvatarImg.alt = 'Shreyas - 16-bit Pixel Art Avatar';
-                aboutAvatarImg.classList.add('pixelated-img');
-                if (aboutAvatarCaption) aboutAvatarCaption.textContent = '16-BIT AVATAR';
+            isProfessor = !isProfessor;
+            playRetroBlip(isProfessor ? 800 : 600, 'sine', 0.05);
+            if (isProfessor) {
+                aboutAvatarImg.src = 'avatar-professor.png';
+                aboutAvatarImg.alt = 'Shreyas A. - The Professor Mastermind Portrait';
+                aboutAvatarImg.classList.remove('pixelated-img');
+                if (aboutAvatarCaption) aboutAvatarCaption.textContent = 'THE PROFESSOR';
                 if (avatarToggleText) avatarToggleText.textContent = 'View Real Photo';
                 aboutAvatarToggle.setAttribute('title', 'Switch to photographic portrait');
                 const icon = aboutAvatarToggle.querySelector('.toggle-icon');
                 if (icon) icon.textContent = '📷';
-                playRetroBlip(720, 'square', 0.04);
             } else {
                 aboutAvatarImg.src = 'Profile.jpeg';
-                aboutAvatarImg.alt = 'Shreyas - Software Engineer Portrait';
+                aboutAvatarImg.alt = 'Shreyas A. - Software Engineer Photographic Portrait';
                 aboutAvatarImg.classList.remove('pixelated-img');
-                if (aboutAvatarCaption) aboutAvatarCaption.textContent = 'PORTRAIT PHOTO';
-                if (avatarToggleText) avatarToggleText.textContent = 'View Pixel Avatar';
-                aboutAvatarToggle.setAttribute('title', 'Switch to 16-bit pixel avatar');
+                if (aboutAvatarCaption) aboutAvatarCaption.textContent = 'REAL PORTRAIT';
+                if (avatarToggleText) avatarToggleText.textContent = 'View Professor Avatar';
+                aboutAvatarToggle.setAttribute('title', 'Switch to The Professor avatar');
                 const icon = aboutAvatarToggle.querySelector('.toggle-icon');
-                if (icon) icon.textContent = '👾';
-                playRetroBlip(540, 'triangle', 0.04);
+                if (icon) icon.textContent = '👓';
             }
         });
     }
@@ -785,7 +997,7 @@ document.addEventListener('DOMContentLoaded', () => {
             });
         }
 
-        // Play retro sound & open modal
+        // Open modal directly with crisp audio feedback
         playRetroBlip(720, 'square', 0.05);
         if (typeof projectModal.showModal === 'function') {
             projectModal.showModal();
@@ -848,27 +1060,362 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     // -------------------------------------------------------------------------
-    // 12. Footer Social Icons & Back to Top Controller
+    // 13. Anvil Audio for Resume Downloads
     // -------------------------------------------------------------------------
-    const socialIcons = document.querySelectorAll('.pixel-social-icon');
-    socialIcons.forEach(icon => {
-        icon.addEventListener('mouseenter', () => {
-            playRetroBlip(440, 'triangle', 0.02, 0.02);
-        });
-        icon.addEventListener('click', () => {
-            playRetroBlip(680, 'square', 0.04);
+    const resumeButtons = document.querySelectorAll('a[download], #header-resume-btn, #hero-resume-btn, #sidebar-resume-btn');
+    resumeButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+            playMinecraftAnvil();
         });
     });
 
-    const backToTopBtn = document.getElementById('back-to-top');
-    if (backToTopBtn) {
-        backToTopBtn.addEventListener('click', (e) => {
-            e.preventDefault();
-            playRetroBlip(880, 'square', 0.06);
-            window.scrollTo({
-                top: 0,
-                behavior: 'smooth'
+    // -------------------------------------------------------------------------
+    // 14. Minecraft Java Edition Advancement Notification Toast
+    // -------------------------------------------------------------------------
+    const toastElem = document.getElementById('minecraft-advancement-toast');
+    const toastIcon = document.getElementById('advancement-icon');
+    const toastHeader = document.getElementById('advancement-header');
+    const toastTitle = document.getElementById('advancement-title');
+    let toastTimeout = null;
+
+    function showAdvancement(icon = '🏆', header = 'PLAN A SYNTHESIZED!', title = 'Taking Inventory') {
+        if (!toastElem) return;
+        if (toastIcon) toastIcon.textContent = icon;
+        if (toastHeader) toastHeader.textContent = header;
+        if (toastTitle) toastTitle.textContent = title;
+
+        toastElem.classList.add('show');
+        toastElem.setAttribute('aria-hidden', 'false');
+        playMinecraftToast();
+
+        if (toastTimeout) clearTimeout(toastTimeout);
+        toastTimeout = setTimeout(() => {
+            toastElem.classList.remove('show');
+            toastElem.setAttribute('aria-hidden', 'true');
+        }, 4500);
+    }
+
+    // Trigger initial welcoming advancement after 2 seconds
+    setTimeout(() => {
+        showAdvancement('🧭', 'PLAN A SYNTHESIZED!', 'Taking Inventory: Met Shreyas A.');
+    }, 2200);
+
+    // Trigger projects advancement once when scrolled into view
+    let projectAdvancementTriggered = false;
+    const projectsSection = document.getElementById('projects');
+    if (projectsSection && 'IntersectionObserver' in window) {
+        const projObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting && !projectAdvancementTriggered) {
+                    projectAdvancementTriggered = true;
+                    showAdvancement('💎', 'PLAN A SYNTHESIZED!', 'Diamonds!: Explored Deployed Builds');
+                }
             });
+        }, { threshold: 0.25 });
+        projObserver.observe(projectsSection);
+    }
+
+    // -------------------------------------------------------------------------
+    // 15. Minecraft Interactive 9-Slot Hotbar HUD Controller (Mouse + Keys 1-9)
+    // -------------------------------------------------------------------------
+    const hotbarSlots = document.querySelectorAll('.hotbar-slot:not(#hotbar-sfx-slot)');
+    const hotbarSfxSlot = document.getElementById('hotbar-sfx-slot');
+    const hotbarSfxIcon = document.getElementById('hotbar-sfx-icon');
+
+    function syncHotbarSfxIcon() {
+        if (hotbarSfxIcon) {
+            hotbarSfxIcon.textContent = sfxEnabled ? '🎵' : '🔇';
+        }
+    }
+    syncHotbarSfxIcon();
+
+    if (hotbarSfxSlot) {
+        hotbarSfxSlot.addEventListener('click', (e) => {
+            e.preventDefault();
+            sfxEnabled = !sfxEnabled;
+            localStorage.setItem('shreyas-sfx-enabled', sfxEnabled ? 'true' : 'false');
+            updateSfxUi();
+            syncHotbarSfxIcon();
+            if (sfxEnabled) playMinecraftOrb();
         });
     }
+
+    hotbarSlots.forEach(slot => {
+        slot.addEventListener('click', (e) => {
+            const targetId = slot.getAttribute('data-target');
+            const targetElem = document.getElementById(targetId);
+            if (targetElem) {
+                e.preventDefault();
+                hotbarSlots.forEach(s => s.classList.remove('active'));
+                slot.classList.add('active');
+                playRetroBlip(600, 'triangle', 0.03);
+                    targetElem.scrollIntoView({ behavior: 'smooth' });
+            }
+        });
+    });
+
+    // Keyboard Hotbar Quick Selection (Keys 1 to 9)
+    window.addEventListener('keydown', (e) => {
+        // Do not intercept when typing in form inputs or textareas
+        if (['INPUT', 'TEXTAREA'].includes(document.activeElement?.tagName)) return;
+
+        const key = e.key;
+        if (key >= '1' && key <= '8') {
+            const slot = document.querySelector(`.hotbar-slot[data-slot="${key}"]`);
+            if (slot) {
+                const targetId = slot.getAttribute('data-target');
+                const targetElem = document.getElementById(targetId);
+                if (targetElem) {
+                    e.preventDefault();
+                    hotbarSlots.forEach(s => s.classList.remove('active'));
+                    slot.classList.add('active');
+                    playRetroBlip(600, 'triangle', 0.03);
+                    targetElem.scrollIntoView({ behavior: 'smooth' });
+                }
+            }
+        } else if (key === '9') {
+            // Key 9 toggles SFX jukebox
+            e.preventDefault();
+            sfxEnabled = !sfxEnabled;
+            localStorage.setItem('shreyas-sfx-enabled', sfxEnabled ? 'true' : 'false');
+            updateSfxUi();
+            syncHotbarSfxIcon();
+            if (sfxEnabled) playMinecraftOrb();
+        }
+    });
+
+    // Sync hotbar active slot on scroll
+    const hotbarSectionIds = ['hero', 'about', 'skills', 'timeline', 'projects', 'testimonials', 'chat', 'contact'];
+    if ('IntersectionObserver' in window) {
+        const hotbarObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const id = entry.target.id;
+                    const matchedSlot = document.querySelector(`.hotbar-slot[data-target="${id}"]`);
+                    if (matchedSlot) {
+                        hotbarSlots.forEach(s => s.classList.remove('active'));
+                        matchedSlot.classList.add('active');
+                    }
+                }
+            });
+        }, { threshold: 0.3 });
+
+        hotbarSectionIds.forEach(id => {
+            const sec = document.getElementById(id);
+            if (sec) hotbarObserver.observe(sec);
+        });
+    }
+
+    // -------------------------------------------------------------------------
+    // 16. Clickable Minecraft Bouncing Splash Text Randomizer
+    // -------------------------------------------------------------------------
+    const splashTextElem = document.getElementById('minecraft-splash-text');
+    const splashPool = [
+        "\"Time is greater than money. Precision is non-negotiable.\"",
+        "\"In this heist, we only engineer clean, scalable algorithms.\"",
+        "\"Plan A is executed. Plan B is ready. Plan C is calculated.\"",
+        "\"Printing clean code like the Royal Mint of Spain.\"",
+        "\"Precision engineering: zero margin for runtime error.\"",
+        "\"The game begins when they think they've won.\"",
+        "\"Bella Ciao to bugs, memory leaks, and latency!\"",
+        "\"Every detail matters in the master architecture.\"",
+        "\"A true mastermind calculates every single variable.\"",
+        "\"4096-bit RSA secured. Intelligence operational.\"",
+        "\"Adichunchanagiri Institute of Technology // AIML Core.\"",
+        "\"Subterranean safety rover: zero-failure telemetry active.\"",
+        "\"Adjusting spectacles... Master plan execution: 100%.\""
+    ];
+
+    if (splashTextElem) {
+        splashTextElem.addEventListener('click', () => {
+            const nextSplash = splashPool[Math.floor(Math.random() * splashPool.length)];
+            splashTextElem.textContent = nextSplash;
+            splashTextElem.style.animation = 'none';
+            void splashTextElem.offsetWidth; // Reflow
+            splashTextElem.style.animation = 'splashPulse 1.4s ease-in-out infinite alternate';
+            playMinecraftOrb();
+        });
+        splashTextElem.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                splashTextElem.click();
+            }
+        });
+    }
+
+    // -------------------------------------------------------------------------
+    // 17. Interactive HUD: Health Hearts & XP Bar Click Handlers
+    // -------------------------------------------------------------------------
+    const heartsBox = document.getElementById('hud-hearts-box');
+    const heartsRow = document.getElementById('mc-hearts-row');
+    const hpVal = document.getElementById('hud-hp-val');
+    if (heartsBox && heartsRow) {
+        heartsBox.addEventListener('click', () => {
+            heartsRow.classList.add('mc-hearts-hurt');
+            if (hpVal) hpVal.textContent = '16/20';
+            playMinecraftClick();
+            setTimeout(() => {
+                heartsRow.classList.remove('mc-hearts-hurt');
+                if (hpVal) hpVal.textContent = '20/20';
+                playMinecraftOrb();
+            }, 600);
+        });
+    }
+
+    const xpBox = document.getElementById('hud-xp-box');
+    const xpLevelText = document.getElementById('hud-xp-level');
+    let currentXpLvl = 99;
+    if (xpBox && xpLevelText) {
+        xpBox.addEventListener('click', () => {
+            currentXpLvl += 1;
+            xpLevelText.textContent = `LVL ${currentXpLvl}`;
+            playMinecraftLevelUp();
+        });
+    }
+
+    // -------------------------------------------------------------------------
+    // 18. Interactive Minecraft Crafting Table Workbench Handlers
+    // -------------------------------------------------------------------------
+    const craftResultBox = document.getElementById('crafting-result-box');
+    const craftSlots = document.querySelectorAll('.craft-slot');
+
+    craftSlots.forEach(slot => {
+        slot.addEventListener('click', () => {
+            playMinecraftClick();
+            slot.style.transform = 'scale(0.92)';
+            setTimeout(() => { slot.style.transform = ''; }, 100);
+        });
+    });
+
+    if (craftResultBox) {
+        craftResultBox.addEventListener('click', () => {
+            playMinecraftCraft();
+            showAdvancement('⚔️', 'PLAN A SYNTHESIZED!', 'Synthesized Mastermind AIML Protocol v2.6');
+            craftResultBox.style.transform = 'scale(1.15)';
+            setTimeout(() => { craftResultBox.style.transform = ''; }, 200);
+        });
+    }
+
+    // -------------------------------------------------------------------------
+    // 19. Money Heist Vault Embers & Tactical Telemetry Sparks Field
+    // -------------------------------------------------------------------------
+    const canvas = document.getElementById('minecraft-particles-canvas');
+    if (canvas && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        const ctx = canvas.getContext('2d');
+        let width = canvas.width = window.innerWidth;
+        let height = canvas.height = window.innerHeight;
+
+        window.addEventListener('resize', () => {
+            width = canvas.width = window.innerWidth;
+            height = canvas.height = window.innerHeight;
+        });
+
+        const sparkColors = ['#e50914', '#ffd700', '#ffffff', '#00f5d4', '#ff4d4d'];
+        const particles = [];
+        const maxParticles = Math.min(36, Math.floor(window.innerWidth / 40));
+
+        class MastermindEmber {
+            constructor() {
+                this.reset(true);
+            }
+            reset(initial = false) {
+                this.x = Math.random() * width;
+                this.y = initial ? Math.random() * height : height + 15;
+                this.color = sparkColors[Math.floor(Math.random() * sparkColors.length)];
+                this.speedY = 0.35 + Math.random() * 0.85;
+                this.speedX = (Math.random() - 0.5) * 0.45;
+                this.opacity = 0.2 + Math.random() * 0.6;
+                this.size = 1.5 + Math.random() * 3.2;
+                this.pulse = Math.random() * Math.PI;
+            }
+            update() {
+                this.y -= this.speedY;
+                this.x += this.speedX;
+                this.pulse += 0.035;
+                if (this.y < -15 || this.x < -15 || this.x > width + 15) {
+                    this.reset(false);
+                }
+            }
+            draw() {
+                ctx.save();
+                ctx.globalAlpha = this.opacity * (0.8 + Math.sin(this.pulse) * 0.2);
+                ctx.fillStyle = this.color;
+                ctx.shadowColor = this.color;
+                ctx.shadowBlur = 10;
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+                ctx.fill();
+                ctx.restore();
+            }
+        }
+
+        for (let i = 0; i < maxParticles; i++) {
+            particles.push(new MastermindEmber());
+        }
+
+        function renderParticles() {
+            ctx.clearRect(0, 0, width, height);
+            particles.forEach(p => {
+                p.update();
+                p.draw();
+            });
+            requestAnimationFrame(renderParticles);
+        }
+        renderParticles();
+    }
+
+    // -------------------------------------------------------------------------
+    // 20. Tactical Mastermind Protocol Initializer
+    // -------------------------------------------------------------------------
+    setTimeout(() => {
+        showAdvancement('🏛️', 'OPERATION ACTIVE', 'Royal Mint AIML Mastermind Protocol Engaged');
+    }, 450);
+
+    // -------------------------------------------------------------------------
+    // 22. Global Touch & Click Mining Reactions (Block-Break Pixel Particle Debris)
+    // -------------------------------------------------------------------------
+    const mcParticleColors = [
+        '#e50914', // Royal Mint Crimson
+        '#ffd700', // Gold Bullion
+        '#ffffff', // Pure White Spark
+        '#00f5d4', // Blueprint Cyan
+        '#ff4d4d'  // Flame Amber
+    ];
+
+    function spawnBlockBreakDebris(x, y) {
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        const particleCount = 7;
+        const fragment = document.createDocumentFragment();
+
+        for (let i = 0; i < particleCount; i++) {
+            const particle = document.createElement('span');
+            particle.className = 'mc-block-break-particle';
+            const size = 5 + Math.floor(Math.random() * 4);
+            const color = mcParticleColors[Math.floor(Math.random() * mcParticleColors.length)];
+            const angle = (Math.PI * 2 * i) / particleCount + (Math.random() - 0.5) * 0.5;
+            const distance = 25 + Math.random() * 45;
+            const dx = Math.cos(angle) * distance;
+            const dy = Math.sin(angle) * distance + (15 + Math.random() * 20); // gravity fall
+
+            particle.style.left = `${x}px`;
+            particle.style.top = `${y}px`;
+            particle.style.width = `${size}px`;
+            particle.style.height = `${size}px`;
+            particle.style.backgroundColor = color;
+            particle.style.setProperty('--dx', `${dx}px`);
+            particle.style.setProperty('--dy', `${dy}px`);
+
+            fragment.appendChild(particle);
+            setTimeout(() => {
+                particle.remove();
+            }, 600);
+        }
+
+        document.body.appendChild(fragment);
+    }
+
+    document.addEventListener('pointerdown', (e) => {
+        // Spawn tactical spark debris at touch/click coordinates
+        spawnBlockBreakDebris(e.clientX, e.clientY);
+    }, { passive: true });
 });

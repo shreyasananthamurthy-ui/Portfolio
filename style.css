@@ -1,190 +1,138 @@
 /* ==========================================================================
    PORTFOLIO DESIGN SYSTEM & STYLESHEET
-   Aesthetics: Sleek Modern Dark Theme with Glassmorphism & Cyber-Indigo Accents
+   Aesthetics: Money Heist (La Casa de Papel) Mastermind Architecture
+   Theme: The Professor // Royal Mint of Spain Cinematic Noir
    ========================================================================== */
 
 /* --------------------------------------------------------------------------
-   1. CSS Custom Properties / Design Tokens & Browser Theme Detection
+   1. CSS Custom Properties / Design Tokens & Theme Variables
    -------------------------------------------------------------------------- */
 
-/* Default Baseline Theme: Light Mode */
 :root {
-    --theme-name: 'light';
+    --theme-name: 'money-heist-noir';
     
-    /* Backgrounds & Surfaces */
-    --bg-base: #f0f4f9;
-    --bg-surface: #ffffff;
-    --bg-surface-elevated: #e2e8f0;
-    --bg-surface-glass: rgba(255, 255, 255, 0.88);
+    /* Backgrounds & Surfaces: Bank Vault Noir & Royal Mint Charcoal */
+    --bg-base: #0a0c10;
+    --bg-surface: #12151e;
+    --bg-surface-elevated: #1a1e2b;
+    --bg-surface-glass: rgba(18, 21, 30, 0.94);
     
-    /* Brand Accent Colors */
-    --primary: #4f46e5;
-    --primary-hover: #4338ca;
-    --primary-glow: rgba(79, 70, 229, 0.3);
-    --primary-light: #818cf8;
+    /* Money Heist Signature Colors */
+    --primary: #e50914;             /* Signature Dali Red / Crimson */
+    --primary-hover: #ff1e27;
+    --primary-glow: rgba(229, 9, 20, 0.45);
+    --primary-light: #ff6b6b;
     
-    --accent: #0284c7;
-    --accent-glow: rgba(2, 132, 199, 0.3);
+    --accent: #ffd700;              /* Royal Mint Gold Bullion */
+    --accent-hover: #ffea70;
+    --accent-glow: rgba(255, 215, 0, 0.4);
     
-    --success: #16a34a;
-    --success-glow: rgba(22, 163, 74, 0.25);
-    --warning: #d97706;
-    --danger: #dc2626;
+    --gold: #ffb703;                /* Gold Ingot / Peseta */
+    --redstone: #e50914;            /* Red Laser / Alarm Alert */
+    --blueprint-cyan: #00f5d4;      /* Architectural Blueprint Lines */
+    --charcoal-suit: #1b1e24;       /* The Professor's Charcoal Blazer */
+    --origami-red: #d90429;         /* Origami Bird Red */
+    
+    --success: #00f5d4;             /* Blueprint Cyan / Terminal Success */
+    --success-glow: rgba(0, 245, 212, 0.35);
+    --warning: #ffb703;             /* Vault Warning Gold */
+    --danger: #e50914;              /* Security Breach Red */
 
-    /* Text Colors */
-    --text-primary: #0f172a;
-    --text-secondary: #334155;
-    --text-muted: #64748b;
-    --text-inverse: #f8fafc;
+    /* Text Colors - High Contrast for Crystal Clear Readability */
+    --text-primary: #ffffff;
+    --text-secondary: #e2e8f0;
+    --text-muted: #94a3b8;
+    --text-inverse: #0a0c10;
+    --text-shadow: 0 2px 8px rgba(0, 0, 0, 0.7);
 
-    /* Border & Separators */
-    --border-subtle: rgba(15, 23, 42, 0.12);
-    --border-hover: rgba(79, 70, 229, 0.45);
-    --border-accent: rgba(2, 132, 199, 0.4);
+    /* Border & Separators: Clean Heist Architectural Lines */
+    --border-subtle: #242938;
+    --border-hover: #e50914;
+    --border-accent: #ffd700;
 
-    /* Pixel Art Specific Tokens */
-    --pixel-border: #0f172a;
-    --pixel-border-highlight: #ffffff;
-    --pixel-shadow: #94a3b8;
-    --pixel-panel-bg: rgba(255, 255, 255, 0.94);
-    --pixel-card-bg: rgba(255, 255, 255, 0.88);
-    --hero-overlay: linear-gradient(180deg, rgba(240, 244, 249, 0.72) 0%, rgba(240, 244, 249, 0.92) 100%);
-    --marquee-bg: #0f172a;
-    --marquee-text: #38bdf8;
+    /* Heist Panels & Cards */
+    --pixel-border: #222736;
+    --pixel-border-highlight: #e50914;
+    --pixel-shadow: #050608;
+    --pixel-panel-bg: rgba(16, 19, 28, 0.96);
+    --pixel-card-bg: rgba(19, 23, 33, 0.96);
+    --hero-overlay: linear-gradient(180deg, rgba(8, 10, 14, 0.42) 0%, rgba(10, 12, 16, 0.88) 100%);
+    --hero-bg-url: url('money-heist-bg.jpg');
+    --page-bg-url: url('money-heist-bg.jpg');
+    --marquee-bg: #140709;
+    --marquee-text: #ff3344;
 
-    /* Typography */
-    --font-sans: 'Outfit', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-    --font-pixel: 'Press Start 2P', ui-monospace, monospace;
-    --font-retro: 'VT323', monospace;
+    /* Typography — Cinematic Money Heist Headings & Clean Modern Body */
+    --font-heading: 'Bebas Neue', 'Space Grotesk', sans-serif;
+    --font-title: 'Space Grotesk', 'Outfit', sans-serif;
+    --font-pixel: 'Bebas Neue', sans-serif;
+    --font-minecraft: 'Space Grotesk', sans-serif;
+    --font-retro: 'JetBrains Mono', monospace;
+    --font-sans: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
 
     /* Spacing & Layout */
-    --container-max: 1200px;
+    --container-max: 1220px;
     --nav-height: 76px;
-    --sidebar-width: 270px;
-    --radius-sm: 8px;
-    --radius-md: 14px;
-    --radius-lg: 20px;
+    --sidebar-width: 275px;
+    --radius-sm: 4px;
+    --radius-md: 8px;
+    --radius-lg: 12px;
     --radius-full: 9999px;
 
-    /* Shadows & Transitions */
-    --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.08);
-    --shadow-md: 0 8px 24px -4px rgba(0, 0, 0, 0.12);
-    --shadow-lg: 0 16px 36px -6px rgba(0, 0, 0, 0.18), 0 0 24px var(--primary-glow);
+    /* Shadows & Glows */
+    --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.4);
+    --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.6);
+    --shadow-lg: 0 12px 36px rgba(0, 0, 0, 0.8), 0 0 24px var(--primary-glow);
     
-    --transition-fast: 180ms cubic-bezier(0.4, 0, 0.2, 1);
-    --transition-base: 280ms cubic-bezier(0.4, 0, 0.2, 1);
-    --transition-smooth: 400ms cubic-bezier(0.16, 1, 0.3, 1);
+    --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-base: 240ms cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-smooth: 350ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-/* ==========================================================================
-   CSS Media Query: Auto-detect User's Browser Night / Dark Theme Preference
-   ========================================================================== */
 @media (prefers-color-scheme: dark) {
     :root {
-        --theme-name: 'dark';
-        
-        --bg-base: #060810;
-        --bg-surface: #0d1220;
-        --bg-surface-elevated: #161e33;
-        --bg-surface-glass: rgba(13, 18, 32, 0.85);
-        
-        --primary: #6366f1;
-        --primary-hover: #4f46e5;
-        --primary-glow: rgba(99, 102, 241, 0.38);
-        --primary-light: #a5b4fc;
-        
-        --accent: #06b6d4;
-        --accent-glow: rgba(6, 182, 212, 0.35);
-        
-        --success: #10b981;
-        --success-glow: rgba(16, 185, 129, 0.25);
-        --warning: #f59e0b;
-        --danger: #ef4444;
-
-        --text-primary: #f8fafc;
-        --text-secondary: #94a3b8;
-        --text-muted: #64748b;
-        --text-inverse: #0f172a;
-
-        --border-subtle: rgba(255, 255, 255, 0.08);
-        --border-hover: rgba(99, 102, 241, 0.45);
-        --border-accent: rgba(6, 182, 212, 0.35);
-
-        --pixel-border: #38bdf8;
-        --pixel-border-highlight: #a855f7;
-        --pixel-shadow: #000000;
-        --pixel-panel-bg: rgba(10, 14, 26, 0.88);
-        --pixel-card-bg: rgba(13, 18, 32, 0.88);
-        --hero-overlay: linear-gradient(180deg, rgba(6, 8, 16, 0.5) 0%, rgba(6, 8, 16, 0.88) 100%);
-        --marquee-bg: #090d18;
-        --marquee-text: #38bdf8;
-
-        --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.3);
-        --shadow-md: 0 8px 24px -4px rgba(0, 0, 0, 0.4);
-        --shadow-lg: 0 16px 36px -6px rgba(0, 0, 0, 0.5), 0 0 24px var(--primary-glow);
+        --theme-name: 'money-heist-noir';
+        --bg-base: #07090d;
+        --bg-surface: #10121a;
+        --bg-surface-elevated: #161924;
+        --bg-surface-glass: rgba(16, 18, 26, 0.96);
+        --hero-overlay: linear-gradient(180deg, rgba(6, 8, 12, 0.48) 0%, rgba(8, 10, 14, 0.92) 100%);
+        --hero-bg-url: url('money-heist-bg.jpg');
+        --page-bg-url: url('money-heist-bg.jpg');
     }
 }
 
-/* ==========================================================================
-   Manual Theme Override Support (via Night Mode Toggle Button)
-   ========================================================================== */
 html[data-theme="light"] {
-    --theme-name: 'light';
-    --bg-base: #f0f4f9;
-    --bg-surface: #ffffff;
-    --bg-surface-elevated: #e2e8f0;
-    --bg-surface-glass: rgba(255, 255, 255, 0.88);
-    --primary: #4f46e5;
-    --primary-hover: #4338ca;
-    --primary-glow: rgba(79, 70, 229, 0.3);
-    --primary-light: #818cf8;
-    --accent: #0284c7;
-    --accent-glow: rgba(2, 132, 199, 0.3);
-    --text-primary: #0f172a;
-    --text-secondary: #334155;
-    --text-muted: #64748b;
-    --border-subtle: rgba(15, 23, 42, 0.12);
-    --pixel-border: #0f172a;
-    --pixel-border-highlight: #ffffff;
-    --pixel-shadow: #94a3b8;
-    --pixel-panel-bg: rgba(255, 255, 255, 0.94);
-    --pixel-card-bg: rgba(255, 255, 255, 0.88);
-    --hero-overlay: linear-gradient(180deg, rgba(240, 244, 249, 0.72) 0%, rgba(240, 244, 249, 0.92) 100%);
-    --marquee-bg: #0f172a;
-    --marquee-text: #38bdf8;
-    --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.08);
-    --shadow-md: 0 8px 24px -4px rgba(0, 0, 0, 0.12);
-    --shadow-lg: 0 16px 36px -6px rgba(0, 0, 0, 0.18), 0 0 24px var(--primary-glow);
+    --theme-name: 'money-heist-blueprint';
+    --bg-base: #0d1117;
+    --bg-surface: #161b24;
+    --bg-surface-elevated: #212734;
+    --bg-surface-glass: rgba(22, 27, 36, 0.96);
+    --primary: #e50914;
+    --primary-hover: #ff2a35;
+    --primary-glow: rgba(229, 9, 20, 0.4);
+    --accent: #ffd700;
+    --accent-glow: rgba(255, 215, 0, 0.35);
+    --hero-overlay: linear-gradient(180deg, rgba(13, 17, 23, 0.38) 0%, rgba(10, 14, 20, 0.85) 100%);
+    --hero-bg-url: url('money-heist-bg.jpg');
+    --page-bg-url: url('money-heist-bg.jpg');
 }
 
 html[data-theme="dark"] {
-    --theme-name: 'dark';
-    --bg-base: #060810;
-    --bg-surface: #0d1220;
-    --bg-surface-elevated: #161e33;
-    --bg-surface-glass: rgba(13, 18, 32, 0.85);
-    --primary: #6366f1;
-    --primary-hover: #4f46e5;
-    --primary-glow: rgba(99, 102, 241, 0.38);
-    --primary-light: #a5b4fc;
-    --accent: #06b6d4;
-    --accent-glow: rgba(6, 182, 212, 0.35);
-    --text-primary: #f8fafc;
-    --text-secondary: #94a3b8;
-    --text-muted: #64748b;
-    --border-subtle: rgba(255, 255, 255, 0.08);
-    --pixel-border: #38bdf8;
-    --pixel-border-highlight: #a855f7;
-    --pixel-shadow: #000000;
-    --pixel-panel-bg: rgba(10, 14, 26, 0.88);
-    --pixel-card-bg: rgba(13, 18, 32, 0.88);
-    --hero-overlay: linear-gradient(180deg, rgba(6, 8, 16, 0.5) 0%, rgba(6, 8, 16, 0.88) 100%);
-    --marquee-bg: #090d18;
-    --marquee-text: #38bdf8;
-    --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.3);
-    --shadow-md: 0 8px 24px -4px rgba(0, 0, 0, 0.4);
-    --shadow-lg: 0 16px 36px -6px rgba(0, 0, 0, 0.5), 0 0 24px var(--primary-glow);
+    --theme-name: 'money-heist-noir';
+    --bg-base: #07090d;
+    --bg-surface: #10121a;
+    --bg-surface-elevated: #161924;
+    --bg-surface-glass: rgba(16, 18, 26, 0.96);
+    --primary: #e50914;
+    --primary-hover: #ff1e27;
+    --primary-glow: rgba(229, 9, 20, 0.48);
+    --accent: #ffd700;
+    --accent-glow: rgba(255, 215, 0, 0.4);
+    --hero-overlay: linear-gradient(180deg, rgba(6, 8, 12, 0.48) 0%, rgba(8, 10, 14, 0.92) 100%);
+    --hero-bg-url: url('money-heist-bg.jpg');
+    --page-bg-url: url('money-heist-bg.jpg');
 }
 
 /* --------------------------------------------------------------------------
@@ -206,16 +154,20 @@ body {
     background-color: var(--bg-base);
     color: var(--text-primary);
     font-family: var(--font-sans);
-    line-height: 1.65;
+    line-height: 1.68;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     overflow-x: hidden;
     position: relative;
+    /* Money Heist Architectural Background with Atmospheric Red Vignette */
     background-image: 
-        radial-gradient(at 0% 0%, rgba(99, 102, 241, 0.12) 0px, transparent 50%),
-        radial-gradient(at 100% 40%, rgba(6, 182, 212, 0.08) 0px, transparent 50%),
-        radial-gradient(at 50% 100%, rgba(99, 102, 241, 0.07) 0px, transparent 50%);
+        radial-gradient(circle at 50% 120px, rgba(229, 9, 20, 0.18) 0%, transparent 65%),
+        linear-gradient(rgba(10, 12, 16, 0.52), rgba(8, 10, 14, 0.75)),
+        var(--page-bg-url);
+    background-size: 100% 100%, 100% 100%, cover;
+    background-position: center top;
     background-attachment: fixed;
+    background-repeat: no-repeat;
 }
 
 /* Accessible Keyboard Skip Link */
@@ -271,12 +223,14 @@ body {
 }
 
 .section-title {
-    font-size: clamp(2rem, 4vw, 2.75rem);
-    font-weight: 800;
-    letter-spacing: -0.03em;
-    line-height: 1.2;
+    font-family: var(--font-heading);
+    font-size: clamp(2.5rem, 5.5vw, 3.8rem);
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    line-height: 1.08;
     margin-bottom: 16px;
-    background: linear-gradient(135deg, #ffffff 30%, var(--text-secondary) 100%);
+    text-transform: uppercase;
+    background: linear-gradient(135deg, #ffffff 45%, #ff4d5a 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
 }
@@ -563,38 +517,41 @@ body {
     position: absolute;
     bottom: -6px;
     right: -6px;
-    font-family: var(--font-pixel);
-    font-size: 0.48rem;
-    background: var(--accent);
-    color: #000;
-    padding: 1px 3px;
-    border: 1px solid var(--pixel-border);
+    font-family: var(--font-mono);
+    font-size: 0.65rem;
+    background: var(--primary);
+    color: #fff;
+    padding: 1px 5px;
+    border: 1px solid rgba(255, 255, 255, 0.4);
     font-weight: 700;
+    border-radius: 2px;
 }
 
 .sidebar-brand-text {
     display: flex;
     flex-direction: column;
-    gap: 3px;
+    gap: 2px;
 }
 
 .sidebar-player-tag {
-    font-family: var(--font-pixel);
-    font-size: 0.52rem;
-    color: var(--accent);
-    letter-spacing: 0.05em;
+    font-family: var(--font-mono);
+    font-size: 0.65rem;
+    font-weight: 700;
+    color: var(--primary-light);
+    letter-spacing: 0.08em;
 }
 
 .sidebar-player-name {
-    font-family: var(--font-pixel);
-    font-size: 0.8rem;
+    font-family: var(--font-heading);
+    font-size: 1.3rem;
     font-weight: 700;
     color: var(--text-primary);
-    letter-spacing: -0.02em;
+    letter-spacing: 0.04em;
+    line-height: 1.1;
 }
 
 .pixel-accent-dot {
-    color: var(--accent);
+    color: var(--primary);
 }
 
 /* Close Button for Mobile Drawer */
@@ -899,75 +856,118 @@ body {
 }
 
 /* --------------------------------------------------------------------------
-   4. Buttons & Badges
+   4. Minecraft Buttons & Action Controls
    -------------------------------------------------------------------------- */
 .btn {
     display: inline-flex;
     align-items: center;
     justify-content: center;
     gap: 8px;
-    font-family: var(--font-sans);
-    font-weight: 600;
-    font-size: 0.95rem;
-    padding: 12px 24px;
-    border-radius: var(--radius-md);
+    font-family: var(--font-pixel);
+    font-size: 0.68rem;
+    letter-spacing: 0.05em;
+    padding: 12px 20px;
+    background: #737373;
+    color: #ffffff;
+    border: 2px solid #000000;
+    box-shadow: 
+        inset 2px 2px 0px #aaaaaa, 
+        inset -2px -2px 0px #373737, 
+        3px 3px 0px #000000;
+    border-radius: 0;
     text-decoration: none;
     cursor: pointer;
-    transition: all var(--transition-fast);
-    border: 1px solid transparent;
+    image-rendering: pixelated;
+    text-shadow: 2px 2px 0px #1e1e1e;
+    transition: transform 0.06s ease, background 0.08s ease, color 0.08s ease;
 }
 
 .btn-sm {
-    padding: 8px 16px;
-    font-size: 0.88rem;
-    border-radius: var(--radius-sm);
+    padding: 8px 14px;
+    font-size: 0.6rem;
 }
 
+.btn:hover {
+    background: #8c8c8c;
+    color: #ffffa0; /* Iconic Minecraft yellow hover text */
+    box-shadow: 
+        inset 2px 2px 0px #ffffff, 
+        inset -2px -2px 0px #4e4e4e, 
+        4px 4px 0px #000000;
+    transform: translate(-1px, -1px);
+}
+
+.btn:active {
+    background: #555555;
+    box-shadow: 
+        inset -2px -2px 0px #aaaaaa, 
+        inset 2px 2px 0px #222222, 
+        1px 1px 0px #000000;
+    transform: translate(2px, 2px);
+}
+
+/* Diamond Armor Cyan Button */
 .btn-primary {
-    background: linear-gradient(135deg, var(--primary) 0%, #4338ca 100%);
+    background: #25a4ab;
     color: #ffffff;
-    box-shadow: 0 4px 18px var(--primary-glow);
+    border: 2px solid #000000;
+    box-shadow: 
+        inset 2px 2px 0px #76f3f8, 
+        inset -2px -2px 0px #115358, 
+        3px 3px 0px #000000;
 }
 
 .btn-primary:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 6px 24px rgba(99, 102, 241, 0.5);
-    background: linear-gradient(135deg, #6d70ff 0%, #4f46e5 100%);
+    background: #2ec3cb;
+    color: #ffffff;
+    box-shadow: 
+        inset 2px 2px 0px #ffffff, 
+        inset -2px -2px 0px #1b686d, 
+        4px 4px 0px #000000,
+        0 0 14px var(--primary-glow);
 }
 
+/* Oak Wood Plank Button */
 .btn-secondary {
-    background: var(--bg-surface-elevated);
-    color: var(--text-primary);
-    border-color: var(--border-subtle);
+    background: #b88748;
+    color: #ffffff;
+    border: 2px solid #000000;
+    box-shadow: 
+        inset 2px 2px 0px #d9ab71, 
+        inset -2px -2px 0px #6e481b, 
+        3px 3px 0px #000000;
 }
 
 .btn-secondary:hover {
-    background: rgba(255, 255, 255, 0.1);
-    border-color: var(--border-hover);
-    transform: translateY(-2px);
+    background: #ca985a;
+    color: #ffffa0;
 }
 
+/* Dark Stone Button */
 .btn-outline {
-    background: transparent;
-    color: var(--text-primary);
-    border-color: var(--border-subtle);
+    background: #484b54;
+    color: #ffffff;
+    border: 2px solid #000000;
+    box-shadow: 
+        inset 2px 2px 0px #707582, 
+        inset -2px -2px 0px #222429, 
+        3px 3px 0px #000000;
 }
 
 .btn-outline:hover {
-    border-color: var(--accent);
-    color: var(--accent);
-    background: rgba(6, 182, 212, 0.08);
+    background: #585c67;
+    color: #ffffa0;
 }
 
 .btn-ghost {
     background: transparent;
     color: var(--text-secondary);
-    border-color: transparent;
+    border: 2px solid transparent;
 }
 
 .btn-ghost:hover {
-    color: var(--text-primary);
-    background: rgba(255, 255, 255, 0.05);
+    color: #ffffa0;
+    background: rgba(255, 255, 255, 0.08);
 }
 
 .btn-block {
@@ -984,7 +984,7 @@ body {
 }
 
 /* --------------------------------------------------------------------------
-   5. Hero Section (Pixel Art Cyberpunk Design with Background Image)
+   5. Hero Section (Minecraft Voxel World with Dynamic Day/Night Background)
    -------------------------------------------------------------------------- */
 .hero-section.pixel-hero {
     position: relative;
@@ -992,7 +992,7 @@ body {
     min-height: calc(100vh - var(--nav-height));
     display: flex;
     align-items: center;
-    background-image: var(--hero-overlay), url('hero-bg.jpg');
+    background-image: var(--hero-overlay), var(--hero-bg-url);
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -1002,17 +1002,17 @@ body {
     overflow: hidden;
 }
 
-/* Retro Arcade CRT Scanline & Phosphor Overlay */
+/* Subtle Minecraft Scanline & Vignette */
 .pixel-crt-scanlines {
     position: absolute;
     inset: 0;
     pointer-events: none;
     z-index: 1;
     background: 
-        linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.28) 50%),
-        linear-gradient(90deg, rgba(255, 0, 0, 0.03), rgba(0, 255, 0, 0.01), rgba(0, 0, 255, 0.03));
-    background-size: 100% 4px, 6px 100%;
-    opacity: 0.8;
+        linear-gradient(rgba(0, 0, 0, 0) 50%, rgba(0, 0, 0, 0.22) 50%),
+        radial-gradient(circle at center, transparent 40%, rgba(0, 0, 0, 0.45) 100%);
+    background-size: 100% 4px, 100% 100%;
+    opacity: 0.75;
 }
 
 .hero-container {
@@ -1024,23 +1024,21 @@ body {
     align-items: center;
 }
 
-/* Pixel Content Panel Container */
+/* Minecraft GUI Stone Content Panel */
 .pixel-content-panel {
     background: var(--pixel-panel-bg);
-    backdrop-filter: blur(14px);
-    -webkit-backdrop-filter: blur(14px);
     border: 4px solid var(--pixel-border);
     box-shadow: 
-        inset -3px -3px 0px 0px rgba(0, 0, 0, 0.35),
-        inset 3px 3px 0px 0px rgba(255, 255, 255, 0.25),
-        8px 8px 0px 0px var(--pixel-shadow),
-        0 0 35px var(--primary-glow);
+        inset 3px 3px 0px rgba(255, 255, 255, 0.22),
+        inset -3px -3px 0px rgba(0, 0, 0, 0.55),
+        8px 8px 0px #000000,
+        0 0 30px var(--primary-glow);
     padding: 38px;
     position: relative;
     image-rendering: pixelated;
 }
 
-/* Retro Pixel Marquee Bar */
+/* Minecraft Edition Marquee Bar */
 .pixel-marquee-bar {
     display: inline-flex;
     align-items: center;
@@ -1052,8 +1050,8 @@ body {
     background: var(--marquee-bg);
     padding: 8px 14px;
     border: 2px solid var(--pixel-border);
-    box-shadow: 3px 3px 0px 0px var(--pixel-shadow);
-    margin-bottom: 22px;
+    box-shadow: 3px 3px 0px #000000;
+    margin-bottom: 20px;
 }
 
 .pixel-blink-dot {
@@ -1066,9 +1064,9 @@ body {
     50% { opacity: 0; }
 }
 
-/* Welcoming Main Title in Pixel Art Typography */
+/* Welcoming Main Title in Minecraft Pixel Typography */
 .pixel-hero-title {
-    margin-bottom: 20px;
+    margin-bottom: 12px;
 }
 
 .pixel-welcome-sub {
@@ -1078,7 +1076,7 @@ body {
     line-height: 1.4;
     color: var(--text-secondary);
     letter-spacing: 0.06em;
-    margin-bottom: 12px;
+    margin-bottom: 8px;
 }
 
 .pixel-name-highlight {
@@ -1091,40 +1089,69 @@ body {
     text-shadow: 
         4px 4px 0px #000000,
         -2px -2px 0px var(--primary),
-        0 0 25px var(--accent-glow);
+        0 0 25px var(--primary-glow);
 }
 
-/* Tagline with Retro CRT Prompt & Blinking Cursor */
+/* Iconic Minecraft Yellow Bouncing Splash Text */
+.minecraft-splash-container {
+    margin: 6px 0 20px 10px;
+    display: flex;
+    align-items: center;
+}
+
+.minecraft-splash-text {
+    display: inline-block;
+    font-family: 'VT323', 'Press Start 2P', monospace;
+    font-size: clamp(1.25rem, 2.3vw, 1.6rem);
+    font-weight: 700;
+    color: #ffff00;
+    text-shadow: 2px 2px 0px #3f3f00, 3px 3px 0px #000000;
+    letter-spacing: 0.06em;
+    transform-origin: center center;
+    animation: splashPulse 1.4s ease-in-out infinite alternate;
+    user-select: none;
+}
+
+@keyframes splashPulse {
+    0% {
+        transform: scale(0.96) rotate(-14deg);
+    }
+    100% {
+        transform: scale(1.08) rotate(-14deg);
+    }
+}
+
+/* Tagline with Retro Prompt */
 .pixel-tagline {
     font-family: var(--font-retro);
-    font-size: clamp(1.28rem, 2.3vw, 1.6rem);
+    font-size: clamp(1.3rem, 2.3vw, 1.65rem);
     line-height: 1.45;
     color: var(--text-primary);
-    margin-bottom: 26px;
+    margin-bottom: 24px;
     letter-spacing: 0.03em;
 }
 
 .pixel-cursor {
     display: inline-block;
-    color: var(--accent);
+    color: var(--primary);
     animation: blinkPixel 0.85s step-end infinite;
     font-size: 1.3em;
     vertical-align: middle;
 }
 
-/* Retro 8-Bit HUD Stats & Theme Bar */
+/* Minecraft HUD Panel (Hearts, XP & Biome) */
 .pixel-hud-panel {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
     gap: 14px;
-    background: rgba(0, 0, 0, 0.35);
-    border: 2px solid var(--pixel-border);
+    background: rgba(14, 16, 20, 0.85);
+    border: 3px solid var(--pixel-border);
     padding: 12px 16px;
-    margin-bottom: 30px;
+    margin-bottom: 28px;
     font-family: var(--font-pixel);
     font-size: 0.62rem;
-    box-shadow: 4px 4px 0px 0px var(--pixel-shadow);
+    box-shadow: 4px 4px 0px #000000;
 }
 
 .hud-item {
@@ -1134,7 +1161,7 @@ body {
 }
 
 .hud-label {
-    color: var(--accent);
+    color: var(--primary);
     font-weight: 700;
 }
 
@@ -1142,39 +1169,77 @@ body {
     color: var(--text-primary);
 }
 
-.pixel-meter {
-    width: 72px;
+/* Minecraft HP Hearts Row */
+.hud-hearts-box {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.minecraft-hearts-row {
+    display: inline-flex;
+    align-items: center;
+    gap: 2px;
+    font-size: 0.85rem;
+    filter: drop-shadow(1px 1px 0px #000000);
+}
+
+.mc-heart {
+    display: inline-block;
+    animation: heartBounce 2.5s infinite ease-in-out;
+}
+.mc-heart:nth-child(2) { animation-delay: 0.2s; }
+.mc-heart:nth-child(3) { animation-delay: 0.4s; }
+.mc-heart:nth-child(4) { animation-delay: 0.6s; }
+.mc-heart:nth-child(5) { animation-delay: 0.8s; }
+
+@keyframes heartBounce {
+    0%, 90%, 100% { transform: scale(1); }
+    95% { transform: scale(1.25); }
+}
+
+/* Minecraft Experience Bar & Level */
+.hud-xp-box {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.pixel-meter.xp-meter {
+    width: 78px;
     height: 10px;
-    background: #111827;
-    border: 1px solid #ffffff;
+    background: #000000;
+    border: 2px solid #373737;
+    box-shadow: inset 1px 1px 0px #000000;
+    position: relative;
     display: flex;
 }
 
-.pixel-meter-fill.hp-fill {
+.pixel-meter-fill.xp-fill {
     height: 100%;
-    background: #10b981;
-    box-shadow: 0 0 6px #10b981;
+    background: linear-gradient(90deg, #55ff55, #80ff00);
+    box-shadow: 0 0 8px rgba(85, 255, 85, 0.6);
 }
 
-.pixel-meter-fill.mana-fill {
-    height: 100%;
-    background: #06b6d4;
-    box-shadow: 0 0 6px #06b6d4;
+.hud-xp-level {
+    color: #80ff00 !important;
+    font-weight: 700;
+    text-shadow: 1px 1px 0 #000, -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 0 0 6px rgba(128, 255, 0, 0.6);
 }
 
 .status-online {
-    color: #10b981;
+    color: #55ff55;
     animation: pulseGlow 1.8s infinite ease-in-out;
 }
 
 .theme-hud-box {
     margin-left: auto;
-    background: rgba(255, 255, 255, 0.06);
-    padding: 3px 8px;
-    border: 1px dashed var(--pixel-border);
+    background: rgba(255, 255, 255, 0.08);
+    padding: 4px 10px;
+    border: 1px solid var(--border-hover);
 }
 
-/* Pixel Art Chunky Buttons */
+/* Minecraft Action Buttons Row */
 .pixel-actions {
     display: flex;
     flex-wrap: wrap;
@@ -1192,15 +1257,18 @@ body {
     letter-spacing: 0.05em;
     text-transform: uppercase;
     padding: 14px 18px;
-    border: 3px solid #000000;
+    background: #737373;
+    color: #ffffff;
+    border: 2px solid #000000;
     box-shadow: 
-        inset -3px -3px 0px 0px rgba(0, 0, 0, 0.5), 
-        inset 3px 3px 0px 0px rgba(255, 255, 255, 0.4), 
-        4px 4px 0px 0px #000000;
+        inset 2px 2px 0px #aaaaaa, 
+        inset -2px -2px 0px #373737, 
+        4px 4px 0px #000000;
     cursor: pointer;
     text-decoration: none;
     image-rendering: pixelated;
-    transition: transform 0.05s ease, box-shadow 0.05s ease;
+    text-shadow: 2px 2px 0px #1e1e1e;
+    transition: transform 0.05s ease, background 0.08s ease, color 0.08s ease;
 }
 
 .pixel-btn-sm {
@@ -1211,47 +1279,72 @@ body {
 }
 
 .pixel-btn:hover {
-    transform: translate(-2px, -2px);
+    background: #8c8c8c;
+    color: #ffffa0; /* Signature yellow hover text */
+    transform: translate(-1px, -1px);
     box-shadow: 
-        inset -3px -3px 0px 0px rgba(0, 0, 0, 0.5), 
-        inset 3px 3px 0px 0px rgba(255, 255, 255, 0.6), 
-        6px 6px 0px 0px #000000;
+        inset 2px 2px 0px #ffffff, 
+        inset -2px -2px 0px #4a4a4a, 
+        5px 5px 0px #000000;
 }
 
 .pixel-btn:active {
+    background: #555555;
     transform: translate(2px, 2px);
     box-shadow: 
-        inset 3px 3px 0px 0px rgba(0, 0, 0, 0.5), 
-        inset -3px -3px 0px 0px rgba(255, 255, 255, 0.2), 
-        2px 2px 0px 0px #000000;
+        inset 2px 2px 0px #222222, 
+        inset -2px -2px 0px #888888, 
+        2px 2px 0px #000000;
 }
 
+/* Diamond Armor Cyan Button */
 .pixel-btn-primary {
-    background: var(--primary);
+    background: #25a4ab;
     color: #ffffff;
+    box-shadow: 
+        inset 2px 2px 0px #76f3f8, 
+        inset -2px -2px 0px #115358, 
+        4px 4px 0px #000000;
 }
 
 .pixel-btn-primary:hover {
-    background: var(--primary-hover);
+    background: #2ec3cb;
+    color: #ffffff;
+    box-shadow: 
+        inset 2px 2px 0px #ffffff, 
+        inset -2px -2px 0px #1b686d, 
+        5px 5px 0px #000000,
+        0 0 16px var(--primary-glow);
 }
 
+/* Gold Ingot Button */
 .pixel-btn-accent {
-    background: var(--accent);
-    color: #0f172a;
+    background: #d4a017;
+    color: #1e1e1e;
+    box-shadow: 
+        inset 2px 2px 0px #fcee4b, 
+        inset -2px -2px 0px #7d5904, 
+        4px 4px 0px #000000;
 }
 
 .pixel-btn-accent:hover {
-    background: #38bdf8;
+    background: #e5b323;
+    color: #000000;
 }
 
+/* Stone / Cobblestone Button */
 .pixel-btn-outline {
-    background: var(--bg-surface-elevated);
-    color: var(--text-primary);
+    background: #545760;
+    color: #ffffff;
+    box-shadow: 
+        inset 2px 2px 0px #7e8391, 
+        inset -2px -2px 0px #2b2c31, 
+        4px 4px 0px #000000;
 }
 
 .pixel-btn-outline:hover {
-    background: #ffffff;
-    color: #0f172a;
+    background: #656975;
+    color: #ffffa0;
 }
 
 .btn-pixel-icon {
@@ -3857,31 +3950,34 @@ a.channel-value:hover {
     font-family: var(--font-sans);
     font-size: 0.92rem;
     line-height: 1.5;
+    border-radius: 0;
 }
 
 .npc-bubble {
-    background: rgba(15, 23, 42, 0.9);
-    border-color: #38bdf8;
-    color: #f1f5f9;
-    box-shadow: 2px 2px 0px rgba(0, 0, 0, 0.4);
+    background: rgba(0, 0, 0, 0.78);
+    border-color: #55ff55;
+    color: #ffffff;
+    box-shadow: 2px 2px 0px #000000;
+    text-shadow: 1px 1px 0px #000000;
 }
 
 .user-bubble {
-    background: rgba(79, 70, 229, 0.3);
-    border-color: #818cf8;
+    background: rgba(0, 0, 0, 0.78);
+    border-color: #4dedf4;
     color: #ffffff;
-    box-shadow: -2px 2px 0px rgba(0, 0, 0, 0.4);
+    box-shadow: -2px 2px 0px #000000;
+    text-shadow: 1px 1px 0px #000000;
 }
 
 .msg-sender {
     font-family: var(--font-pixel);
     font-size: 0.55rem;
-    color: #38bdf8;
+    color: #55ff55;
     margin-bottom: 4px;
 }
 
 .user-bubble .msg-sender {
-    color: #a5b4fc;
+    color: #4dedf4;
     text-align: right;
 }
 
@@ -3889,7 +3985,7 @@ a.channel-value:hover {
     display: block;
     font-family: var(--font-mono);
     font-size: 0.58rem;
-    color: #64748b;
+    color: #8b8b8b;
     margin-top: 6px;
 }
 
@@ -3898,15 +3994,15 @@ a.channel-value:hover {
     display: flex;
     flex-direction: column;
     gap: 8px;
-    background: rgba(15, 23, 42, 0.5);
+    background: rgba(0, 0, 0, 0.65);
     padding: 12px;
-    border: 1px solid var(--border-subtle);
+    border: 2px solid #000000;
 }
 
 .prompts-label {
     font-family: var(--font-pixel);
     font-size: 0.55rem;
-    color: #94a3b8;
+    color: #8b8b8b;
     letter-spacing: 0.05em;
 }
 
@@ -3919,9 +4015,10 @@ a.channel-value:hover {
 .pixel-prompt-btn {
     font-family: var(--font-mono);
     font-size: 0.75rem;
-    color: #e2e8f0;
-    background: rgba(30, 41, 59, 0.8);
-    border: 2px solid var(--border-subtle);
+    color: #ffffff;
+    background: #555555;
+    border: 2px solid #000000;
+    box-shadow: inset 1px 1px 0px #888888, inset -1px -1px 0px #222222, 2px 2px 0px #000000;
     padding: 8px 10px;
     text-align: left;
     cursor: pointer;
@@ -3929,19 +4026,21 @@ a.channel-value:hover {
     align-items: center;
     gap: 8px;
     transition: all 0.08s ease;
+    border-radius: 0;
 }
 
 .pixel-prompt-btn:hover {
-    background: rgba(56, 189, 248, 0.15);
-    border-color: #38bdf8;
-    color: #ffffff;
+    background: #737373;
+    border-color: #000000;
+    color: #ffffa0;
     transform: translateX(3px);
+    box-shadow: inset 1px 1px 0px #ffffff, inset -1px -1px 0px #333333, 3px 3px 0px #000000;
 }
 
 .prompt-key {
     font-family: var(--font-pixel);
     font-size: 0.55rem;
-    color: #38bdf8;
+    color: var(--primary);
 }
 
 /* Chat Input Form */
@@ -3954,16 +4053,17 @@ a.channel-value:hover {
 .chat-input-wrapper {
     display: flex;
     align-items: center;
-    background: #020617;
+    background: #000000;
     border: 2px solid var(--pixel-border);
     padding: 4px 6px;
+    box-shadow: inset 2px 2px 0px #1a1a1a;
 }
 
 .pixel-input-prompt {
     font-family: var(--font-mono);
     font-size: 1rem;
     font-weight: 700;
-    color: #38bdf8;
+    color: var(--primary);
     padding: 0 8px;
 }
 
@@ -3971,7 +4071,7 @@ a.channel-value:hover {
     flex: 1;
     background: transparent;
     border: none;
-    color: #f8fafc;
+    color: #ffffff;
     font-family: var(--font-mono);
     font-size: 0.88rem;
     padding: 8px 6px;
@@ -3979,7 +4079,7 @@ a.channel-value:hover {
 }
 
 .pixel-chat-input::placeholder {
-    color: #64748b;
+    color: #737373;
     font-size: 0.8rem;
 }
 
@@ -3994,7 +4094,7 @@ a.channel-value:hover {
 .chat-helper-tip {
     font-family: var(--font-mono);
     font-size: 0.65rem;
-    color: #64748b;
+    color: #8b8b8b;
 }
 
 /* Simulated AI Chat Typing Indicator */
@@ -4003,9 +4103,9 @@ a.channel-value:hover {
     align-items: center;
     gap: 8px;
     padding: 10px 14px;
-    background: rgba(15, 23, 42, 0.85);
-    border: 1px dashed #38bdf8;
-    border-radius: 6px;
+    background: rgba(0, 0, 0, 0.75);
+    border: 2px dashed var(--primary);
+    border-radius: 0;
     margin: 4px 0 8px;
     transition: opacity 0.2s ease;
 }
@@ -4017,19 +4117,19 @@ a.channel-value:hover {
 .typing-dot {
     width: 6px;
     height: 6px;
-    background: #38bdf8;
-    border-radius: 50%;
+    background: var(--primary);
+    border-radius: 0;
     animation: typingPulse 1.2s infinite ease-in-out;
 }
 
 .typing-dot:nth-child(2) {
     animation-delay: 0.2s;
-    background: #818cf8;
+    background: var(--accent);
 }
 
 .typing-dot:nth-child(3) {
     animation-delay: 0.4s;
-    background: #a855f7;
+    background: var(--gold);
 }
 
 @keyframes typingPulse {
@@ -4046,12 +4146,12 @@ a.channel-value:hover {
 .typing-text {
     font-family: var(--font-mono);
     font-size: 0.72rem;
-    color: #94a3b8;
+    color: #c6c6c6;
     letter-spacing: 0.02em;
 }
 
 /* --------------------------------------------------------------------------
-   High-Contrast Contact Form Submit Button
+   High-Contrast Minecraft Diamond Submit Button
    -------------------------------------------------------------------------- */
 .pixel-submit-btn {
     width: 100%;
@@ -4065,44 +4165,45 @@ a.channel-value:hover {
     font-weight: 700;
     letter-spacing: 0.08em;
     color: #ffffff;
-    background: linear-gradient(135deg, #4f46e5 0%, #06b6d4 100%);
-    border: 2px solid #38bdf8;
-    border-radius: 8px;
+    background: #25a4ab;
+    border: 3px solid #000000;
+    border-radius: 0;
     cursor: pointer;
     box-shadow: 
-        0 4px 18px rgba(79, 70, 229, 0.45),
-        0 0 12px rgba(6, 182, 212, 0.35),
-        inset 1px 1px 0px rgba(255, 255, 255, 0.3),
-        inset -1px -1px 0px rgba(0, 0, 0, 0.4);
-    transition: transform 0.18s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.18s ease, background 0.18s ease;
-    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+        inset 2px 2px 0px #76f3f8, 
+        inset -2px -2px 0px #115358, 
+        4px 4px 0px #000000;
+    transition: transform 0.06s ease, background 0.08s ease, color 0.08s ease;
+    text-shadow: 2px 2px 0px #000000;
 }
 
 .pixel-submit-btn:hover {
-    background: linear-gradient(135deg, #4338ca 0%, #0891b2 100%);
-    transform: translateY(-2px);
+    background: #2ec3cb;
+    color: #ffffa0;
+    transform: translate(-1px, -1px);
     box-shadow: 
-        0 8px 26px rgba(6, 182, 212, 0.6),
-        0 0 18px rgba(56, 189, 248, 0.6),
-        inset 1px 1px 0px rgba(255, 255, 255, 0.4),
-        inset -1px -1px 0px rgba(0, 0, 0, 0.4);
-    color: #ffffff;
+        inset 2px 2px 0px #ffffff, 
+        inset -2px -2px 0px #1b686d, 
+        5px 5px 0px #000000,
+        0 0 18px var(--primary-glow);
 }
 
 .pixel-submit-btn:active {
-    transform: translateY(1px);
+    background: #1e878d;
+    transform: translate(2px, 2px);
     box-shadow: 
-        0 2px 8px rgba(79, 70, 229, 0.4),
-        inset 1px 1px 0px rgba(0, 0, 0, 0.4);
+        inset 2px 2px 0px #115358, 
+        inset -2px -2px 0px #76f3f8, 
+        2px 2px 0px #000000;
 }
 
 .pixel-submit-btn:focus-visible {
-    outline: 3px solid #38bdf8;
+    outline: 3px solid #4dedf4;
     outline-offset: 3px;
 }
 
 .pixel-submit-btn:disabled {
-    opacity: 0.65;
+    opacity: 0.6;
     cursor: not-allowed;
     transform: none;
     box-shadow: none;
@@ -4580,6 +4681,186 @@ a.channel-value:hover {
     }
 }
 
+/* ==========================================================================
+   MINECRAFT VOXEL DESIGN SYSTEM MASTER OVERRIDES
+   Pixel-perfect block bevels, stone GUI frames, hotbar navigation & voxel polish
+   ========================================================================== */
+
+/* Universal Voxel Geometry: Strictly zero rounded corners on Minecraft elements */
+.about-profile-card,
+.about-content-card,
+.about-avatar-frame,
+.skill-category-card,
+.timeline-content-card,
+.project-card,
+.pixel-testimonial-card,
+.pixel-terminal-wrapper,
+.contact-form-card,
+.contact-info-card,
+.metric-card,
+.modal-inner,
+.pixel-crt-monitor-frame,
+.pixel-meter,
+.pixel-meter-track,
+.pixel-btn,
+.btn,
+.sidebar-avatar-frame,
+.avatar-toggle-btn,
+.skill-filter-btn,
+.timeline-filter-btn,
+.timeline-sort-btn,
+.pixel-submit-btn,
+.score-pill,
+.tech-pill,
+.modal-spec-box,
+.pixel-social-icon,
+.pixel-badge,
+.pixel-back-to-top,
+.chat-typing-indicator,
+.pixel-bubble,
+.about-status-pill,
+.about-metric-card,
+.highlight-card {
+    border-radius: 0 !important;
+}
+
+/* Minecraft GUI 3D Stone Beveled Containers */
+.about-profile-card,
+.about-content-card,
+.skill-category-card,
+.timeline-content-card,
+.project-card,
+.pixel-testimonial-card,
+.contact-form-card,
+.contact-info-card,
+.modal-inner,
+.highlight-card,
+.about-metric-card {
+    background-color: var(--pixel-card-bg) !important;
+    border: 3px solid #000000 !important;
+    box-shadow: 
+        inset 2px 2px 0px rgba(255, 255, 255, 0.22),
+        inset -2px -2px 0px rgba(0, 0, 0, 0.55),
+        5px 5px 0px #000000 !important;
+    image-rendering: pixelated;
+}
+
+.about-profile-card:hover,
+.about-content-card:hover,
+.skill-category-card:hover,
+.timeline-content-card:hover,
+.project-card:hover,
+.pixel-testimonial-card:hover,
+.contact-form-card:hover,
+.contact-info-card:hover {
+    border-color: #4dedf4 !important;
+    box-shadow: 
+        inset 2px 2px 0px rgba(255, 255, 255, 0.35),
+        inset -2px -2px 0px rgba(0, 0, 0, 0.55),
+        7px 7px 0px #000000,
+        0 0 16px var(--primary-glow) !important;
+}
+
+/* Headings Typography Polish with Minecraft Text-Shadow */
+.section-title,
+.about-profile-name,
+.category-title,
+.timeline-card-title,
+.project-title,
+.testimonial-author-name {
+    font-family: var(--font-minecraft) !important;
+    letter-spacing: 0.02em;
+    text-shadow: 2px 2px 0px #000000;
+}
+
+.section-tagline,
+.sidebar-player-tag,
+.category-badge,
+.timeline-card-badge {
+    font-family: var(--font-pixel) !important;
+    color: var(--primary) !important;
+}
+
+/* Minecraft Hotbar Selected Item Slot for Sidebar */
+.sidebar-nav-link {
+    border-radius: 0 !important;
+    border: 2px solid transparent !important;
+    box-shadow: none !important;
+    background: transparent !important;
+}
+
+.sidebar-nav-link:hover {
+    background: #555555 !important;
+    border: 2px solid #000000 !important;
+    box-shadow: inset 1px 1px 0px #888888, inset -1px -1px 0px #222222, 2px 2px 0px #000000 !important;
+    color: #ffffa0 !important;
+}
+
+.sidebar-nav-link.active {
+    background: #737373 !important;
+    color: #ffffff !important;
+    border: 2px solid #ffffff !important;
+    box-shadow: inset 2px 2px 0px #000000, inset -2px -2px 0px #000000, 3px 3px 0px #000000 !important;
+    outline: 2px solid #000000 !important;
+}
+
+.sidebar-nav-link.active .nav-link-text {
+    color: #ffffa0 !important;
+    font-weight: 700;
+}
+
+.sidebar-nav-link.active .nav-pixel-arrow {
+    opacity: 1 !important;
+    color: var(--accent) !important;
+    transform: translateX(0) !important;
+}
+
+/* Minecraft Item Tooltip Styling for Badges and Pills */
+.score-pill,
+.tech-pill,
+.about-avatar-badge,
+.sidebar-lvl-badge,
+.pixel-badge,
+.category-lvl-tag,
+.testimonial-badge {
+    border-radius: 0 !important;
+    background: #110214 !important;
+    border: 2px solid #360050 !important;
+    box-shadow: inset 1px 1px 0px #5a0082, inset -1px -1px 0px #220033, 2px 2px 0px #000000 !important;
+    color: #55ffff !important;
+    text-shadow: 1px 1px 0px #000000;
+    font-family: var(--font-pixel) !important;
+}
+
+.score-pill.gold,
+.testimonial-badge.highlight {
+    color: #ffff55 !important;
+    border-color: #503d00 !important;
+    box-shadow: inset 1px 1px 0px #826400, inset -1px -1px 0px #332700, 2px 2px 0px #000000 !important;
+}
+
+.score-pill.emerald {
+    color: #55ff55 !important;
+    border-color: #00501a !important;
+    box-shadow: inset 1px 1px 0px #00822b, inset -1px -1px 0px #003311, 2px 2px 0px #000000 !important;
+}
+
+/* Avatar Switcher Button Polish */
+.avatar-toggle-btn {
+    background: #737373 !important;
+    border: 2px solid #000000 !important;
+    color: #ffffff !important;
+    box-shadow: inset 2px 2px 0px #aaaaaa, inset -2px -2px 0px #373737, 3px 3px 0px #000000 !important;
+    text-shadow: 1px 1px 0px #000000;
+    font-family: var(--font-pixel) !important;
+    font-size: 0.6rem !important;
+}
+
+.avatar-toggle-btn:hover {
+    background: #8c8c8c !important;
+    color: #ffffa0 !important;
+}
+
 /* Accessibility: User Motion Preference */
 @media (prefers-reduced-motion: reduce) {
     html {
@@ -4590,5 +4871,923 @@ a.channel-value:hover {
         animation-duration: 0.01ms !important;
         animation-iteration-count: 1 !important;
         transition-duration: 0.01ms !important;
+    }
+}
+
+/* ==========================================================================
+   CLASSY MINECRAFT DESIGN SYSTEM & HIGH-CONTRAST VISIBILITY OVERRIDES
+   ========================================================================== */
+
+/* 1. Crystal-Clear Typography & Contrast Enforcement */
+.section-title {
+    color: #ffffff !important;
+    font-family: var(--font-minecraft) !important;
+    font-size: clamp(2rem, 3.8vw, 2.85rem) !important;
+    letter-spacing: 0.02em !important;
+    line-height: 1.25 !important;
+    text-shadow: 3px 3px 0px #000000, -1px -1px 0px #000000 !important;
+    -webkit-text-fill-color: #ffffff !important;
+    background: none !important;
+}
+
+.section-subtitle {
+    color: #f1f5f9 !important;
+    font-family: 'Outfit', -apple-system, sans-serif !important;
+    font-size: 1.12rem !important;
+    font-weight: 450 !important;
+    line-height: 1.65 !important;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.9) !important;
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+.section-tagline {
+    font-family: var(--font-pixel) !important;
+    font-size: 0.72rem !important;
+    letter-spacing: 0.12em !important;
+    color: #4dedf4 !important;
+    text-shadow: 2px 2px 0px #000000 !important;
+    background: rgba(0, 0, 0, 0.4);
+    padding: 4px 10px;
+    border: 1px solid #000000;
+    box-shadow: 2px 2px 0px #000000;
+}
+
+/* All Body Paragraphs & Descriptions - Crystal Clear Readability */
+.bio-paragraph,
+.highlight-desc,
+.category-desc,
+.skill-subtext,
+.competency-desc,
+.timeline-bullets li,
+.project-description,
+.testimonial-quote,
+.contact-desc,
+.about-meta-val,
+.about-profile-role,
+.timeline-bullets,
+.interests-lead,
+.timeline-period,
+.copyright-text {
+    color: #f8fafc !important;
+    font-family: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+    font-size: 1rem !important;
+    font-weight: 450 !important;
+    line-height: 1.7 !important;
+    letter-spacing: 0.01em !important;
+    text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.85) !important;
+}
+
+.bio-paragraph strong,
+.highlight-desc strong,
+.timeline-bullets strong {
+    color: #ffff55 !important; /* Minecraft Gold Highlight */
+    font-weight: 700 !important;
+}
+
+/* Card Titles & Headings */
+.block-title,
+.highlight-title,
+.category-title,
+.competency-title,
+.timeline-role,
+.timeline-card-title,
+.project-title,
+.contact-box-title,
+.about-card-title,
+.about-profile-name {
+    color: #ffffff !important;
+    font-family: var(--font-minecraft) !important;
+    letter-spacing: 0.02em !important;
+    text-shadow: 2px 2px 0px #000000 !important;
+}
+
+.timeline-institution,
+.modal-project-title {
+    color: #4dedf4 !important;
+    text-shadow: 1px 1px 0px #000000 !important;
+}
+
+/* 2. Minecraft Ambient Particles Canvas */
+.minecraft-particles-canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    pointer-events: none;
+    z-index: 0;
+    opacity: 0.85;
+}
+
+/* 3. Minecraft Java Edition Advancement Notification Toast */
+.minecraft-advancement-toast {
+    position: fixed;
+    top: 24px;
+    right: 24px;
+    z-index: 99999;
+    transform: translateX(130%);
+    opacity: 0;
+    pointer-events: none;
+    transition: transform 0.4s cubic-bezier(0.18, 0.89, 0.32, 1.28), opacity 0.3s ease;
+}
+
+.minecraft-advancement-toast.show {
+    transform: translateX(0);
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.advancement-frame {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #2b2b2b;
+    border: 3px solid #000000;
+    box-shadow: 
+        inset 2px 2px 0px #8b8b8b,
+        inset -2px -2px 0px #181818,
+        4px 4px 0px #000000,
+        0 8px 24px rgba(0, 0, 0, 0.7);
+    padding: 10px 18px 10px 12px;
+    min-width: 280px;
+    max-width: 380px;
+}
+
+.advancement-icon {
+    width: 44px;
+    height: 44px;
+    background: #1e1e1e;
+    border: 2px solid #5a5a5a;
+    box-shadow: inset 2px 2px 0px #111111, inset -2px -2px 0px #777777;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    flex-shrink: 0;
+}
+
+.advancement-text-box {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.advancement-header {
+    font-family: var(--font-pixel);
+    font-size: 0.58rem;
+    color: #ffff55; /* Minecraft Yellow */
+    letter-spacing: 0.05em;
+    text-shadow: 1px 1px 0px #000000;
+}
+
+.advancement-title {
+    font-family: var(--font-minecraft);
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #ffffff;
+    text-shadow: 1px 1px 0px #000000;
+}
+
+/* 4. Interactive Bottom Minecraft 9-Slot Hotbar HUD */
+.minecraft-hotbar-hud {
+    position: fixed;
+    bottom: 16px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 9999;
+    pointer-events: auto;
+}
+
+.hotbar-slots-container {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+    background: #8f8f8f;
+    border: 3px solid #000000;
+    padding: 4px;
+    box-shadow: 
+        inset 2px 2px 0px #d4d4d4,
+        inset -2px -2px 0px #4a4a4a,
+        5px 5px 0px #000000,
+        0 10px 30px rgba(0, 0, 0, 0.85);
+}
+
+.hotbar-slot {
+    position: relative;
+    width: 46px;
+    height: 46px;
+    background: #8b8b8b;
+    border: 2px solid #373737;
+    box-shadow: 
+        inset 2px 2px 0px #373737,
+        inset -2px -2px 0px #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    cursor: pointer;
+    user-select: none;
+    transition: transform 0.08s ease;
+}
+
+.hotbar-slot:hover {
+    background: #9d9d9d;
+    transform: translateY(-2px);
+}
+
+.hotbar-slot.active {
+    outline: 3px solid #ffffff;
+    outline-offset: -1px;
+    box-shadow: 
+        inset 2px 2px 0px #000000,
+        inset -2px -2px 0px #000000,
+        0 0 12px rgba(255, 255, 255, 0.8);
+    z-index: 2;
+    transform: scale(1.06);
+}
+
+.hotbar-num {
+    position: absolute;
+    top: 2px;
+    left: 4px;
+    font-family: var(--font-pixel);
+    font-size: 0.5rem;
+    color: #ffff55;
+    text-shadow: 1px 1px 0px #000000;
+    font-weight: 700;
+    pointer-events: none;
+}
+
+.hotbar-icon {
+    font-size: 1.3rem;
+    display: inline-block;
+    filter: drop-shadow(1px 1px 0px #000000);
+}
+
+/* Minecraft Java Edition Item Tooltip */
+.hotbar-tooltip {
+    position: absolute;
+    bottom: calc(100% + 10px);
+    left: 50%;
+    transform: translateX(-50%) translateY(4px);
+    opacity: 0;
+    pointer-events: none;
+    white-space: nowrap;
+    background: #100010;
+    border: 2px solid #290048;
+    box-shadow: 
+        inset 1px 1px 0px #4e0088,
+        inset -1px -1px 0px #4e0088,
+        2px 2px 0px #000000;
+    color: #55ffff;
+    font-family: var(--font-pixel);
+    font-size: 0.58rem;
+    padding: 6px 10px;
+    text-shadow: 1px 1px 0px #000000;
+    z-index: 10;
+    transition: opacity 0.15s ease, transform 0.15s ease;
+}
+
+.hotbar-slot:hover .hotbar-tooltip {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+}
+
+/* 5. Interactive Minecraft Crafting Table Workbench GUI */
+.minecraft-crafting-gui {
+    margin: 28px 0;
+    background: #2a2721;
+    border: 3px solid #000000;
+    box-shadow: 
+        inset 2px 2px 0px #826848,
+        inset -2px -2px 0px #1c1813,
+        5px 5px 0px #000000;
+    padding: 20px;
+    image-rendering: pixelated;
+}
+
+.crafting-gui-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-family: var(--font-pixel);
+    font-size: 0.65rem;
+    color: #ffff55;
+    text-shadow: 1px 1px 0px #000000;
+    margin-bottom: 16px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #000000;
+}
+
+.crafting-workbench {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    flex-wrap: wrap;
+    padding: 10px 0;
+}
+
+.crafting-grid-3x3 {
+    display: grid;
+    grid-template-columns: repeat(3, 46px);
+    grid-template-rows: repeat(3, 46px);
+    gap: 4px;
+    background: #1c1a17;
+    padding: 6px;
+    border: 2px solid #000000;
+    box-shadow: inset 2px 2px 0px #0f0d0b, inset -2px -2px 0px #38342e;
+}
+
+.craft-slot {
+    position: relative;
+    width: 44px;
+    height: 44px;
+    background: #8b8b8b;
+    border: 2px solid #373737;
+    box-shadow: 
+        inset 2px 2px 0px #373737,
+        inset -2px -2px 0px #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: transform 0.08s ease, background 0.08s ease;
+}
+
+.craft-slot:hover {
+    background: #a0a0a0;
+    transform: scale(1.05);
+}
+
+.craft-slot .item-icon {
+    font-size: 1.25rem;
+    filter: drop-shadow(1px 1px 0px #000000);
+}
+
+.craft-slot .item-qty {
+    position: absolute;
+    bottom: 2px;
+    right: 3px;
+    font-family: var(--font-pixel);
+    font-size: 0.48rem;
+    color: #ffffff;
+    text-shadow: 1px 1px 0px #000000;
+    font-weight: 700;
+}
+
+.crafting-arrow {
+    font-size: 2rem;
+    color: #ffffff;
+    text-shadow: 2px 2px 0px #000000;
+    user-select: none;
+    animation: arrowPulse 1.8s infinite alternate ease-in-out;
+}
+
+@keyframes arrowPulse {
+    from { transform: translateX(-3px); }
+    to { transform: translateX(3px); }
+}
+
+.crafting-result-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.craft-result-slot {
+    position: relative;
+    width: 58px;
+    height: 58px;
+    background: #2b3240;
+    border: 3px solid #4dedf4;
+    box-shadow: 
+        inset 2px 2px 0px #76f3f8,
+        inset -2px -2px 0px #115358,
+        0 0 16px rgba(77, 237, 244, 0.5),
+        4px 4px 0px #000000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.1s ease;
+}
+
+.crafting-result-box:hover .craft-result-slot {
+    transform: scale(1.1);
+    border-color: #ffffff;
+}
+
+.craft-result-slot .result-icon {
+    font-size: 1.8rem;
+    animation: swordWiggle 2s infinite ease-in-out;
+}
+
+@keyframes swordWiggle {
+    0%, 100% { transform: rotate(0deg); }
+    50% { transform: rotate(8deg); }
+}
+
+.craft-result-slot .result-qty {
+    position: absolute;
+    bottom: 3px;
+    right: 4px;
+    font-family: var(--font-pixel);
+    font-size: 0.58rem;
+    color: #ffff55;
+    text-shadow: 1px 1px 0px #000000;
+    font-weight: 700;
+}
+
+.result-label {
+    font-family: var(--font-pixel);
+    font-size: 0.6rem;
+    color: #4dedf4;
+    letter-spacing: 0.05em;
+    text-shadow: 1px 1px 0px #000000;
+}
+
+.crafting-recipe-hint {
+    margin-top: 12px;
+    font-family: var(--font-pixel);
+    font-size: 0.55rem;
+    color: #cbd5e1;
+    text-align: center;
+    text-shadow: 1px 1px 0px #000000;
+}
+
+.crafting-recipe-hint .hint-star {
+    color: #ffff55;
+}
+
+/* 6. Clickable Splash Text */
+.minecraft-splash-text {
+    cursor: pointer;
+    transition: transform 0.1s ease;
+}
+
+.minecraft-splash-text:hover {
+    color: #ffffff !important;
+    text-shadow: 2px 2px 0px #ff5555, 3px 3px 0px #000000 !important;
+}
+
+.splash-click-hint {
+    font-family: var(--font-pixel);
+    font-size: 0.52rem;
+    color: #55ff55;
+    margin-left: 12px;
+    text-shadow: 1px 1px 0px #000000;
+    animation: pulseHint 1s infinite alternate;
+}
+
+@keyframes pulseHint {
+    from { opacity: 0.5; }
+    to { opacity: 1; }
+}
+
+/* 7. Minecraft Armor, Hunger & Health HUD Bars */
+.minecraft-armor-row,
+.minecraft-hunger-row {
+    display: inline-flex;
+    align-items: center;
+    gap: 2px;
+    font-size: 0.85rem;
+    filter: drop-shadow(1px 1px 0px #000000);
+}
+
+.hud-item[role="button"] {
+    cursor: pointer;
+    transition: transform 0.08s ease;
+}
+
+.hud-item[role="button"]:hover {
+    transform: translateY(-1px);
+}
+
+.hud-item[role="button"]:active {
+    transform: translateY(1px);
+}
+
+/* Damage Shake Animation for Health Hearts */
+@keyframes heartHurt {
+    0%, 100% { transform: translateX(0); }
+    20%, 60% { transform: translateX(-4px) rotate(-6deg); filter: hue-rotate(90deg); }
+    40%, 80% { transform: translateX(4px) rotate(6deg); }
+}
+
+.mc-hearts-hurt {
+    animation: heartHurt 0.4s ease-in-out;
+}
+
+/* Responsive adjustments for the bottom Hotbar */
+@media (max-width: 600px) {
+    .minecraft-hotbar-hud {
+        bottom: 8px;
+    }
+    .hotbar-slot {
+        width: 36px;
+        height: 36px;
+    }
+    .hotbar-icon {
+        font-size: 1rem;
+    }
+    .hotbar-num {
+        font-size: 0.42rem;
+    }
+}
+
+/* ==========================================================================
+   MINECRAFTER ANIMATED CHARACTER MODEL & LOADING SCREEN SYSTEM
+   ========================================================================== */
+
+/* 1. Mastermind Tactical Protocol Notification Toast */
+.mastermind-toast {
+    position: fixed;
+    top: 24px;
+    right: 24px;
+    z-index: 99999;
+    pointer-events: none;
+    opacity: 0;
+    transform: translateY(-20px) scale(0.96);
+    transition: opacity 0.3s cubic-bezier(0.16, 1, 0.3, 1), transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.mastermind-toast.show {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+}
+
+.mastermind-toast-frame {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    background: rgba(14, 17, 24, 0.96);
+    border: 2px solid var(--primary);
+    box-shadow: 
+        0 8px 32px rgba(0, 0, 0, 0.8),
+        0 0 20px var(--primary-glow);
+    padding: 12px 20px;
+    border-radius: var(--radius-sm);
+    backdrop-filter: blur(12px);
+}
+
+.mastermind-toast .advancement-icon {
+    font-size: 1.8rem;
+    filter: drop-shadow(0 0 8px var(--primary-glow));
+}
+
+.mastermind-toast .advancement-header {
+    display: block;
+    font-family: var(--font-title);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    color: var(--primary);
+    text-transform: uppercase;
+}
+
+.mastermind-toast .advancement-title {
+    display: block;
+    font-family: var(--font-heading);
+    font-size: 1.25rem;
+    letter-spacing: 0.04em;
+    color: #ffffff;
+}
+
+/* 2. Mastermind Operations Telemetry HUD */
+.heist-hud-panel {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    background: rgba(12, 15, 22, 0.92);
+    border: 2px solid var(--border-subtle);
+    padding: 12px 18px;
+    margin-bottom: 24px;
+    backdrop-filter: blur(14px);
+    border-radius: var(--radius-sm);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+}
+
+.heist-hud-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 12px;
+    background: rgba(22, 26, 38, 0.8);
+    border: 1px solid var(--border-subtle);
+    border-radius: 4px;
+    font-family: var(--font-mono);
+    font-size: 0.76rem;
+    transition: border-color var(--transition-fast), background var(--transition-fast);
+}
+
+.heist-hud-item:hover {
+    border-color: var(--primary);
+    background: rgba(229, 9, 20, 0.1);
+}
+
+.heist-hud-item .hud-label {
+    color: var(--text-muted);
+    font-weight: 600;
+    font-size: 0.7rem;
+    letter-spacing: 0.05em;
+}
+
+.heist-hud-val {
+    color: var(--text-primary);
+    font-weight: 700;
+    letter-spacing: 0.04em;
+}
+
+.heist-hud-val-accent {
+    color: var(--primary-light);
+    font-weight: 700;
+    text-shadow: 0 0 8px var(--primary-glow);
+}
+
+.hud-plan-box {
+    cursor: pointer;
+    border-color: rgba(229, 9, 20, 0.5);
+}
+
+.hud-plan-box:hover {
+    border-color: var(--primary);
+    box-shadow: 0 0 12px var(--primary-glow);
+}
+
+/* 3. The Professor's Strategic Maxim */
+.heist-maxim-container {
+    margin: 8px 0 20px 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.heist-maxim-text {
+    font-family: var(--font-title);
+    font-size: clamp(1rem, 2vw, 1.25rem);
+    font-weight: 600;
+    font-style: italic;
+    color: var(--accent);
+    letter-spacing: 0.02em;
+    text-shadow: 0 2px 12px var(--accent-glow);
+    cursor: pointer;
+    user-select: none;
+    transition: color var(--transition-fast), transform var(--transition-fast);
+}
+
+.heist-maxim-text:hover {
+    color: #ffffff;
+    transform: translateX(4px);
+}
+
+.splash-click-hint {
+    font-family: var(--font-mono);
+    font-size: 0.65rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    background: rgba(0, 0, 0, 0.5);
+    padding: 2px 6px;
+    border: 1px solid var(--border-subtle);
+    border-radius: 3px;
+    letter-spacing: 0.08em;
+}
+
+/* 4. The Professor Portrait Glow in Hero */
+.heist-avatar-glow {
+    position: relative;
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    border: 2px solid var(--primary);
+    box-shadow: 
+        0 12px 40px rgba(0, 0, 0, 0.8),
+        0 0 30px var(--primary-glow);
+    background: #0a0c10;
+}
+
+.heist-hero-portrait {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+    transition: transform var(--transition-smooth);
+}
+
+.heist-avatar-glow:hover .heist-hero-portrait {
+    transform: scale(1.03);
+}
+
+/* 5. Strategic Blueprint Matrix GUI */
+.heist-blueprint-matrix {
+    margin-top: 24px;
+    background: rgba(14, 18, 26, 0.95);
+    border: 2px solid var(--border-subtle);
+    box-shadow: 
+        0 12px 32px rgba(0, 0, 0, 0.7),
+        inset 0 0 20px rgba(229, 9, 20, 0.08);
+    padding: 20px;
+    border-radius: var(--radius-sm);
+}
+
+.heist-blueprint-matrix .crafting-gui-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-family: var(--font-title);
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--primary-light);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.heist-blueprint-matrix .craft-slot {
+    background: rgba(22, 27, 38, 0.9);
+    border: 1px solid var(--border-subtle);
+    border-radius: 4px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 8px;
+    gap: 4px;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+}
+
+.heist-blueprint-matrix .craft-slot:hover {
+    border-color: var(--primary);
+    background: rgba(229, 9, 20, 0.15);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px var(--primary-glow);
+}
+
+.heist-blueprint-matrix .item-icon {
+    font-size: 1.25rem;
+}
+
+.heist-blueprint-matrix .item-qty {
+    font-family: var(--font-mono);
+    font-size: 0.62rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    letter-spacing: 0.05em;
+}
+
+.heist-blueprint-matrix .crafting-result-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    background: rgba(30, 16, 20, 0.9);
+    border: 2px solid var(--primary);
+    padding: 12px 18px;
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    box-shadow: 0 0 20px var(--primary-glow);
+    transition: all var(--transition-fast);
+}
+
+.heist-blueprint-matrix .crafting-result-box:hover {
+    transform: scale(1.05);
+    border-color: var(--accent);
+    box-shadow: 0 0 25px var(--accent-glow);
+}
+
+.heist-blueprint-matrix .result-label {
+    font-family: var(--font-title);
+    font-size: 0.72rem;
+    font-weight: 700;
+    color: #ffffff;
+    letter-spacing: 0.06em;
+}
+
+/* 6. Tactical Mastermind Action Dock (Bottom Navigation) */
+.heist-tactical-dock {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 900;
+    background: rgba(12, 15, 22, 0.94);
+    border: 2px solid var(--border-subtle);
+    box-shadow: 
+        0 12px 36px rgba(0, 0, 0, 0.85),
+        0 0 20px rgba(0, 0, 0, 0.5);
+    padding: 6px 12px;
+    border-radius: var(--radius-full);
+    backdrop-filter: blur(16px);
+}
+
+.heist-tactical-dock .hotbar-slots-container {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.heist-tactical-dock .hotbar-slot {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    background: rgba(22, 27, 40, 0.7);
+    border: 1px solid var(--border-subtle);
+    border-radius: 50%;
+    color: var(--text-secondary);
+    text-decoration: none;
+    transition: all var(--transition-fast);
+    cursor: pointer;
+}
+
+.heist-tactical-dock .hotbar-slot:hover {
+    background: rgba(229, 9, 20, 0.2);
+    border-color: var(--primary);
+    color: #ffffff;
+    transform: translateY(-4px);
+    box-shadow: 0 6px 16px var(--primary-glow);
+}
+
+.heist-tactical-dock .hotbar-slot.active {
+    background: var(--primary);
+    border-color: #ffffff;
+    color: #ffffff;
+    transform: translateY(-4px);
+    box-shadow: 
+        0 6px 20px var(--primary-glow),
+        0 0 12px rgba(255, 255, 255, 0.4);
+}
+
+.heist-tactical-dock .hotbar-num {
+    position: absolute;
+    top: 2px;
+    right: 4px;
+    font-family: var(--font-mono);
+    font-size: 0.55rem;
+    font-weight: 700;
+    color: var(--text-muted);
+}
+
+.heist-tactical-dock .hotbar-slot.active .hotbar-num {
+    color: #ffffff;
+}
+
+.heist-tactical-dock .hotbar-icon {
+    font-size: 1.15rem;
+}
+
+.heist-tactical-dock .hotbar-tooltip {
+    position: absolute;
+    bottom: calc(100% + 12px);
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(10, 12, 16, 0.96);
+    border: 1px solid var(--primary);
+    color: #ffffff;
+    font-family: var(--font-title);
+    font-size: 0.72rem;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 4px;
+    white-space: nowrap;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.15s ease, transform 0.15s ease;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.6);
+}
+
+.heist-tactical-dock .hotbar-slot:hover .hotbar-tooltip {
+    opacity: 1;
+    transform: translateX(-50%) translateY(-2px);
+}
+
+/* 7. Touch/Click Tactical Sparks & Laser Motes */
+.mc-block-break-particle {
+    position: fixed;
+    pointer-events: none;
+    z-index: 9999999;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    box-shadow: 0 0 8px currentColor;
+    animation: heistSparkBurst 0.55s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes heistSparkBurst {
+    0% {
+        opacity: 1;
+        transform: translate(0, 0) scale(1.4);
+    }
+    100% {
+        opacity: 0;
+        transform: translate(var(--dx), var(--dy)) scale(0.2);
     }
 }

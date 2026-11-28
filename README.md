@@ -1,18 +1,41 @@
 # Shreyas A. — Software Engineering & AIML Portfolio
 
-A retro 8-bit cyber-arcade portfolio website for **Shreyas A.**, undergraduate software engineer specializing in Artificial Intelligence & Machine Learning (AIML) at Adichunchanagiri Institute of Technology (AIT).
+An immersive Minecraft voxel portfolio website for **Shreyas A.**, undergraduate software engineer specializing in Artificial Intelligence & Machine Learning (AIML) at Adichunchanagiri Institute of Technology (AIT).
 
-Built using **Semantic HTML5, Modern Vanilla CSS, and JavaScript (ES6+)**, incorporating retro game aesthetics, Web Audio API sound synthesis, glassmorphism blur effects, and WCAG accessibility standards.
+Built using **Semantic HTML5, Modern Vanilla CSS, and JavaScript (ES6+)**, incorporating authentic Minecraft aesthetics (Overworld Day & Deepslate Night), 3D stone beveled GUI frames, Web Audio API sound synthesis, bouncing yellow splash text, and WCAG accessibility standards.
 
 ---
 
 ## 🌟 Key Features
 
-1. **Pixel Art & Cyberpunk Aesthetic**:
-   - Custom 8-bit color palette, pixel borders, glowing scanlines, CRT TV monitor frames, and animated badges.
-   - Dual Day/Night theme modes with OS media query auto-detection and persistent `localStorage` memory.
-2. **Web Audio API Synthesizer**:
-   - Built-in retro arcade sound effects for clicks, hovers, dialogues, and form alerts (toggleable via the HUD switch).
+1. **Authentic & Classy Minecraft Voxel Aesthetic & Buildings Landscape**:
+   - Custom Minecraft color palette (Diamond cyan `#4dedf4`, Emerald green `#55ff55`, Gold ingot `#fcee4b`, Redstone dust `#ff3333`, Oak wood, and Deepslate).
+   - High-definition panoramic Minecraft buildings landscape backgrounds (`minecraft-buildings-day.jpg` featuring stone castles, wooden village, and redstone tower; `minecraft-buildings-night.jpg` featuring glowing lanterns, torches, and starry sky).
+   - Dual Overworld Day / Deepslate Night theme modes with dimension transition effects.
+   - Ambient Minecraft Particle Field with floating glowing XP Orbs and drifting Galactic enchanting table runes.
+   - 3D stone beveled buttons with signature Minecraft yellow hover text (`#ffffa0`).
+   - Clickable bouncing yellow splash text cycling through 25+ witty Minecraft & developer splashes.
+   - Full Minecraft Survival HUD with 10 Hearts (with damage wobble), 10 Hunger drumsticks, 10 Armor shields, and clickable Level 99 XP meter.
+2. **Animated Moving Minecrafter Chunk Loading Screen**:
+   - Real-time chunk generation transition overlay on initial page load, hotbar slot navigation, sidebar links, theme toggling, and project blueprint crafting.
+   - Features an animated voxel Minecrafter model with swinging arms, legs, and pickaxe sprinting across a glowing XP progress bar ("GENERATING CHUNKS...").
+3. **Interactive Living Minecrafter Companion (Steve Miner)**:
+   - Floating interactive companion in the bottom right corner with animated idle bobbing and pickaxe swing.
+   - Tap/click interactions: makes Steve jump with celebration sounds and display funny randomized speech bubbles ("⛏️ Mining clean code!", "💎 Found Diamond algorithms!", "⚡ Powered by Redstone & AI!").
+   - Responsive touch debris: every tap or click anywhere on the page spawns authentic Minecraft block-break pixel particles (grass, dirt, stone, diamond, gold, redstone) with realistic gravity physics.
+4. **Interactive 9-Slot Hotbar HUD**:
+   - Pinned to bottom of the viewport with authentic Minecraft item slot graphics.
+   - Supports mouse clicks and keyboard numeric shortcuts (`1` to `8` to jump to sections, `9` to toggle sound effects!).
+   - Minecraft Java Edition purple item tooltip on slot hover.
+3. **Interactive 3x3 Crafting Table Workbench**:
+   - Embedded in the About section with an authentic 3x3 recipe grid (Python, ML, C++, Sensors, DSA, Java, SQL, Robotics, Redstone).
+   - Clickable crafted output slot producing `SHREYAS.EXE (AIML Engineer Lv.99)` with celebratory audio and advancement toasts.
+4. **Minecraft Java Edition Advancement System**:
+   - Real-time slide-in toasts in the upper-right corner with fanfare audio (`Taking Inventory`, `Diamonds!`, `Suit Up`).
+5. **Classy High-Contrast Typography (WCAG AAA)**:
+   - Crystal-clear readable typography combining pixel gaming headings (`Press Start 2P`, `Pixelify Sans`) with legible, high-contrast body text (`Outfit` in `#f8fafc` and `#e2e8f0`).
+6. **Web Audio API Minecraft Synthesizer**:
+   - Synthesized pressure plate stone clicks, ascending XP orb chimes, level-up fanfare chords, heavy anvil clangs for resume downloads, crafting pops, and wooden chest creaks.
 3. **Responsive Vertical Navigation**:
    - Fixed left sidebar navigation for desktop screens with live step badges (01 Home to 08 Contact).
    - Off-canvas slide-out drawer on tablet and mobile viewports with smooth backdrop dismissals.
@@ -49,11 +72,14 @@ Built using **Semantic HTML5, Modern Vanilla CSS, and JavaScript (ES6+)**, incor
 ```
 Shreyas/
 │
-├── index.html              # Main semantic HTML5 document
-├── style.css               # Core CSS design system, typography, animations & media queries
-├── script.js               # Audio synthesis, modals, theme engine, chat & form controllers
+├── index.html              # Main semantic HTML5 document (Minecraft layout & HUD)
+├── style.css               # Core Minecraft design system, voxel tokens & animations
+├── script.js               # Minecraft audio synthesis, modals, theme engine & chat
 ├── Profile.jpeg            # Professional photographic portrait
-├── avatar-pixel.png        # 16-bit pixel art avatar
+├── avatar-minecraft.png    # Pixel art Minecraft player skin avatar
+├── minecraft-day-bg.jpg    # Overworld daylight landscape panorama
+├── minecraft-night-bg.jpg  # Deepslate starry night panorama with square moon
+├── hero-bg.jpg             # Active hero landscape background
 ├── Shreyas's Resume.pdf    # Downloadable curriculum vitae
 └── README.md               # Project documentation & deployment guide
 ```
