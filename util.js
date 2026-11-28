@@ -3,35 +3,26 @@
 Object.defineProperty(exports, "__esModule", {
   value: true
 });
-exports.isJSXAttributeRaw = isJSXAttributeRaw;
-exports.jsxAttributeString = jsxAttributeString;
-const jsxEntityRE = /&(?:#x[\da-f]+|#\d+|[a-z\d]+);/iy;
-function isJSXAttributeRaw(raw, value) {
-  let j = 0;
-  for (let i = 1; i < raw.length - 1;) {
-    if (raw.charCodeAt(i) === 38) {
-      jsxEntityRE.lastIndex = i;
-      if (jsxEntityRE.test(raw)) {
-        if (j >= value.length) return false;
-        j += value.codePointAt(j) > 0xffff ? 2 : 1;
-        i = jsxEntityRE.lastIndex;
-        continue;
-      }
+exports.createUnionType = createUnionType;
+var _t = require("@babel/types");
+const {
+  createFlowUnionType,
+  createTSUnionType,
+  createUnionTypeAnnotation,
+  isFlowType,
+  isTSType
+} = _t;
+function createUnionType(types) {
+  if (types.every(v => isFlowType(v))) {
+    if (createFlowUnionType) {
+      return createFlowUnionType(types);
     }
-    if (raw.charCodeAt(i) !== value.charCodeAt(j)) return false;
-    i++;
-    j++;
+    return createUnionTypeAnnotation(types);
+  } else if (types.every(v => isTSType(v))) {
+    if (createTSUnionType) {
+      return createTSUnionType(types);
+    }
   }
-  return j === value.length;
-}
-function jsxAttributeString(value, quotes) {
-  value = value.replace(/&(?=#|[a-z\d]+;)/gi, "&amp;");
-  const [quote, other] = quotes === "single" ? ["'", '"'] : ['"', "'"];
-  if (value.includes(quote)) {
-    if (!value.includes(other)) return other + value + other;
-    value = value.replace(quote === '"' ? /"/g : /'/g, quote === '"' ? "&quot;" : "&apos;");
-  }
-  return quote + value + quote;
 }
 
 //# sourceMappingURL=util.js.map
