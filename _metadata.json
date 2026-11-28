@@ -1,0 +1,82 @@
+{
+  "hash": "9d4e2252",
+  "configHash": "58ccdc26",
+  "lockfileHash": "4eafaf2f",
+  "browserHash": "d6b68510",
+  "optimized": {
+    "react": {
+      "src": "../../react/index.js",
+      "file": "react.js",
+      "fileHash": "a25b36aa",
+      "needsInterop": true
+    },
+    "react-dom": {
+      "src": "../../react-dom/index.js",
+      "file": "react-dom.js",
+      "fileHash": "57a3f717",
+      "needsInterop": true
+    },
+    "react/jsx-dev-runtime": {
+      "src": "../../react/jsx-dev-runtime.js",
+      "file": "react_jsx-dev-runtime.js",
+      "fileHash": "da4d0d36",
+      "needsInterop": true
+    },
+    "react/jsx-runtime": {
+      "src": "../../react/jsx-runtime.js",
+      "file": "react_jsx-runtime.js",
+      "fileHash": "1db88f25",
+      "needsInterop": true
+    },
+    "framer-motion": {
+      "src": "../../framer-motion/dist/es/index.mjs",
+      "file": "framer-motion.js",
+      "fileHash": "43d49e49",
+      "needsInterop": false
+    },
+    "gsap": {
+      "src": "../../gsap/index.js",
+      "file": "gsap.js",
+      "fileHash": "af706ec1",
+      "needsInterop": false
+    },
+    "gsap/ScrollTrigger": {
+      "src": "../../gsap/ScrollTrigger.js",
+      "file": "gsap_ScrollTrigger.js",
+      "fileHash": "1f5c4995",
+      "needsInterop": false
+    },
+    "lenis": {
+      "src": "../../lenis/dist/lenis.mjs",
+      "file": "lenis.js",
+      "fileHash": "c088bf53",
+      "needsInterop": false
+    },
+    "lucide-react": {
+      "src": "../../lucide-react/dist/esm/lucide-react.js",
+      "file": "lucide-react.js",
+      "fileHash": "d4d7afd5",
+      "needsInterop": false
+    },
+    "react-dom/client": {
+      "src": "../../react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "5cf67764",
+      "needsInterop": true
+    }
+  },
+  "chunks": {
+    "chunk-UAD7S5IU": {
+      "file": "chunk-UAD7S5IU.js"
+    },
+    "chunk-RSXNQI6F": {
+      "file": "chunk-RSXNQI6F.js"
+    },
+    "chunk-UJ4MXY7Y": {
+      "file": "chunk-UJ4MXY7Y.js"
+    },
+    "chunk-PX6F3LHL": {
+      "file": "chunk-PX6F3LHL.js"
+    }
+  }
+}
